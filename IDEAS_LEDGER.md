@@ -2315,3 +2315,12 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   with survey's own anchor (9.5 sigma, 'faster than H(z)'). Tully-Fisher zero points conflict (Ubler evolves
   non-monotonically; MUSE-DARK II none) -> gas convention. By our rules: promising, not established (one survey,
   same-team tension). Expectation partly MISSED (did not anticipate a strong direct measurement).
+
+- QUESTION (Coalesce, Nov 29 2026: 'have we accounted for the inward twisting of space and time in clusters and
+  galaxies?'). Twisting = frame dragging (gravitomagnetism): covered in iteration 97 for clusters (~1e-5 of needed);
+  galaxies: (v/c)^2 = 4.4e-7 (200 km/s); clusters 1.1e-5 to 2.2e-5; needed +100-400%. Time part (clock-rate depth
+  Phi/c^2): galaxy 2.5e-7, cluster 2.2e-5 (Aharonov-Bohm brainstorm). Literature claims that full GR frame dragging
+  explains rotation curves (Balasin-Grumiller; Crosta et al.) are rebutted: Glampedakis & Jones (arXiv 2303.16679)
+  'loss of the correct relativistic scaling'; Costa & Natario (arXiv 2510.07403): corrections ~1e6 too small, any
+  gravitomagnetic field big enough would give wrong lensing, non-linear terms worsen the gap. Not yet done by us:
+  an explicit check of those exact solutions; the earlier verdict (excluded) stands.
