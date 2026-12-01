@@ -2365,3 +2365,11 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   is the horizon problem: regions that never exchanged signals opened in step to 1e-5 (CMB). Historical answers:
   inflation, or a faster early light speed (Moffat 1993; Albrecht-Magueijo 1999) -- ties to Coalesce's light-speed
   idea. Candidate tests: how close to a centre we must be (CMB/Hubble-dipole limits); what VSL would leave behind.
+
+- IDEA (Coalesce, Dec 1 2026): 'even a spherical beginning needs two parts: a dot within a dot (inner = Big Bang,
+  outer = expanding universe)'. Readings: (1) time: looking out = looking back, so the inner dot appears as the
+  OUTERMOST shell of every observer's sky (the CMB); (2) literal space: a surviving inner core = a centre -> we would
+  see it in one direction and feel its pull toward one point (shell theorem) -> not seen; (3) two phases: our
+  universe as a cooled region inside/around a still-hot state (bubble pictures, black-hole cosmology); shell theorem:
+  an outer shell exerts no pull inside it -> undetectable gravitationally, consistent with 'uniform compression
+  unnoticeable'. Discussion only.
