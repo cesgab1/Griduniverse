@@ -2456,3 +2456,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   natural thinner pockets. Galaxy scale: NGC 1052-DF2/DF4 appear to lack extra pull (van Dokkum 2018/19); standard
   readings: stripping, distance error, MOND external-field effect. Candidate tests: population of 'pull-free'
   galaxies vs environment; expansion inside large voids; (iteration 104 found only a mild anomaly alignment).
+
+- ITERATION 138 (pull_free/, Coalesce: pockets of thinned medium). Published pull-free galaxies: robust ones (DF2,
+  DF4, DF9; FCC 224/240; NGC 1277) all in groups/clusters/collision trails with interaction evidence; isolated claims:
+  AGC 114905 and Guo+2020 not robust (face-on/line widths, rebutted); Mancera Pina gas-rich UDGs (incl. 33-66 deg)
+  isolated and unrebutted but ONE team. Verdict: inconclusive, leaning stripping; pockets not supported. Only open
+  door: isolated gas-rich ultra-diffuse dwarfs (needs an independent team).
