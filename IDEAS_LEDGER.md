@@ -2505,3 +2505,17 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   the external-field effect >4 sigma, ~0 in an underdense region and ~2x median near the Great Wall/Perseus-Pisces;
   (2) sharpness of the transition at the threshold (phase separation -> sharper than the smooth RAR?);
   (3) interface signatures (lensing/CMB edges). Discussion only.
+
+- SURVEY (Coalesce, Dec 1 2026: 'what behaves like a fluid but isn't, with both characteristics?'). Requirements so
+  far: cosmic near-constant, smooth tension (136, 140); galaxy extra response at LOW drive, set by acceleration only
+  (135), smooth transition over ~1 decade; no clumping (139); environment dependence (Chae+2021). Candidates:
+  granular media (rate-independent friction stress; non-local 'cooperative' flow), soft glassy / yield-stress
+  materials (foams, emulsions = oil+water, pastes: solid-like below a yield stress, shear-thinning above; flow nearby
+  FLUIDISES quiet regions), liquid crystals (ordered, anisotropic -- cf. khronon/aether fields; AeST excluded earlier),
+  magnetised plasma (tension along field lines), spin systems (domains; cf. Chen spin glasses), superfluids
+  (two-fluid; needs a new particle). Best match: yield-stress/soft glassy class -- constant yield stress ~ cosmic
+  tension; solid-like extra stiffness below threshold ~ galaxy extra pull; non-local fluidisation ~ environment
+  effect. Novel predictions to pre-register: (a) boost reduced by the MOTION/'noise' of neighbours, not only their
+  static pull (differs from MOND's external-field effect); (b) AGING: systems disturbed by collisions lose extra pull,
+  then recover over time (DF2/DF4 trail, young tidal dwarfs lacking it, Lelli 2015) -> older remnants should regain it.
+  Guard against curve-fitting: choose the class first, derive new predictions, then test.
