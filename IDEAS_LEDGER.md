@@ -2408,3 +2408,13 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   viscosity (from memory, verify). Links: iteration 132 (threshold tracking H) as a rate-response. Tension to note:
   the galaxy extra pull appears at LOW accelerations (thinning-like) while cosmology would want thickening.
   Candidate pre-registered test: zeta ~ H^n fit to SN (+ BAO shape), growth check.
+
+- RESEARCH (Coalesce, Dec 1 2026: where/why does a shear-thickening fluid become diluted or inconsistent?).
+  Lab facts: (1) thickening only above a critical packing fraction (~0.5-0.55) -> on/off with concentration;
+  (2) onset STRESS threshold (frictional contacts form above it; Wyart & Cates); (3) needs CONFINEMENT: dilation
+  frustrated by boundaries/surface tension; remove normal stress -> no thickening (Brown & Jaeger; Fall et al.);
+  (4) shear-induced MIGRATION: particles drift from high- to low-shear regions (Leighton & Acrivos 1987) -> sheared
+  zones dilute, quiet zones concentrate; (5) above jamming, flow must be inhomogeneous: shear BANDS / fracture.
+  Mappings: (3) -> needs an 'outer dot'/barrel; (4) -> galaxy cores (high shear) dilute, quiet outskirts thicken:
+  could reconcile 'extra pull at low accelerations' with a THICKENING medium. Candidate test: does the galaxy boost
+  depend on SHEAR RATE (r dOmega/dr) beyond acceleration? (SPARC). Speculative; discussion only.
