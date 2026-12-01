@@ -2489,3 +2489,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   not form -> EXCLUDED. Smooth reading (property of space): SDSS DR16 growth shape chi2 3.35 / 2.83 / 2.31 (n = -1,
   -0.75, -0.5) -> no discrimination; needed sigma8 0.854 / 0.874 / 0.900 -> next discriminator vs CMB/lensing sigma8.
   Expectations HIT. Lesson: the medium must be smooth -- a property of space, not stuff.
+
+- ITERATION 140 (clumpiness/, 'proceed'). CMB-normalised (Planck early values, H0 from theta), smooth tension w(a)
+  from n: LambdaCDM H0 67.3 Om 0.315 sigma8 0.811 growth chi2 4.3; n=-0.75 H0 64.7 Om 0.342 sigma8 0.784 chi2 6.3;
+  n=-0.5 H0 61.9 Om 0.373 sigma8 0.755 chi2 9.5. S8 ~0.83-0.84 all (lensing ~0.77, from memory). Bug fixed (w set
+  before H0 solve). Lesson: with the early universe tied in, thinning is pushed back toward constant tension; the
+  galaxy-preferred -0.5 disfavoured; single-medium bridge (137) more strained.
