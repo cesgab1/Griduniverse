@@ -2342,3 +2342,11 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   constant stable (atomic clocks, Oklo, quasar absorption, CMB -- limits from memory, verify) -> any c change must be
   hidden by matching changes in charge/hbar, or be tiny. Candidate tests: our law's future (does it turn negative?),
   alpha vs temperature/epoch (CMB ~0.3%, BBN ~%).
+
+- IDEA (Coalesce, Nov 30 2026): (1) after a total collapse there is no heat and no cold -- temperature needs
+  something to carry it; note an accelerating 'empty' universe still has a horizon temperature (~1e-30 K, de Sitter).
+  (2) a light-speed change would spread from the 'plunger end' at finite speed, not everywhere at once -> local c
+  unchanged, change strongest toward the edge -> predicts DIRECTION-dependent constants. Existing test: claimed
+  fine-structure 'dipole' across the sky (Webb et al. 2011, ~4 sigma, Keck vs VLT) vs later null results with
+  better-calibrated spectrographs (ESPRESSO) -- from memory, verify. Candidate test: compile alpha by sky direction,
+  check for a dipole and its alignment with the matter dipole / iteration-111 direction.
