@@ -2399,3 +2399,12 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   only dimensionless combos are testable; our earlier varying-constants CMB fit found electron mass at recombination
   1.0099 +/- 0.0049 (2 sigma, not decisive) -- the kind of shift a changed atomic scale would show. Note: earlier
   'faster early light' solved the horizon puzzle; 'slower' would worsen it -- the two cannot both be the fix.
+
+- IDEA (Coalesce, Dec 1 2026): 'the universe behaves like a shear-thickening fluid'. Feedback: iteration 134 tested
+  POSITION-dependent resistance, not RATE-dependent. Shear-thickening = resistance grows with deformation rate; the
+  expansion rate H was highest early -> strongest resistance early/far -> the direction the exploratory reversed run
+  preferred (+12 vs +52). Cosmology has this: bulk-viscous fluids; in GR viscous pressure -3*zeta*H is negative and
+  can ACCELERATE expansion; rate-dependent zeta ~ H^n (n > 0 thickening). Known pressure: structure growth limits
+  viscosity (from memory, verify). Links: iteration 132 (threshold tracking H) as a rate-response. Tension to note:
+  the galaxy extra pull appears at LOW accelerations (thinning-like) while cosmology would want thickening.
+  Candidate pre-registered test: zeta ~ H^n fit to SN (+ BAO shape), growth check.
