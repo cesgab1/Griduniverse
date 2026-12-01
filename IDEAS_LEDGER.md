@@ -2430,3 +2430,15 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   EXACTLY LambdaCDM (constant negative pressure); free n = -0.75 +/- 0.1, delta chi2 -3.3 (BIC: no preference).
   Expectations E1, E3, E4 HIT; E2 MISSED. Lesson: cosmos acts SHEAR-THINNING, like galaxies (extra pull at low
   accelerations) -> both scales point to thinning; dark energy re-readable as a property ('stickiness ~ 1/rate').
+
+- DEFINING THE FLUID (Coalesce, Dec 1 2026: 'what is this fluid -- a superfluid? made of what? what conditions?').
+  Numbers from iteration 136 best fit: stickiness today ~8e7 Pa s (like pitch); but at cosmic density this means
+  momentum carried ~0.2 x (light speed x Hubble length) -> any 'particle' carrier would need a free path ~0.7 of the
+  observable universe -> NOT an ordinary gas/liquid of colliding particles. (A first estimate omitted c^2 and gave
+  8.6e-10 Pa s; corrected before reporting.) Superfluid: zero viscosity in its flowing part -> opposite of sticky;
+  superfluid dark matter (Berezhiani-Khoury) is a new particle -> conflicts with our no-made-up-entities rule.
+  Best rule-consistent candidate: space/vacuum itself -- the n = -1 case IS a constant vacuum tension (Casimir shows
+  the vacuum has measurable properties); thinning = structure that builds when calm and breaks when stretched fast
+  (ketchup/paint), in grid language: links between cells. Status: an interpretation, not a detection (many fluids
+  give the same expansion). Identifying tests: clumping/sound speed (growth data), heating (entropy), same rule for
+  galaxies.
