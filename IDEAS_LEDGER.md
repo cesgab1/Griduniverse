@@ -2462,3 +2462,14 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   AGC 114905 and Guo+2020 not robust (face-on/line widths, rebutted); Mancera Pina gas-rich UDGs (incl. 33-66 deg)
   isolated and unrebutted but ONE team. Verdict: inconclusive, leaning stripping; pockets not supported. Only open
   door: isolated gas-rich ultra-diffuse dwarfs (needs an independent team).
+
+- LITERATURE (Coalesce, Dec 1 2026): Chandrasekaran (Stanford), 'An algebraic quantization of gravity from the null
+  cone', arXiv 2611.34924 (dated Nov 23, posted Nov 25 2026; unreviewed; built with GPT-6 Astra). Vacuum GR quantised
+  inside causal diamonds bounded by light cones; finite amplitudes; bounded region -> FINITE-dimensional state space
+  and DISCRETE area; recovers Bekenstein-Hawking entropy + Sen's log correction; ER=EPR (connected space =
+  entangled disconnected pieces); semiclassical Einstein eqs at one loop. No matter, no cosmology, no testable
+  predictions; critiques (Oppenheim: canonical-quantisation problems remain; Woit; Farmer). What we can borrow:
+  (1) causal diamonds as Lorentz-friendly 'cells' (fits iteration 122: regular grids constrained, random/Lorentz-
+  friendly cells not); (2) discrete area -> a predicted tile size for iteration 123's ringdown test, if the spacing
+  is given; (3) entanglement links as the microscopic 'links between cells' of the thinning medium (iteration 136);
+  (4) nested diamonds as a precise 'dot within a dot'. Nothing yet on the missing pull or dark energy.
