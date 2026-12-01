@@ -2473,3 +2473,13 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   friendly cells not); (2) discrete area -> a predicted tile size for iteration 123's ringdown test, if the spacing
   is given; (3) entanglement links as the microscopic 'links between cells' of the thinning medium (iteration 136);
   (4) nested diamonds as a precise 'dot within a dot'. Nothing yet on the missing pull or dark energy.
+
+- CHECK (Dec 1 2026): does Chandrasekaran 2611.34924 give an area step size for iteration 123's ringdown test?
+  Read all four parts of the paper (via fetch summaries): NO. The area is written as 4 G hbar s; the diamond's state
+  space is finite (so area takes finitely many values, eq. 5.40), but no spacing or degeneracy formula is given;
+  boosts shift area by 8 pi G hbar k with CONTINUOUS k; Appendix D.3 leaves discrete-vs-continuous open in an
+  interval; no ringdown/echo/Hawking-line predictions. Entropy S = A/4G hbar + (257/90) log(A/4G hbar) + ... with a
+  matched coefficient 106/45. Lesson: two kinds of discreteness -- an evenly spaced LADDER (Bekenstein-Mukhanov,
+  gives comb lines testable by ringdowns) vs a finite but IRREGULAR set (no comb). The paper gives the second ->
+  iteration 123's test does not apply. It does side with SURFACE counting (states ~ exp(area/4G)), i.e. option 2 of
+  the volume-vs-area bit puzzle. No data test possible from it yet.
