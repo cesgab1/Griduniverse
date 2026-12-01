@@ -2373,3 +2373,14 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   universe as a cooled region inside/around a still-hot state (bubble pictures, black-hole cosmology); shell theorem:
   an outer shell exerts no pull inside it -> undetectable gravitationally, consistent with 'uniform compression
   unnoticeable'. Discussion only.
+
+- IDEA (Coalesce, Dec 1 2026): 'the Big Bang released matter into pre-existing empty space; resistance is strongest
+  near the origin and weakens outward, making it SEEM that expansion speeds up'. Mapping: (1) matter released into
+  existing flat space = Milne's kinematic universe (1930s): free expansion gives v = r/t (Hubble's law) automatically,
+  and with relativity every particle sees itself at the centre (no special-centre problem). (2) outward-weakening
+  resistance = expansion rate varying with distance from an origin = 'void/LTB' class; can mimic supernova dimming
+  without dark energy, but needs us near the centre and is constrained by distant clusters' motions (kSZ), CMB, BAO
+  (from memory, verify). (3) 'Hubble friction' already damps motions relative to the flow. Key distinguishing
+  prediction: acceleration as a SPATIAL pattern (only near-centre observers see it; others see a lopsided sky) vs
+  TEMPORAL (everyone sees it). Free-profile danger: a resistance curve can fit anything -> pre-register a 1-parameter
+  law. Our iterations 92-93 excluded plain no-dark-energy universes with SN+BAO+CMB.
