@@ -2384,3 +2384,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   prediction: acceleration as a SPATIAL pattern (only near-centre observers see it; others see a lopsided sky) vs
   TEMPORAL (everyone sees it). Free-profile danger: a resistance curve can fit anything -> pre-register a 1-parameter
   law. Our iterations 92-93 excluded plain no-dark-energy universes with SN+BAO+CMB.
+
+- ITERATION 134 (resistance/, Coalesce: release into existing space, resistance weakening outward; 'test to
+  understand'). Pantheon+ shape only. Milne (pure release) +51.6 vs LambdaCDM. Outward-weakening resistance makes it
+  WORSE at every strength (nearby matter held back -> looks like deceleration). Exploratory reversed resistance
+  (strong far out) reaches +12.1 but loses with 2 extra knobs (BIC +19). Expectations Q2, Q3 MISSED. Lesson: a spatial
+  'speed-up' needs far matter held back more than near matter -- the reverse of the picture.

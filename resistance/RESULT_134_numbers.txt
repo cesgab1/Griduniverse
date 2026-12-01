@@ -1,0 +1,26 @@
+check Milne: max |d_A sim - analytic| = 1.5e-14 (cT units)
+N = 1365 supernovae.  LambdaCDM best: chi2 = 1208.3 at Om = 0.330
+Milne (release, no resistance): chi2 = 1259.9  -> delta vs LambdaCDM = +51.6
+Resistance best on grid: chi2 = 1352.8 at k0*T = 0.3, rs = 0.01 cT -> delta vs LambdaCDM = +144.5
+BIC-style (add ln N = 7.2 per shape parameter): LambdaCDM 1215.5, Milne 1259.9, resistance 1367.2
+
+grid (chi2 - LambdaCDM); rows k0*T, columns rs/cT:
+           0.01    0.02    0.05    0.10    0.20    0.30    0.50    1.00    2.00
+   0.3    144.5   288.5   539.6   590.0   498.6   432.0   372.8   337.3   326.9
+   1.0    510.3  1378.2  3314.1  4216.9  3971.8  3573.3  3140.2  2839.8  2744.5
+   2.0   1197.0  3362.7  8694.5 12659.5 14132.0 13844.5 13087.0 12363.4 12100.0
+   3.0   1935.6  5328.1 13701.0 21028.2 26120.7 27449.3 27850.6 27655.8 27510.6
+   5.0   3375.6  8773.5 21444.7 33287.2 44295.2 49464.9 54113.1 57270.4 58303.5
+   8.0   5312.2 12862.8 29270.4 44411.5 59433.6 67213.9 74826.5 80410.0 82318.4
+  12.0   7506.7 16997.3 36184.7 53330.9 70321.6 79035.5 87308.0     nan     nan
+  20.0  10982.8 22863.0 44862.1 63609.6 81570.9     nan     nan     nan     nan
+  35.0      nan     nan     nan     nan     nan     nan     nan     nan     nan
+  60.0      nan     nan     nan     nan     nan     nan     nan     nan     nan
+
+best model today: speed/(distance/T) vs Milne (=1), and motion energy kept:
+   r = 0.05 cT: v = 0.046 c, v/(r/T) = 0.98, energy kept  84.4%
+   r = 0.09 cT: v = 0.093 c, v/(r/T) = 0.99, energy kept  91.2%
+   r = 0.20 cT: v = 0.199 c, v/(r/T) = 1.00, energy kept  95.6%
+   r = 0.40 cT: v = 0.395 c, v/(r/T) = 1.00, energy kept  97.8%
+   r = 0.60 cT: v = 0.601 c, v/(r/T) = 1.00, energy kept  98.6%
+   r = 0.80 cT: v = 0.802 c, v/(r/T) = 1.00, energy kept  99.1%
