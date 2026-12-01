@@ -2357,3 +2357,11 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   |d|<0.55; B 0218+357 predicts -7.7, measured |d|<1.5); ESPRESSO/HARPS on HE 0515-4414 not decisive. Alignment:
   alpha axis 51-85 deg from matter dipoles, CMB asymmetry, our motion; matter dipoles follow our motion (28-45 deg).
   No common end (chance ~0.8). Expectations HIT. Lesson: any edge-spread change in light speed < ~1e-6 here.
+
+- IDEA (Coalesce, Dec 1 2026: 'Big Bang as a spherical door that opened all around at once'). Two readings:
+  (a) a shell opening outward from a centre = explosion into pre-existing space -> centre and edge; off-centre
+  observers see a direction-dependent expansion and CMB; iteration 133 found no special axis -> we would have to sit
+  near the centre (Copernican tension); (b) a door at every point at once = standard expansion. Either way 'at once'
+  is the horizon problem: regions that never exchanged signals opened in step to 1e-5 (CMB). Historical answers:
+  inflation, or a faster early light speed (Moffat 1993; Albrecht-Magueijo 1999) -- ties to Coalesce's light-speed
+  idea. Candidate tests: how close to a centre we must be (CMB/Hubble-dipole limits); what VSL would leave behind.
