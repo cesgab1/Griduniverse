@@ -1,0 +1,12 @@
+rows 3391, galaxies 175
+fitted a = 1.14e-10 m/s^2; residual scatter 0.142 dex; points 2621 in 163 galaxies
+
+ALL: 2621 points, 163 galaxies
+   s_obs: mean within-bin rho = +0.037 +/- 0.044 (+0.8 sigma); D(low-shear third) - D(high-shear third) = -0.011 dex
+   s_bar: mean within-bin rho = -0.051 +/- 0.048 (-1.1 sigma); D(low-shear third) - D(high-shear third) = +0.013 dex
+   shear ranges: s_obs median 0.90 (10-90%: 0.43-1.16); s_bar median 1.08
+
+INCLINATION >= 30 deg: 2588 points, 155 galaxies
+   s_obs: mean within-bin rho = +0.040 +/- 0.046 (+0.9 sigma); D(low-shear third) - D(high-shear third) = -0.012 dex
+   s_bar: mean within-bin rho = -0.046 +/- 0.044 (-1.0 sigma); D(low-shear third) - D(high-shear third) = +0.012 dex
+   shear ranges: s_obs median 0.90 (10-90%: 0.43-1.16); s_bar median 1.08

@@ -2418,3 +2418,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   Mappings: (3) -> needs an 'outer dot'/barrel; (4) -> galaxy cores (high shear) dilute, quiet outskirts thicken:
   could reconcile 'extra pull at low accelerations' with a THICKENING medium. Candidate test: does the galaxy boost
   depend on SHEAR RATE (r dOmega/dr) beyond acceleration? (SPARC). Speculative; discussion only.
+
+- ITERATION 135 (shear_migration/, Coalesce: 'proceed' -- shear-induced migration test). SPARC (official table via
+  public GitHub mirror), 2621 points / 163 galaxies. At fixed visible-matter pull, residuals vs shear: observed-curve
+  shear rho +0.037 +/- 0.044, visible-matter shear -0.051 +/- 0.048 (opposite signs), low-minus-high shear ~0.01 dex.
+  No shear effect (< ~0.03 dex). Expectation HIT. Lesson: extra pull tracks acceleration only; migration does not
+  rescue the thickening picture in galaxies.
