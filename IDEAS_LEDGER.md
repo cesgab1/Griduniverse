@@ -2424,3 +2424,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   shear rho +0.037 +/- 0.044, visible-matter shear -0.051 +/- 0.048 (opposite signs), low-minus-high shear ~0.01 dex.
   No shear effect (< ~0.03 dex). Expectation HIT. Lesson: extra pull tracks acceleration only; migration does not
   rescue the thickening picture in galaxies.
+
+- ITERATION 136 (viscous_universe/, Coalesce: 'proceed' -- shear-thickening universe). Matter-only viscous universe,
+  zeta ~ H^n, SN + DESI BAO shape. Thickening (n > 0) fails (+70 to +881); constant +36; thinning fits: n = -1 is
+  EXACTLY LambdaCDM (constant negative pressure); free n = -0.75 +/- 0.1, delta chi2 -3.3 (BIC: no preference).
+  Expectations E1, E3, E4 HIT; E2 MISSED. Lesson: cosmos acts SHEAR-THINNING, like galaxies (extra pull at low
+  accelerations) -> both scales point to thinning; dark energy re-readable as a property ('stickiness ~ 1/rate').

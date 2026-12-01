@@ -1,0 +1,18 @@
+LambdaCDM: Om = 0.302, chi2 = 1220.8 (SN 1210.2, BAO 10.6)
+matter only: chi2 = 3288.5 (SN 1868.3, BAO 1420.2) -> delta +2067.7
+
+viscous: best stickiness xi for each rate power n (delta chi2 vs LambdaCDM)
+   n = -1.00 (thinning): xi = 0.697, chi2 = 1220.8 (SN 1210.1, BAO 10.7), delta -0.0, q0 = -0.54
+   n = -0.50 (thinning): xi = 0.613, chi2 = 1221.5 (SN 1210.4, BAO 11.1), delta +0.7, q0 = -0.42
+   n = +0.00 (constant): xi = 0.513, chi2 = 1257.2 (SN 1230.2, BAO 27.0), delta +36.4, q0 = -0.27
+   n = +0.25 (thickening): xi = 0.459, chi2 = 1291.3 (SN 1249.8, BAO 41.6), delta +70.5, q0 = -0.19
+   n = +0.50 (thickening): xi = 0.404, chi2 = 1337.1 (SN 1276.4, BAO 60.6), delta +116.3, q0 = -0.11
+   n = +0.75 (thickening): xi = 0.349, chi2 = 1394.2 (SN 1310.2, BAO 84.0), delta +173.4, q0 = -0.02
+   n = +1.00 (thickening): xi = 0.295, chi2 = 1461.8 (SN 1350.7, BAO 111.2), delta +241.0, q0 = +0.06
+   n = +1.50 (thickening): xi = 0.198, chi2 = 1620.3 (SN 1446.2, BAO 174.0), delta +399.5, q0 = +0.20
+   n = +2.00 (thickening): xi = 0.122, chi2 = 1792.4 (SN 1548.2, BAO 244.2), delta +571.5, q0 = +0.32
+   n = +3.00 (thickening): xi = 0.038, chi2 = 2102.1 (SN 1714.4, BAO 387.7), delta +881.3, q0 = +0.44
+
+free n: xi = 0.657, n = -0.754, chi2 = 1217.5, delta vs LambdaCDM -3.30
+   n allowed (delta chi2 < 1): -0.85 to -0.65; (delta chi2 < 4): -1.00 to -0.50
+BIC: LambdaCDM 1235.3 | viscous n=0 1271.7 | viscous free n 1239.2 | matter only 3295.7   (each fit also has the free BAO scale and SN zero point)
