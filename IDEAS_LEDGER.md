@@ -2350,3 +2350,10 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   fine-structure 'dipole' across the sky (Webb et al. 2011, ~4 sigma, Keck vs VLT) vs later null results with
   better-calibrated spectrographs (ESPRESSO) -- from memory, verify. Candidate test: compile alpha by sky direction,
   check for a dipole and its alignment with the matter dipole / iteration-111 direction.
+
+- ITERATION 133 (plunger_end/, Coalesce: 'proceed' -- is there a plunger end?). CORRECTION: earlier replies said
+  iteration 111 found a sky direction; it did not (its 'direction' was how the Amati relation is written). Fine-
+  structure dipole (King+2012, 9.7 ppm, 4.1 sigma) EXCLUDED by ALMA sightlines (PKS 1830-211 predicts +7.2, measured
+  |d|<0.55; B 0218+357 predicts -7.7, measured |d|<1.5); ESPRESSO/HARPS on HE 0515-4414 not decisive. Alignment:
+  alpha axis 51-85 deg from matter dipoles, CMB asymmetry, our motion; matter dipoles follow our motion (28-45 deg).
+  No common end (chance ~0.8). Expectations HIT. Lesson: any edge-spread change in light speed < ~1e-6 here.
