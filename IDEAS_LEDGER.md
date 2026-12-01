@@ -2390,3 +2390,12 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   WORSE at every strength (nearby matter held back -> looks like deceleration). Exploratory reversed resistance
   (strong far out) reaches +12.1 but loses with 2 extra knobs (BIC +19). Expectations Q2, Q3 MISSED. Lesson: a spatial
   'speed-up' needs far matter held back more than near matter -- the reverse of the picture.
+
+- IDEA (Coalesce, Dec 1 2026): 'heat from the Big Bang made a denser, rougher early environment; perhaps light was
+  slower then'. Feedback: (1) yes -- for 380,000 years light was trapped in a hot plasma fog (random walk, effective
+  outward speed << c; like light leaving the Sun's core) and matter was held back by radiation drag; this real early
+  resistance is what shapes the CMB ripples and galaxy-spacing pattern. It acts in TIME everywhere, not around a
+  centre, and ended ~13.8 Gyr ago, so it cannot shape the supernova-era curve (iteration 134). (2) true slower c:
+  only dimensionless combos are testable; our earlier varying-constants CMB fit found electron mass at recombination
+  1.0099 +/- 0.0049 (2 sigma, not decisive) -- the kind of shift a changed atomic scale would show. Note: earlier
+  'faster early light' solved the horizon puzzle; 'slower' would worsen it -- the two cannot both be the fix.
