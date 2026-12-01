@@ -2495,3 +2495,13 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   n=-0.5 H0 61.9 Om 0.373 sigma8 0.755 chi2 9.5. S8 ~0.83-0.84 all (lensing ~0.77, from memory). Bug fixed (w set
   before H0 solve). Lesson: with the early universe tied in, thinning is pushed back toward constant tension; the
   galaxy-preferred -0.5 disfavoured; single-medium bridge (137) more strained.
+
+- IDEA (Coalesce, Dec 1 2026: 'two or more fluids, like oil and water'). Take: attractive because iterations
+  137/140 split the cosmos (near-constant tension) from galaxies (thinning ~-0.5). Oil-and-water specifics: phases
+  SEPARATE into domains with interfaces carrying surface tension; one phase can 'wet' matter. Risks: doubling knobs;
+  a second phase that clumps with matter and pulls is dark matter by another name unless it is a STATE of space
+  switched on by low acceleration; cosmic domain walls are strongly constrained (wall energy). Distinct predictions:
+  (1) environment dependence of the galaxy extra pull (voids vs walls) -- Chae+2021 (attached by Coalesce) finds
+  the external-field effect >4 sigma, ~0 in an underdense region and ~2x median near the Great Wall/Perseus-Pisces;
+  (2) sharpness of the transition at the threshold (phase separation -> sharper than the smooth RAR?);
+  (3) interface signatures (lensing/CMB edges). Discussion only.
