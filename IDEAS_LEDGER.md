@@ -2519,3 +2519,7 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   static pull (differs from MOND's external-field effect); (b) AGING: systems disturbed by collisions lose extra pull,
   then recover over time (DF2/DF4 trail, young tidal dwarfs lacking it, Lelli 2015) -> older remnants should regain it.
   Guard against curve-fitting: choose the class first, derive new predictions, then test.
+
+- ITERATION 141 (aging/, 'continue'). Young tidal dwarfs (0.36-1 Gyr): dyn/bar ~1; NGC 1052 trail (collision ~8 Gyr
+  ago; DF2 ~1.3, DF4 ~1, DF9 ~0.6) and FCC 224 (~10 Gyr, collision origin proposed): still ~1 -> no recovery within
+  8-10 Gyr -> aging prediction FAILS (expectation HIT). Yield-stress analogy keeps only its static features.
