@@ -2324,3 +2324,13 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   'loss of the correct relativistic scaling'; Costa & Natario (arXiv 2510.07403): corrections ~1e6 too small, any
   gravitomagnetic field big enough would give wrong lensing, non-linear terms worsen the gap. Not yet done by us:
   an explicit check of those exact solutions; the earlier verdict (excluded) stands.
+
+- IDEA (Coalesce, Nov 30 2026: 'syringe: universe = barrel, matter = plunger, the vacuum = dark matter?').
+  Physics: the pull-back is OUTSIDE pressure pushing, not the vacuum pulling; force = outside pressure x area,
+  independent of how far the plunger is drawn; once the plunger leaves the barrel, pressures equalise -> no force.
+  Mapping: extra pull = 'the rest of the universe pushing' -> links to compression idea and iteration 132 (threshold
+  tracking the cosmic background). Checks: (1) constant-force version predicts rising rotation curves (v^2 ~ a r),
+  observed flat (extra acceleration ~1/r) -> plain syringe force wrong shape; (2) 'detachment' predicts an abrupt
+  end of the extra pull at large distance -> weak-lensing RAR (Brouwer+2021, attached) shows it continuing to ~Mpc;
+  testable for a cutoff; (3) collisions: extra pull stays with stars (Bullet, 72 collisions) -> 'vacuum' moves with
+  the plunger; (4) dark energy is the true negative-pressure (syringe-like) component but its gravity repels.
