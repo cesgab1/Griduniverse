@@ -2334,3 +2334,11 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   end of the extra pull at large distance -> weak-lensing RAR (Brouwer+2021, attached) shows it continuing to ~Mpc;
   testable for a cutoff; (3) collisions: extra pull stays with stars (Bullet, 72 collisions) -> 'vacuum' moves with
   the plunger; (4) dark energy is the true negative-pressure (syringe-like) component but its gravity repels.
+
+- IDEA (Coalesce, Nov 30 2026: syringe fates). Pulled back -> recollapse (heats up as it shrinks: Big Crunch);
+  slows near the end -> coasts toward a halt; dislodged -> runs on, cools forever (heat death), and 'c might increase'.
+  Measured now: expansion accelerating; DESI DR2 hints dark energy weakening (our law: nearby w ~ -0.9) -> fate is an
+  extrapolation, not a measurement. Varying c: only dimensionless combinations are measurable; fine-structure
+  constant stable (atomic clocks, Oklo, quasar absorption, CMB -- limits from memory, verify) -> any c change must be
+  hidden by matching changes in charge/hbar, or be tiny. Candidate tests: our law's future (does it turn negative?),
+  alpha vs temperature/epoch (CMB ~0.3%, BBN ~%).
