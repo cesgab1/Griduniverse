@@ -2442,3 +2442,8 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   (ketchup/paint), in grid language: links between cells. Status: an interpretation, not a detection (many fluids
   give the same expansion). Identifying tests: clumping/sound speed (growth data), heating (entropy), same rule for
   galaxies.
+
+- ITERATION 137 (one_medium/, Coalesce: 'proceed' -- one medium for both?). Bridge extra stress ~ rate^(n+1).
+  Galaxy deep slope 0.515 +/- 0.067 (n_gal -0.49) vs cosmic n -0.75 +/- 0.10: 2.2 sigma apart; threshold growth
+  to z = 1 predicted x1.15-1.33 vs measured x1.98 +/- 0.43 (1.5-1.9 sigma). Compromise n ~ -0.6 within ~2 sigma
+  of all three. Expectations HIT. Lesson: one thinning medium strained, not excluded.

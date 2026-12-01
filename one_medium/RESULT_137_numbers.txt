@@ -1,0 +1,11 @@
+g_bar < 1e-11: 908 points, 119 galaxies; slope = 0.515 +/- 0.067
+   P1 prediction 0.25 +/- 0.10: off by +2.2 sigma;  MOND-like 0.5: off by +0.2 sigma
+   P2 n_gal = -0.485 +/- 0.067 vs cosmic -0.75 +/- 0.10: +2.2 sigma
+g_bar < 3e-12: 142 points, 32 galaxies; slope = 0.425 +/- 0.207
+   P1 prediction 0.25 +/- 0.10: off by +0.8 sigma;  MOND-like 0.5: off by -0.4 sigma
+   P2 n_gal = -0.575 +/- 0.207 vs cosmic -0.75 +/- 0.10: +0.8 sigma
+
+P3 time evolution of the threshold, z = 1 (E = 1.761):
+   cosmic n = -0.75              : predicted x1.15; measured x1.98 +/- 0.43 -> +1.9 sigma
+   n = -0.5 (galaxy-preferred)   : predicted x1.33; measured x1.98 +/- 0.43 -> +1.5 sigma
+   n = -1 (constant tension)     : predicted x1.00; measured x1.98 +/- 0.43 -> +2.3 sigma
