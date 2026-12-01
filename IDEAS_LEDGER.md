@@ -2447,3 +2447,12 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   Galaxy deep slope 0.515 +/- 0.067 (n_gal -0.49) vs cosmic n -0.75 +/- 0.10: 2.2 sigma apart; threshold growth
   to z = 1 predicted x1.15-1.33 vs measured x1.98 +/- 0.43 (1.5-1.9 sigma). Compromise n ~ -0.6 within ~2 sigma
   of all three. Expectations HIT. Lesson: one thinning medium strained, not excluded.
+
+- IDEA (Coalesce, Dec 1 2026: 'would we find pockets of no fluid, like air bubbles in water?'). If the medium is
+  space itself, 'no fluid' = no space (a hole, not a bubble); the physical analogue is a pocket in a DIFFERENT
+  STATE (vapour bubble): vacuum-bubble nucleation (Coleman 1977); searches for bubble-collision marks in the CMB
+  found none (from memory, verify). Our medium is under TENSION (negative pressure) -> liquids under tension
+  cavitate; in a thinning medium the weak spots are where stretching is fastest -> cosmic voids (expand faster) =
+  natural thinner pockets. Galaxy scale: NGC 1052-DF2/DF4 appear to lack extra pull (van Dokkum 2018/19); standard
+  readings: stripping, distance error, MOND external-field effect. Candidate tests: population of 'pull-free'
+  galaxies vs environment; expansion inside large voids; (iteration 104 found only a mild anomaly alignment).
