@@ -2483,3 +2483,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   gives comb lines testable by ringdowns) vs a finite but IRREGULAR set (no comb). The paper gives the second ->
   iteration 123's test does not apply. It does side with SURFACE counting (states ~ exp(area/4G)), i.e. option 2 of
   the volume-vs-area bit puzzle. No data test possible from it yet.
+
+- ITERATION 139 (does_it_clump/, 'proceed'). If iteration 136's stickiness belonged to a clumping fluid: damping
+  2e4-2e8 x expansion today on cluster-galaxy scales (3e1-3e5 at z = 10) -> lumps freeze -> galaxies/clusters could
+  not form -> EXCLUDED. Smooth reading (property of space): SDSS DR16 growth shape chi2 3.35 / 2.83 / 2.31 (n = -1,
+  -0.75, -0.5) -> no discrimination; needed sigma8 0.854 / 0.874 / 0.900 -> next discriminator vs CMB/lensing sigma8.
+  Expectations HIT. Lesson: the medium must be smooth -- a property of space, not stuff.
