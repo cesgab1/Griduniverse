@@ -2639,3 +2639,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   neighbours pull harder.
 - This reproduces Chae+2020's external field effect claim on the same data; it is not independent.
 - Next: an independent environment measure (e.g., a group catalogue or tidal-field map).
+
+## Iteration 155 (does the extra pull affect light?)
+- Light feels the full extra pull: eta = 1.16-1.22 +/- 0.05 (sys range 1.02-1.39). Half (0.5) is excluded at > 10
+  sigma. The medium shapes space-time like ordinary gravity.
+- Isolated vs all lenses: +1.9 sigma higher in crowds, confounded by neighbours' mass: inconclusive. The low-mass bin
+  hints at dimming (-1.4 sigma), not claimed.

@@ -1,0 +1,13 @@
+A) eta = share of the extra pull (from rotation curves) that light feels; 1 = full, 0.5 = half
+  standard baryons  g_bar >= 1e-13 (PRIMARY) : eta = 1.223 +/- 0.045 (chi2 24.8/6); M* -0.1 dex: 1.387, +0.1 dex: 1.074; vs 0.5: +16.1 sigma, vs 1: +5.0 sigma
+  standard baryons  all points               : eta = 1.308 +/- 0.033 (chi2 43.9/14); M* -0.1 dex: 1.476, +0.1 dex: 1.157; vs 0.5: +24.8 sigma, vs 1: +9.5 sigma
+  + hot gas         g_bar >= 1e-13 (PRIMARY) : eta = 1.158 +/- 0.041 (chi2 10.0/6); M* -0.1 dex: 1.314, +0.1 dex: 1.016; vs 0.5: +15.9 sigma, vs 1: +3.8 sigma
+  + hot gas         all points               : eta = 0.814 +/- 0.023 (chi2 326.9/14); M* -0.1 dex: 0.920, +0.1 dex: 0.718; vs 0.5: +13.9 sigma, vs 1: -8.2 sigma
+
+B) isolated vs all galaxies (stellar-mass bins); ratio all/isolated of g_obs, inverse-variance mean over points
+  mass bin 1: matched points 14, g_bar 1e-15-2e-12; all/isolated = 0.898 +/- 0.072 (-1.4 sigma)
+  mass bin 2: matched points 15, g_bar 1e-15-4e-12; all/isolated = 0.995 +/- 0.057 (-0.1 sigma)
+  mass bin 3: matched points 15, g_bar 1e-15-4e-12; all/isolated = 1.095 +/- 0.054 (+1.8 sigma)
+  mass bin 4: matched points 15, g_bar 1e-15-4e-12; all/isolated = 1.117 +/- 0.046 (+2.5 sigma)
+  combined: all/isolated = 1.051 +/- 0.027 (+1.9 sigma); errors treated as independent (conservative: 'isolated' is a subset of 'all')
+  rule: lower by > 2 sigma -> dimming wins; higher -> confounded by neighbours' own mass, inconclusive
