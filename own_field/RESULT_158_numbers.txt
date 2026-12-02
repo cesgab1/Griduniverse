@@ -1,0 +1,9 @@
+N = 77
+(1) sanity: our vec5 vs Chae logeN_max: rho +0.16 (p 2.8e-01, N 50)
+(2) offset vs our field (N = 77):
+    vec5  : rho -0.106, p 0.360, bootstrap 95% [-0.33, +0.12]   <- PRIMARY
+    scal5 : rho -0.099, p 0.392, bootstrap 95% [-0.32, +0.14]
+    max5  : rho -0.096, p 0.407, bootstrap 95% [-0.33, +0.14]
+    vec10 : rho -0.129, p 0.262, bootstrap 95% [-0.36, +0.10]
+    regression: -0.003 (+/-0.015) x log e_N [-0.2 sigma]; satellite -0.041 (+/-0.035) [-1.2 sigma]
+    galaxies NOT in Chae's sample (N 27): rho -0.002, p 0.992

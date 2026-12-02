@@ -2656,3 +2656,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
 - Groups (Kourkchi & Tully 2017) for 77 SPARC galaxies: satellites are lowest (-0.056 dex vs alone, -1.5 sigma).
 - Regression on 50: the external-field term (-2.7 sigma) survives the satellite flag (-1.1 sigma), and the two are
   uncorrelated. This leans toward medium dimming, but is not decisive.
+
+## Iteration 158 (own external field from Kourkchi & Tully groups)
+- Own local field (5-10 Mpc) vs Chae's: rho = 0.16. Chae's is dominated by large-scale structure; ours is not.
+- Offset vs own local field: rho = -0.11 (p = 0.36); regression -0.2 sigma. NOT confirmed.
+- 'Dimming near neighbours' is downgraded. The ~20% galaxy-to-galaxy spread (154) remains, cause open.
+- A future test needs an independent large-scale field (peculiar-velocity reconstruction).
