@@ -2569,3 +2569,12 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   1.8-2.5x = 3.1-4.0 -> INCONCLUSIVE by rule. Independent reanalysis (Mistele+2024): stricter isolation + ETG masses
   x1.4 + hot gas -> no ETG/LTG difference to ~1e-14. Lesson: red/blue gap mostly neighbours + ordinary mass;
   'acceleration only' not overturned.
+
+- IDEA (Coalesce, Dec 1 2026: 'grid cells at the very centre of a black hole would never feel stress'). Notes:
+  (1) net PULL is zero at a centre (shell theorem; Earth's core g = 0) but PRESSURE/compression is maximal there
+  (Earth ~360 GPa); (2) in Einstein's black hole the centre r = 0 is a future MOMENT, not a place -- nothing can sit
+  there; tidal stretch grows without bound; (3) if cells have a minimum size, collapse stops at one-cell density ->
+  'regular' black holes (Bardeen, Hayward), gravastars, Planck stars: the core is a patch of UNIFORM vacuum tension
+  (de Sitter) -- tidal stress vanishes at the centre, matching the intuition; same kind of tension as the cosmic
+  n = -1 case (iteration 136). Tests are hard (core hidden): echoes (none, 123), shadow size (tiny), evaporation
+  end-states. Discussion only.
