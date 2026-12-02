@@ -2523,3 +2523,8 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
 - ITERATION 141 (aging/, 'continue'). Young tidal dwarfs (0.36-1 Gyr): dyn/bar ~1; NGC 1052 trail (collision ~8 Gyr
   ago; DF2 ~1.3, DF4 ~1, DF9 ~0.6) and FCC 224 (~10 Gyr, collision origin proposed): still ~1 -> no recovery within
   8-10 Gyr -> aging prediction FAILS (expectation HIT). Yield-stress analogy keeps only its static features.
+
+- ITERATION 142 (busy_neighbours/, 'proceed'). Chae+2021 Tables 2-3 (101 galaxies): fitted external effect vs static
+  environmental pull: Spearman +0.03; ratio falls with busyness (-1.8/-2.2 sigma) but that is a noise/ratio
+  artefact. No foam-like excess. Expectation 'no rise' HIT, 'flat' MISSED. Lesson: per-galaxy fits too noisy; need
+  region grouping + neighbours' velocity dispersions (group catalogue) to test motion vs pull.

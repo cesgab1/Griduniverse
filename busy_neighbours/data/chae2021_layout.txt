@@ -1,0 +1,1366 @@
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                              https://doi.org/10.3847/1538-4357/ac1bba
+© 2021. The Author(s). Published by the American Astronomical Society.
+
+
+
+
+Testing the Strong Equivalence Principle. II. Relating the External Field Effect in Galaxy
+              Rotation Curves to the Large-scale Structure of the Universe
+             Kyu-Hyun Chae1                 , Harry Desmond2             , Federico Lelli3   , Stacy S. McGaugh4      , and James M. Schombert5
+    1
+        Department of Physics and Astronomy, Sejong University, 209 Neungdong-ro Gwangjin-gu, Seoul 05006, Republic of Korea; KHC: chae@sejong.ac.kr,
+                                                                     kyuhyunchae@gmail.com
+           2
+             Astrophysics, University of Oxford, Denys Wilkinson Building, Keble Road, Oxford, OX1 3RH, UK; HD: harry.desmond@physics.ox.ac.uk
+                        3
+                          INAF, Arcetri Astrophysical Observatory, Largo Enrico Fermi 5, I-50125 Florence, Italy; FL: federico.lelli@inaf.it
+                        4
+                          Department of Astronomy, Case Western Reserve University, Cleveland, OH 44106, USA; SSM: ssm69@case.edu
+                               5
+                                 Department of Physics, University of Oregon, Eugene, OR 97403, USA; JMS: schombe@gmail.com
+                                 Received 2021 May 17; revised 2021 July 9; accepted 2021 July 29; published 2021 November 5
+
+                                                                                     Abstract
+             Theories of modiﬁed gravity generically violate the strong equivalence principle, so that the internal dynamics of a
+             self-gravitating system in freefall depends on the strength of the external gravitational ﬁeld (the external ﬁeld effect).
+             We ﬁt rotation curves (RCs) from the SPARC database with a model inspired by Milgromian dynamics (MOND),
+             which relates the outer shape of an RC to the external Newtonian ﬁeld from the large-scale baryonic matter
+             distribution through a dimensionless parameter eN. We obtain a > 4σ statistical detection of the external ﬁeld effect
+             (i.e. eN > 0 on average), conﬁrming previous results. We then locate the SPARC galaxies in the cosmic web of the
+             nearby universe and ﬁnd a striking contrast in the ﬁtted eN values for galaxies in underdense versus overdense
+             regions. Galaxies in an underdense region between 22 and 45 Mpc from the celestial axis in the northern sky have RC
+             ﬁts consistent with eN ; 0, while those in overdense regions adjacent to the CfA2 Great Wall and the Perseus−Pisces
+             Supercluster return eN that are a factor of two larger than the median for SPARC galaxies. We also calculate
+             independent estimates of eN from galaxy survey data and ﬁnd that they agree with the eN inferred from the RCs within
+             the uncertainties, the chief uncertainty being the spatial distribution of baryons not contained in galaxies or clusters.
+             Uniﬁed Astronomy Thesaurus concepts: Non-standard theories of gravity (1118); Modiﬁed Newtonian dynamics
+             (1069); Gravitation (661); Disk galaxies (391)
+             Supporting material: machine-readable tables
+
+
+                                    1. Introduction                                          Milgrom 2014, for reviews). In particular, the proposal of Skordis
+                                                                                             & Zlośnik (2021) appears particularly promising, as it can
+   General relativity and its Newtonian limit are unique in that
+                                                                                             reproduce the angular power spectrum of the cosmic microwave
+the internal gravitational dynamics of a self-gravitating system is
+                                                                                             background, as well as the linear matter power spectrum.
+unaffected by a constant external gravitational ﬁeld (Will 2014).
+                                                                                                There have been several attempts to test the EFE empirically
+This strong equivalence principle (SEP) is generally violated by
+                                                                                             (McGaugh & Milgrom 2013a, 2013b; Wu & Kroupa 2015; Hees
+Milgromian dynamics (MOND; Milgrom 1983), which alters
+                                                                                             et al. 2016; Haghi et al. 2016; Famaey et al. 2018), all of which
+Newton’s laws at low accelerations to explain the dynamics of
+                                                                                             ﬁnd better agreement with galaxy dynamics when the EFE is
+galaxies without resorting to dark matter (DM). Speciﬁcally,
+                                                                                             included. Recently, Chae et al. (2020b, hereafter Paper I) studied
+MOND violates local position invariance for gravitational
+                                                                                             the EFE in 153 rotationally supported galaxies from the Spitzer
+experiments because it is nonlinear even in the nonrelativistic
+                                                                                             Photometry and Accurate Rotation Curves (SPARC) database
+regime, so an external acceleration is expected to affect the
+internal dynamics of a system. This is known as the external                                 (Lelli et al. 2016). They presented both individual and statistical
+ﬁeld effect (EFE). The most prominent observable consequence                                 EFE detections from ﬁtting RCs with an AQUAL-inspired
+of the MOND EFE is that whereas isolated galaxies should have                                function, which contains the MOND external ﬁeld strength ge as
+asymptotically ﬂat rotation curves (RCs), galaxies in dense                                  a free parameter (see also Chae et al. 2021). They also showed
+environments should have declining RCs at large radius. Thus,                                that the median ge agrees with an independent estimate of the
+the EFE produces a smoking gun signature of MOND as                                          external ﬁeld strength from the galaxies’ large-scale environ-
+contrasted with Newtonian dynamics plus DM, as already                                       ments. This is a surprising result from the DM perspective
+emphasized in the ﬁrst paper proposing MOND (Milgrom 1983).                                  because the observed decline in the RCs occurs well within the
+   Nonrelativistic ﬁeld theories of gravity embodying the MOND                               tidal radius. Paper I, however, estimated the environmental
+EFE include the AQUAdratic Lagrangian (AQUAL) theory                                         external ﬁelds under the Λ cold dark matter (CDM) paradigm
+(Bekenstein & Milgrom 1984) and the quasi-linear MOND                                        using DM halos as surrogates of the MOND effects; this was
+(QUMOND) theory (Milgrom 2010). Relativistic theories, which                                 expedient because ge from the large-scale environment cannot be
+reduce to either AQUAL or QUMOND in the nonrelativistic limit,                               easily computed in AQUAL owing to its nonlinearity.
+are under active development (see Famaey & McGaugh 2012;                                        Here we use a formalism that quantitatively relates the
+                                                                                             decline of a galaxy’s RC to the strength of the Newtonian
+                                                                                             external ﬁeld gNe at its position. As gNe is sourced linearly, it
+                 Original content from this work may be used under the terms
+                 of the Creative Commons Attribution 4.0 licence. Any further                can be calculated by summing the Newtonian ﬁelds from the
+distribution of this work must maintain attribution to the author(s) and the title           large-scale distribution of baryons around the galaxy. Thus, the
+of the work, journal citation and DOI.                                                       EFE can be tested directly with the observable Newtonian
+
+                                                                                         1
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                    Chae et al.
+
+external ﬁeld, and the baryonic content of the nearby universe                                             Table 1
+can be studied as a by-product. The detailed calculation of the                                       Summary of Notations
+Newtonian external gravitational ﬁeld produced by the                       Notation                                               Meaning
+baryonic large-scale structure, for direct comparison with the
+                                                                             gNe                                       Newtonian external ﬁeld strength
+ﬁtted values, is the key advance of this work over Paper I.
+                                                                            gNe,ﬁt                                        gNe from ﬁtting the RC
+   In Section 2 we describe our formalism and RC-ﬁtting
+                                                                            gNe,env                                      gNe from the environment
+method, with technical details given in Appendix A. In                         eN                                                   gNe/a0
+Section 3 we describe our method for estimating the                          eN,ﬁt                                                 gNe,ﬁt/a0
+environmental Newtonian ﬁelds, ﬁrst with an approximate                     eN,env                                                gNe,env/a0
+all-sky calculation (Section 3.1) and then with a more detailed                 ẽ                                                e N ∣e N∣
+calculation within the Sloan Digital Sky Survey (SDSS)                        e˜fit                                            e N,fit ∣e N,fit ∣
+footprint (Section 3.2). We present our results in Section 4                  e˜env                                                  e N,env
+and discuss their implications in Section 5. In Appendix B, we
+provide tables of the ﬁtted parameters and the estimated
+                                                                            Note. The subscript “ﬁt” or “env” may be dropped when it is obvious from the
+Newtonian environmental ﬁeld strengths.                                     context. The RC-ﬁtted quantities allow negative values.
+
+                  2. Formalism and Fitting Method
+                                                                            hydrogen mass ratio, distance to the galaxy normalized by the
+   Our goal is to infer the external Newtonian ﬁeld directly from           SPARC-reported value, and inclination of the disk.
+the RCs of galaxies to compare it with the Newtonian ﬁeld                      We also revise our selection to maximize the sample size.
+estimated from their cosmic environment, so we need an EFE                  From the SPARC database of 175 rotationally supported galaxies
+model that is parameterized by eN ≡ gNe/a0, where a0 = 1.2 ×                within distance D  120 Mpc, the RCs of 163 galaxies have good
+10−10 m s−2 is the MOND acceleration scale (McGaugh et al.                  or acceptable quality (Q = 1 or 2). Out of these, 10 galaxies have
+2016; Lelli et al. 2017; Li et al. 2018; Chae et al. 2020a; Li et al.       low measured inclination angles of < 30°. Paper I excluded these
+2021). In Paper I we used an AQUAL-based model that was                     low-inclination galaxies for their analysis following McGaugh
+parameterized by e ≡ ge/a0, where ge is the MOND external                   et al. (2016) and thus used only 153 galaxies. Here we use all 163
+ﬁeld. In this model, the expected acceleration of a test particle           galaxies, including the low-inclination ones for the purpose of
+(V2/R for circular motion) is given by                                      enlarging the sample and since our Markov Chain Monte Carlo
+                        g = ne (gN a 0) gN ,                     (1 )       (MCMC) procedure allows the inclination angle to vary freely.
+                                                                            However, including or excluding low-inclination galaxies does
+where gN is the Newtonian internal gravitational ﬁeld (sourced              not affect our general results.
+by the galaxy itself) and νe(y) is given by Equation (6) of Paper I            Examining all posterior pdf’s, we ﬁnd that for one galaxy
+with y ≡ gN/a0 (see also Appendix A). This equation is based on             (UGC 06787) the pdf is double-peaked and the posterior distance
+the simple interpolating function (IF; Famaey & Binney 2005;                is an order of magnitude larger than the SPARC-reported value
+Chae et al. 2019) and the analytic solution of the AQUAL                    (D = 21 ± 5 Mpc). Its RC (from Noordermeer et al. 2007) has an
+equations in one dimension (Famaey & McGaugh 2012).                         unusual sinusoidal shape that is hard to ﬁt in any context, either
+   In the QUMOND formalism, one can analytically derive the                 with MOND (Li et al. 2018) or with DM halos (Li et al. 2020).
+ratio g/gN as a function of eN in one dimension. Incidentally, as           The galaxy has a strongly warped H I disk, so the RC shape
+shown in Appendix A, this ratio is equivalent to Equation (6) of            depends on the details of the warp modeling (the adopted radial
+Paper I with e2/(1 + e) = eN for nonnegative values of eN.                  variation of position angle and inclination). Considering the
+Thus, Equation (1) holds with the replacement of νe(y) with the             unreliable value of the best-ﬁt distance (and probably of ẽ ), we
+following:                                                                  drop this galaxy because we aim to compare the external
+                                                                            Newtonian ﬁeld with the location of galaxies on the large-scale
+                  1     1 2           De N ( y)     e N Ce N
+   ne N ( y ) =     +     De N ( y) +           -            ,   (2 )       structure of the universe. Thus, our analysis is based on a starting
+                  2     4                y          ∣e N∣ y                 sample of 162 SPARC galaxies. As illustrated in Figure 4 of
+                                                                            Paper I and discussed further in Appendix B, only RCs that reach
+where CeN º 1 + ∣eN∣ 4 and DeN ( y) º 1 + ∣eN∣ y . Note                     very low accelerations can probe the EFE. We select 143 galaxies
+that eN < 0 is unphysical (similarly to e < 0), but we allow it             as described in Appendix B. The ﬁtted ẽ values of these galaxies
+because the measured RCs may prefer negative values                         are compared with the cosmic large-scale structure.
+empirically. For typical eN < 0.01 and the acceleration range                  Considering the equivalence of Equations (2) and (A2) with
+probed by galactic RCs, the last term of Equation (2) mainly                e 1 + e = e˜ , we expect the ﬁtted value of ẽ from this work
+controls the EFE and scales almost linearly with eN ∣eN∣ .                  to agree with e 1 + e from Paper I. Figure 1 shows that there
+Thus, we deﬁne the ﬁtting parameter e˜ º eN ∣eN∣ . Our                      is a good match between the two for all galaxies except some at
+notations are summarized in Table 1.                                        large ẽ .
+   Values of ẽ for SPARC galaxies may be obtained simply                      We stress that our work is not speciﬁc to a particular MOND
+from e of Paper I through an analytically extended transforma-              theory because Equation (2) is valid in both AQUAL and
+tion such as e˜ = e 1 + e to include negative values. We                    QUMOND for the idealized one-dimensional case. In
+prefer, however, to obtain values of ẽ directly from ﬁtting                Appendix A, we show that Equation (2) is a good approx-
+Equation (2) to the RCs. Our procedure of obtaining probability             imation to numerical calculations in the AQUAL context. More
+density functions (pdf’s) of ẽ and galactic parameters is the              generally, Equation (2) can be viewed simply as a ﬁtting
+same as that of Paper I. The galactic parameters are mass-to-               function to characterize nonﬂat outer RCs; then, the extra free
+light ratio(s) of the disk (and the bulge if present), total gas-to-        parameter eN is expected to be equal to the external Newtonian
+
+                                                                        2
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                 Chae et al.
+
+                                                                                   large-scale structure just outside the Zone to reproduce both
+                                                                                   one- and two-point statistics of the density ﬁeld. In view of the
+                                                                                   approximate nature of this preliminary calculation, we estimate
+                                                                                   distances from the galaxy’s recession velocity in the rest frame
+                                                                                   of the cosmic microwave background assuming a Hubble
+                                                                                   constant of H0 = 73 km s−1 Mpc−1 (as assumed in SPARC;
+                                                                                   Lelli et al. 2016). We estimate stellar masses assuming a mass-
+                                                                                   to-light ratio of 0.64 in the KS band (consistent with 0.5 in the
+                                                                                   Spitzer [3.6] band as assumed in SPARC; McGaugh &
+                                                                                   Schombert 2014). We follow the prescription of Lavaux &
+                                                                                   Hudson (2011) for relating apparent and absolute magnitude.
+                                                                                   We remove sources with KS > 11.5, which are preferentially
+                                                                                   seen in the deeper 6dF and SDSS ﬁelds, and cut the catalog at
+                                                                                   200 Mpc. This leaves 54,483 galaxies out of 69,160 in total.
+
+                                                                                                 3.1.1. Adding the Intracluster Medium
+                                                                                      We also consider the hot intracluster medium of galaxy
+                                                                                   clusters. MCXC is a meta-catalog of 1743 X-ray-detected
+                                                                                   clusters from 12 separate catalogs, many of which derive from
+                                                                                   the ROSAT satellite (Voges et al. 1999). The catalog provides
+                                                                                   redshift, coordinates, X-ray luminosity L500 in the range 0.1–2.4
+Figure 1. Fitted ẽ values based on Equation (2) from this work are compared       keV standardized between component catalogs at a critical
+with e values based on Equation (A2) from Paper I for 152 overlapping              overdensity of 500, and the total mass M500. This ΛCDM-based
+galaxies.                                                                          mass is not suitable for our purposes here. In MOND, the mass
+                                                                                   that sources gNe,env is simply the total baryonic mass. The
+gravitational ﬁeld (in units of a0) only if the MOND paradigm                      observed baryonic masses of galaxy clusters, however, system-
+is essentially correct.                                                            atically disagree with the MOND-predicted total masses (from
+                                                                                   X-ray hydrostatic equilibrium) by a factor ∼2 (Sanders 1999).
+     3. The Newtonian Field from Baryonic Large-scale                              Recent X-ray data show a smaller discrepancy (Ettori et al.
+                        Structure                                                  2019), but it remains clear that MOND has a missing mass
+                                                                                   problem in cluster centers. This discrepancy may be driven by
+   We estimate the environmental Newtonian ﬁeld gNe,env by                         undetected baryons (such as very cold gas; e.g., Milgrom 2008),
+summing the contributions from baryonic mass in various forms                      massive sterile neutrinos (Angus et al. 2008), or a gravitating
+in the nearby universe. In MOND, gravitational collapse is                         scalar ﬁeld (Skordis & Zlośnik 2021). In the following, we will
+expected to become strongly nonlinear at high z (e.g.,                             estimate the MOND dynamical mass and use it to calculate
+McGaugh 2015), so the matter power spectrum at z ; 0 cannot                        gNe, env regardless of the nature of the missing cluster mass.
+be estimated analytically; one would need large-scale hydro-                          We begin with a scaling relation between L500 and the
+dynamical simulations in a fully ﬂedged MOND cosmology. We                         observed mass of X-ray-emitting gas (MX) from an X-ray ﬂux-
+therefore compile a census of observed baryonic structures to                      limited sample of 62 clusters (HIFLUGCS; Zhang et al. 2011):
+estimate their Newtonian accelerations directly. We use four main
+catalogs: the 2M++ galaxy catalog (Lavaux & Hudson 2011),                                              1014M (log(L 500 E (z )) - A) B
+the MCXC galaxy clusters catalog (Piffaretti et al. 2011), the                                 MX =            10                       ,          (3 )
+                                                                                                        E (z )
+Karachentsev galaxy catalog (Karachentsev et al. 2018; Kar-
+achentsev & Kaisina 2019), and the NASA-Sloan Atlas (NSA)6                         where A = 44.44, B = 1.11, and E(z) = 0.3(1 + z)3 + 0.7. We
+of galaxies. 2M++ and MCXC are used for the approximate                            then build a scaling relation between the observed gas mass and
+all-sky calculation of gNe,env (Section 3.1), while MCXC,                          the MOND dynamical mass (MMOND) using the results of the
+Karachentsev, and the NSA are used for the more detailed                           hydrostatic equilibrium analysis of Angus et al. (2008) for 26
+calculation within the SDSS footprint (Section 3.2).                               X-ray-emitting clusters,
+
+                 3.1. An All-sky Estimate of gNe,env                                        log (MMOND M) = C + D log (MX M) ,                   (4)
+   We begin with an approximate all-sky calculation of gNe,env                     ﬁnding C = 3.814 and D = 0.728 to provide a good ﬁt to
+to give a sense of its magnitude and investigate its angular                       their data.
+variation. This is based primarily on 2M++ (Lavaux &                                  The results for the clusters’ masses and hence gNe,env are not
+Hudson 2011), an all-sky catalog comprising the Two Micron                         signiﬁcantly altered if we use the L500 − MX relation of Mantz
+All Sky Survey (2MASS) Redshift Survey (2MRS), the Six                             et al. (2016) instead of Equation (3), or if we use the results of
+Degree Field Galaxy Redshift Survey Data Release 3                                 Angus et al. (2008) to convert M500 from MCXC directly to
+(6dFGRS-DR3), and the SDSS Data Release 7 (DR7). The                               MMOND. The latter approach has two disadvantages: (1) it is
+catalog reaches a depth of KS  11.5 over the full sky and                         more sensitive to the ΛCDM-driven choice to measure the
+KS  12.5 in the 6dF and SDSS regions. The Galactic plane                          mass within a critical overdensity of 500, and (2) it involves an
+Zone of Avoidance is populated with mock galaxies by cloning                       implicit LX − M500 scaling relation assumed by the MCXC
+                                                                                   team. MMOND is a factor of several lower than M500, so it is
+6
+    https://www.sdss.org/dr13/manga/manga-target-selection/nsa/                    important not to use M500 directly.
+
+                                                                               3
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                               Chae et al.
+
+                  3.1.2. Total Gravitational Field                        too faint to be measured by the survey. We use the triple-
+                                                                          Schechter ﬁt to the Li & White (2009) stellar mass function
+   We calculate gNe,env by linearly summing the gNe values of
+each of the objects in the combined catalog. For galactic                 (SMF)7 to model stellar masses for mock galaxies. In
+sources—and clusters beyond R500—we treat the sources as                  particular, we take 80 logarithmically uniform bins in stellar
+point objects because the distances between the source and test           mass Må between 105 and 1013 Me and 50 linear bins in
+points typically greatly exceed the dimensions of the source              distance D between 11 and 500 Mpc. In each {Må, D} bin we
+objects themselves. In case a test point is a distance d < R500           use the SMF to calculate the expected number of galaxies. We
+from the center of a cluster, we scale the gNe,env contribution of        then assign absolute r-band magnitudes to these mock galaxies
+the cluster by a factor (d R500 )3, i.e., approximating the cluster       using the scaling relation
+density as uniform. This does not appreciably affect the results.
+As our primary interest here is in the angular variation of                                  Mr = E log (M M) + F ,                            (6 )
+gNe,env, we calculate it on a healpix (Górski et al. 2005) grid
+of nside = 54 (ΔR.A., Δdecl. ; 1°) every 1.5 Mpc in line-                 with E = − 1.991, F = − 0.265, and a Gaussian scatter in Mr of
+of-sight distance out to 150 Mpc. To remove numerical                     0.385 dex, ﬁtted directly from the NSA data, and convert to
+artifacts, we exclude source objects within 10 kpc of a test              apparent magnitude in the same manner as for 2M++. We
+point when evaluating gNe,env at that point.                              conservatively consider the galaxies visible to SDSS to be
+   As we discuss in detail below, many sources are neglected in           those with mr < 17.6. This lets us calculate the average fraction
+this method so that gNe,env is underestimated on average. This            of the total stellar mass that is included in each radial bin when
+underestimation is not, however, expected to be a strong                  using the NSA catalog directly; the remaining mass must now
+function of sky position, so the calculation should be sufﬁcient          be added back in so that gNe,env is not biased low at large D.
+to estimate the relative variation of gNe,env with {R.A., decl.}.         Ideally a similar completeness correction would be applied to
+                                                                          the galaxy cluster catalog. We do not attempt this here because
+  3.2. A More Precise Estimate within the SDSS Footprint
+                                                                          the cluster mass function is not well characterized, but note that
+   We can calculate gNe,env in greater detail within the SDSS             the higher intrinsic brightness of galaxy clusters makes them
+footprint, where deeper photometry is available. For this purpose         visible to much larger distances than individual galaxies, so we
+we use the NSA, a value-added catalog based primarily on SDSS             expect the problem to be less severe.
+data. We calculate gNe,env within two regions deﬁned by                      While the above calculates the one-point function of the
+{128 < R.A./deg < 230, 0 < decl./deg < 60} and { − 25 < R.                missing mass, its two-point function (i.e., clustering) is also
+A./deg < 25, − 9 < decl./deg < 30}. We use ELPETRO_MASS                   relevant to the gNe,env that it produces. To model this, we
+to estimate stellar mass and ZDIST with H0 = 73 km s−1 Mpc−1              consider the two most extreme scenarios: we assume either that
+to estimate distances. We only cut sources with D > 500 Mpc, to
+                                                                          the mock galaxies are randomly distributed in space within
+ensure that we include sufﬁcient long-range contributions to
+                                                                          each distance annulus (i.e., unclustered) or that they are
+gNe,env. The intracluster medium is added in the same way as in
+                                                                          satellites of the galaxies included in the NSA so that they may
+Section 3.1.1. In addition, we develop a probabilistic Monte
+                                                                          be considered coincident with them (i.e., maximum clustering).
+Carlo framework to propagate uncertainties in various input
+quantities into gNe,env, as described in more detail below.               These models bracket the full range of possible clustering
+   In the Local Volume (D < 11 Mpc), we replace the NSA                   strengths; we will refer to them as the “no clustering” and “max
+with the catalog of Karachentsev et al. (2018), which is                  clustering” models, respectively.
+complete above a B-band absolute magnitude of about −12                      For the “max clustering” method we multiply the mass of
+mag and therefore contains fainter galaxies across the sky. It            each NSA galaxy by the reciprocal of the mass fraction
+also provides both K-band luminosities and H I masses. We                 calculated above for the corresponding distance bin, so that the
+estimate stellar masses from K-band luminosities, again                   correct total amount of mass is modeled in each bin. For the
+adopting M/L = 0.64, and cold gas masses from H I masses                  “no clustering” method we explicitly add mock galaxies with
+using the molecular gas correction of McGaugh et al. (2020):              mr > 17.6 to our source catalog before calculating gNe,env; this
+                                                                          is done separately for each mass and distance bin described
+ log (Mgas M) = log (MHI M + 0.07M* M) + log (1.38).                   above, and the galaxies are given random positions within the
+                                                     (5 )                 bin. This primarily increases the uncertainty in gNe,env when the
+                                                                          random positions of the mock galaxies are marginalized over
+If only an upper limit on MHI is recorded in the catalog, then we         by Monte Carlo sampling, while the “max clustering” method
+estimate it from a scaling relation with Må (see Section 3.2.2),          primarily boosts gNe,env. We ﬁnd this boost to gNe,env to be
+with a cap at 0.8 MHI,max (this choice does not affect gNe,env            ∼0.1 dex, and hence not negligible. On the other hand, altering
+appreciably). The ﬁnal Karachentsev catalog contains 1109                 the widths of the mass or distance bins, the functional form of
+galaxies to a sufﬁciently low mass that a correction for galaxies         the SMF (within reasonable limits), or the minimum stellar
+below the completeness limit is unnecessary.                              mass down to which mock galaxies are included has a
+                                                                          negligible effect on the results. Note that these methods for
+      3.2.1. Adding Galaxies below the SDSS Detection Limit               adding undetected galaxies preserve any over- or under-
+                                                                          densities in galaxy number counts within the NSA as a
+   The SDSS is limited to mr < 17.77 (mr < 17.6 conserva-                 function of distance, allowing them to manifest as a distance or
+tively), so galaxies of increasing stellar mass are progressively         other environment dependence of gNe,env.
+absent from the NSA at larger distances. If not corrected for,
+this would cause the average value of gNe,env to fall with                7
+                                                                             This agrees well with the elliptical Petrosian SMF of the NSA (Stiskalek
+distance. To mitigate this selection bias, we add mock galaxies           et al. 2021).
+
+                                                                      4
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                      Chae et al.
+
+                   3.2.2. Adding Gas to Galaxies                         spacing is reduced to 2.5 Mpc, if the SMF of Li & White
+   Galaxies contain an appreciable amount of gas, either “cold”          (2009) is replaced by that of Moffett et al. (2016) or Bernardi
+(T  104 K) gas, residing in star-forming atomic or molecular            et al. (2013), or if the grid cells are uniformly spaced in D2
+disks, or “hot” (T  105 K) gas, residing in X-ray-emitting              rather than D so that ﬁner structure is resolved at smaller D.
+ionized halos. The gas content depends on both stellar mass              This indicates that the manner in which mass is distributed
+and morphology, with low-mass late-type galaxies having a                outside the SDSS footprint is not critical for the gravitational
+larger fraction of cold gas and high-mass early-type galaxies            ﬁeld within it, although it is important that the correct mass on
+having a larger fraction of hot gas.                                     average is modeled.
+   To model the gas content of our source galaxies, we begin by
+estimating the galaxy type as a function of its stellar mass.
+From Henriques et al. (2015), the early-type fraction is given                      3.2.4. Adding Cosmological Missing Baryons
+by fearly  0.28 log (M M) - 2.12. We use this as a
+                                                                            The above method accounts for baryons in each of the forms
+probability to assign an early-type or late-type ﬂag to each
+                                                                         in which they are readily visible: stars, cold and hot gas in
+source galaxy, separately within each Monte Carlo realization
+                                                                         galaxies, and an X-ray-emitting intracluster medium. However,
+of the model so that the uncertainty it induces is naturally
+                                                                         there may be “missing baryons” not found in one of these forms.
+propagated into gNe,env. For late-type galaxies, the gas mass is
+                                                                         This is a necessity in ΛCDM, where Ωb is known precisely from
+given by
+                                                                         the cosmic microwave background but found to be much larger
+        Mg,cold = 11, 500 (M M)0.54 + 0.07 M ,             (7 )       than that implied by a census of visible mass locally (e.g., Shull
+                                                                         et al. 2018). The result for Ωb is likely to hold in a MOND
+where the ﬁrst and second terms in the sum consider,                     cosmology as well, where at early times (e.g., during big bang
+respectively, atomic (Lelli et al. 2016) and molecular                   nucleosynthesis) the high average density of the universe makes
+(McGaugh et al. 2020) gas. For early-type galaxies, the gas              the MOND modiﬁcation to gravity ineffective. This is, however,
+mass is instead given by                                                 subject to the considerable uncertainty in MOND cosmology,
+                                                                         stemming largely from the unknown relativistic parent theory;
+       log (Mg,hot M) = 1.47 log (M M) - 5.414.            (8)        see, e.g., Famaey & McGaugh (2012). In the case of the
+                                                                         relativistic MOND theory of Skordis & Zlośnik (2021), we
+We derived this scaling relation considering 94 early-type               expect big bang nucleosynthesis to work in MOND in nearly the
+galaxies with hot gas masses from the Chandra X-ray                      same way as in ΛCDM, so the missing baryons problem should
+observatory (Babyk et al. 2018) and stellar masses from our              be analogous in both cosmologies.
+own WISE photometry (following the same procedures as in                    We adopt the census of baryons from Shull et al. (2018),
+Lelli et al. 2016), adopting Må/LW1 = 0.7 as appropriate for             who ﬁnd that baryons in the forms we explicitly model amount
+early-type galaxies (Schombert et al. 2019). We take a scatter           to ∼ Ωb/8 (with Ωb ; 0.046; Macquart et al. 2020), meaning
+in both log (Mg,cold M) and log (Mg,hot M) of 0.2 dex and add          that there are potentially ∼8× more baryons than we have
+gas masses in the same way to the faint mock galaxies of                 included so far. As an additional consistency check on our
+Section 3.2.1.                                                           mass model, we calculate that it produces total densities of all
+                                                                         baryonic components within the SDSS footprint that are
+     3.2.3. Adding Baryonic Mass outside the SDSS Footprint              approximately consistent with the results of Shull et al.
+                                                                         (2018). Similarly to our method for adding faint galaxies, we
+   Thus far, our catalog of gNe,env sources is all-sky within 11         consider two extreme clustering models for these missing
+Mpc but restricted to the SDSS footprint beyond that. Since              baryons: (1) they are completely unclustered (or equivalently
+gravity is a long-range force, this will lead to an under-               nonexistent) and so do not alter gNe,env, or (2) they are
+estimation of gNe,env on average at D > 11 Mpc and a spurious            maximally clustered with the structures we model and equally
+dependence of gNe,env and its direction on sky position within           distributed between them, causing a uniform increase in the
+the NSA footprint. To mitigate this effect, we add a uniform             magnitude of the gNe,env ﬁeld by a factor of 8.
+grid of mass outside the SDSS footprint out to 500 Mpc. We                  Our assumption is that the cosmological missing baryons are
+calculate the density of this grid by integrating the SMF over           too far from the centers of galaxies and clusters to appreciably
+all masses, including the corrections for cold and hot gas as a          alter their measured kinematics. This is reasonable even for the
+function of stellar mass as described above, as well as adding           “max clustering” model because the scales involved in
+in the average density of cluster mass. This gives ρtot =                calculating gNe,env (10 Mpc) are much larger than those over
+108.549 Me Mpc−3. We use a Cartesian grid of spacing 5 Mpc               which kinematics can be probed (<Mpc). These missing
+in each direction, so that each grid cell has a mass of                  baryons are therefore fully independent of those potentially
+4.4 × 1010Me. To soften its gNe contribution, we assume this             invoked in Section 3.1.1 to explain the dynamical masses of
+mass to have a spherical Gaussian density proﬁle with width              clusters. Nevertheless, it is possible that the potential missing
+σ = 1.25 Mpc, so that the gravitational ﬁeld it sources at a             baryons inside clusters may account for some fraction of the
+displacement r from its center is                                        cosmological missing baryons, leading us to overestimate
+                                                                         gNe,env when multiplying by a factor of 8. This effect is,
+                GM ⎛ ⎛ r ⎞            2 r        r2                      however, small (∼10%), and the “max clustering” model is
+  gN (r ) = -       ⎜erf⎜     -⎟          exp ⎛ - 2 ⎞ ⎞⎟ rˆ. (9)
+                                               ⎜       ⎟
+
+                 r2 ⎝ ⎝ 2 s ⎠         p s     ⎝ 2s ⎠ ⎠                   intended to give an upper bound on plausible gNe,env values, so
+                                                                         that it brackets the possible range along with the “no
+This can have a ∼0.2 dex effect on gNe,env and tends to reduce           clustering” model. In fact, the difference between MX and
+variation in gNe,env with distance owing to the homogeneity of           MMOND in clusters may be due to neutrinos or a massive scalar
+the grid mass. The result is not signiﬁcantly altered if the grid        ﬁeld rather than dark baryons.
+
+                                                                     5
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                          Chae et al.
+
+                   3.2.5. Modeling Uncertainties                          the median. This seems qualitatively consistent with an EFE
+                                                                          interpretation of the ẽ values from RC ﬁts. The situation is
+    Finally, it is important to estimate the uncertainty in gNe,env
+                                                                          more complex at R < 22 Mpc owing to a ﬁnger-like structure
+due to uncertainties in our baryonic mass model of the
+                                                                          toward α = 190°, which varies with height and disappears at
+universe. This includes uncertainties in the scaling relations
+                                                                          Z > 11 Mpc. The precise geometry of this structure may affect
+that we use to determine gas and cluster masses, the locations
+                                                                          the ẽ values in a way that cannot be simply inferred by looking
+of mock galaxies above the magnitude limit of SDSS, and the
+                                                                          at projected maps. However, note that the two “golden
+basic properties of the source objects themselves (e.g.,
+                                                                          galaxies” NGC 5033 and NGC 5055 highlighted in Paper I
+distances and stellar masses). Our Monte Carlo framework
+                                                                          are near the Virgo Supercluster, while the control galaxy NGC
+makes it easy to propagate these uncertainties: at each test point
+                                                                          6674 is in the underdense ring. The other control galaxy NGC
+we evaluate gNe,env 2000 times, in each case randomly
+                                                                          1090 is in the southern sky, so it is not included in Figure 2.
+sampling from the distributions describing the input variables.
+                                                                             Figure 3 shows the distribution of ẽ versus cylindrical radius R
+This is a sufﬁcient number for convergence of the gNe,env pdf’s.
+                                                                          for the 126 SPARC galaxies within the cylindrical space.
+    We use a 30% uncertainty in Må and MMOND, describing
+                                                                          It is evident that galaxies in the underdense region at
+uncertainties in stellar mass-to-light ratios and the calculation
+                                                                          22 Mpc < R < 45 Mpc have low values of ẽ consistent with zero
+of the MOND dynamical mass of galaxy clusters. We use a 0.2
+                                                                          environmental ﬁelds. The median value within this radial bin is
+dex scatter in cold and hot gas masses of galaxies and 0.4 dex                   +0.015
+in cluster masses to account for the additional uncertainty in the
+                                                                          0.016-  0.027 (with bootstrap uncertainties), thus consistent with
+                                                                          no-EFE detection as expected from the large-scale distribution of
+conversion from X-ray luminosity to hot gas mass. Following
+                                                                          galaxies. On the other hand, galaxies in a radial bin at R > 45
+Lelli et al. (2016), distance uncertainties are based on the
+                                                                          Mpc, in which the CfA2 Great Wall and the Perseus−Pisces
+following scheme (suitable for Hubble-ﬂow distances): 30%
+                                                                          Supercluster are located, display a median value of
+for D < 20 Mpc, 25% for 20  D/Mpc < 40, 20% for 40                                  +0.030
+                                                                          e˜ = 0.103-   0.008 , signiﬁcantly different from zero at ∼ 13σ. This
+D/Mpc < 60, 15% for 60  D/Mpc < 80, and 10% for
+                                                                          shows a striking contrast with the middle bin. The majority of the
+D > 80 Mpc.
+                                                                          galaxies in the third bin, indeed, are associated with the CfA2
+    The remaining uncertainties derive from the assignment of
+                                                                          Great Wall or the Perseus−Pisces Supercluster.
+an early-type/late-type ﬂag to each galaxy and the distribution
+                                                                             These results demonstrate qualitative consistency between
+of faint mock galaxies within each distance bin in the “no
+                                                                          the Newtonian external ﬁeld inferred from galactic RCs and the
+clustering” model for ﬁlling in faint galaxies. We note that the
+                                                                          large-scale galaxy distribution. To make a more detailed
+“no clustering” model for cosmic missing baryons is different
+                                                                          comparison, Figure 4 shows a full-sky Mollweide projection of
+from that for faint mock galaxies in that it does not discretize
+                                                                          the mean environmental ﬁeld gNe,env from the 2M++ plus
+the missing mass and assign it a random position. The
+                                                                          MCXC calculation (Section 3.1) over different distance bins:
+uncertainty induced by cosmic missing baryons is therefore
+                                                                          0 < D/Mpc < 11, 11 < D/Mpc < 30, 30 < D/Mpc < 60, and
+entirely in the systematic difference between the “no cluster-
+                                                                          60 < D/Mpc < 120. These are chosen to represent (1) the
+ing” and “max clustering” models. We summarize the resulting
+                                                                          Local Volume, (2) the remainder of the overdense region we
+gNe,env distribution over all Monte Carlo realizations at each
+                                                                          identify in the SDSS footprint (see Section 4.2), (3) the
+test point by its mean and standard deviation.
+                                                                          underdense region farther out, and (4) the CfA2 Great Wall and
+    We evaluate gNe,env at the positions of the Karachentsev and
+                                                                          the Perseus−Pisces Supercluster regions. Note that here we use
+NSA galaxies themselves out to 150 Mpc to assess its trend with
+                                                                          three-dimensional distance D from the Milky Way, rather than
+environment and distance, and at the positions of the SPARC
+                                                                          cylindrical radius R, to provide an alternative perspective.
+galaxies for a direct comparison with gNe,ﬁt. We exclude from
+                                                                          Again we ﬁnd qualitative agreement between the RC-ﬁtted
+the source catalog the test galaxy under consideration, either by
+                                                                          ﬁeld gNe,ﬁt and the environmental ﬁeld gNe,env in terms of their
+simply masking out the corresponding galaxy from the source
+                                                                          spatial variations. In particular, the Local Void (Tully et al.
+array (for a Karachentsev or NSA galaxy) or, for a SPARC
+                                                                          2019) is clearly visible as the blue regions with low values of
+galaxy, by using NED to determine whether it is in the NSA and
+                                                                          gNe,env at D < 11 Mpc; galaxies within the void tend to have
+an R.A./decl. match with tolerance 0.1 deg to determine whether
+                                                                          values of gNe,ﬁt below the average, as expected.
+it is in the Karachentsev catalog.
+
+                                                                               4.2. Quantitative Comparison in the SDSS Footprint
+                           4. Results
+                                                                             We now consider a quantitative comparison of ẽ with the
+   4.1. Qualitative Consistency with Large-scale Structure
+                                                                          environmental ﬁeld estimated in Section 3.2. To begin, we
+   We consider a cylindrical space of radius R = 150 Mpc and              calculate gNe,env at the positions of the Karachentsev and NSA
+height Z = 50 Mpc in the northern sky (decl. δ > 0°), where the           galaxies themselves out to 150 Mpc. This provides a fair
+vast majority of ﬁtted galaxies (126) are located. In Figure 2,           tracing of the gravitational ﬁeld over the nearby large-scale
+the SPARC galaxies are projected on the equatorial plane of               structure. Figure 5 plots the mean gNe,env values as a function of
+this cylindrical space, together with galaxies from the 2M++              distance. We use here the “max clustering” model, which we
+catalog (Lavaux & Hudson 2011). At 22  R/Mpc  45, there                 will ﬁnd below to match the ﬁtted values better than the “no
+is an underdense region in which SPARC galaxies tend to give              clustering” case, although the qualitative trends are the same.
+lower ẽ values than the median. At 45  R/Mpc  100,                     We see that gNe,env falls from D = 0 to D ; 50 Mpc and then
+instead, there are two massive structures: the CfA2 Great Wall            rises again out to ∼100 Mpc before leveling off. For both
+(Geller & Huchra 1989) toward R.A. α ; 180° and the Perseus               D < 40 Mpc and 80 < D/Mpc < 120, gNe,env is signiﬁcantly
+−Pisces Supercluster (Joeveer & Einasto 1978) toward                      larger toward α ; 180° than elsewhere, indicating excess
+α ; 45°. Several SPARC galaxies are located in these                      structure in that direction. This is largely due to the Virgo
+overdense structures and tend to give a higher ẽ value than              Cluster at small distance and the CfA2 Great Wall at D ; 100
+
+                                                                      6
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                                Chae et al.
+
+
+
+
+Figure 2. The top left panel shows a map of galaxies in a cylindrical space of the northern sky with a radius of 150 Mpc and a height of 50 Mpc. Galaxies are taken
+from the 2M++ catalog (accepting only those brighter than 11.5 in K-magnitude to prevent any direction bias), and the area of each point is proportional to the stellar
+mass of the galaxy. SPARC galaxies with external Newtonian ﬁelds from RC ﬁts are indicated by colored points. External Newtonian ﬁelds higher and lower than the
+median (e˜ = 0.053) are shown in red and blue, respectively, and the opacity of the point is proportional to ∣e˜ - 0.053∣/(uncertainty of ẽ ). The central R < 45 Mpc
+region is sliced and zoomed-in in the other panels. These panels show an overdensity−underdensity contrast in the two opposite directions of R.A. α = 180° and 0°.
+Two “golden” galaxies and one control galaxy from Paper I are indicated. The ﬁrst ring-like region with R = (22, 45) Mpc is relatively underdense, and the ﬁtted ẽ
+values are mostly lower in this region. The second ring-like region of R = (45, 100) Mpc includes the CfA2 Great Wall and the Perseus−Pisces Supercluster. The
+ﬁtted ẽ values are mostly higher in this region.
+
+
+Mpc. The part of the SDSS footprint in the Southern Galactic                              We now evaluate gNe,env at the positions of the SPARC
+Cap ( − 25° < α < 25°, − 9° < δ < 30°) has a weaker ﬁeld on                            galaxies. Restricting to the SDSS footprint retains 109 SPARC
+the whole, especially at D ; 20 Mpc, where it can be seen as a                         galaxies, although only 90 of these have a measured ẽ
+disjoint band of low-gNe,env points. Very similar trends are seen                      satisfying the cut x0,3 < − 10.6. Figure 6 shows log (eN,env )
+if the distance D is replaced by the cylindrical distance R                            for the SPARC galaxies as a function of distance, including
+adopted in Figures 2 and 3.                                                            their full uncertainties, for both the “no clustering” and “max
+
+                                                                                  7
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                                Chae et al.
+
+
+
+
+Figure 3. RC-ﬁtted values of ẽ vs. the cylindrical radius deﬁned in Figure 2 for 126 SPARC galaxies in the northern hemisphere. The size of a dot is inversely
+proportional to the uncertainty on ẽ . The light-red band shows the median value and its uncertainty for all galaxies shown in Figure 12. The red bars show median
+values (black line) and their uncertainties in three radial bins. The number of galaxies in each radial bin and their median values with bootstrap 1σ uncertainties are
+indicated at the top. ẽ is systematically lower in the underdense second bin and higher in the third bin.
+
+clustering” models. Although the statistical uncertainties are                         Pearson’s linear correlation coefﬁcient r. Because e˜fit has a large
+considerable, the distance trend is still clearly visible, as is the                   uncertainty ranging from 0.004 to 0.194 with a median value of
+factor ∼8 difference between the two clustering models driven                          0.047 for these galaxies, we expect the correlation to be weak. In
+by the inﬂuence of baryons not found in stars, cold gas, or the                        Figure 9 we compare the measured correlation coefﬁcient with
+intracluster medium.                                                                   the expected distribution from a Monte Carlo simulation. This
+   Figure 7 exhibits individual values of e˜fit against e˜env for the                  simulation assumes that e˜fit = e˜env fundamentally, with e˜fit
+sample of 90 SPARC galaxies as a function of distance.                                 scattered by the error budgets of both quantities. For e˜env we
+Remarkably, the median value of e˜fit from rotation-curve ﬁts is                       use the mean of the “max clustering” and “no clustering” values.
+well within the allowed values from the two clustering models.                         For the uncertainty of e˜env , we take the average of the statistical
+This is highly nontrivial because, in a general DM context, ẽ is                      errors of the “max clustering” and “no clustering” cases for the
+merely a ﬁtting parameter to describe the outer shapes of RCs. It                      statistical error and one-half of the difference between the “max
+could have taken a value across orders of magnitude, so there is                       clustering” and “no clustering” cases for the systematic error.
+no a priori reason why its median value should lie within the                          For the uncertainty of e˜fit , we take the measured values (see
+boundaries of the e˜env calculation from the large-scale distribu-
+                                                                                       Appendix B) for the statistical error and 0.02 for the systematic
+tion of baryonic matter. Moreover, both e˜fit and e˜env are lower
+                                                                                       error of our model (see Section A.2). These errors are added in
+than average in the underdense region 30 < D/Mpc < 60 while
+                                                                                       quadrature for each galaxy, with the result used to scatter e˜fit in
+clearly higher than average in the overdense region D > 60 Mpc,
+consistent with the trend of e˜fit for all 126 galaxies within Z < 50                  each Monte Carlo realization.
+Mpc in the northern sky shown in Figure 3.                                                 We ﬁnd the measured coefﬁcient of r = 0.057 to agree well
+   To check the agreement between e˜fit and e˜env in more detail,                      with the distribution from the mock data, with a 27%
+Figure 8 shows the distribution of their differences. Remark-                          probability of a lower r under the hypothesis e˜fit = e˜env . The
+ably, there is an excellent statistical match between e˜fit and e˜env                  mock data have an rms scatter of 0.077 ± 0.008 for e˜fit . This is
+of the “max clustering” case, while there is some tension with                         about 3/5 of the measured scatter for this sample, indicating
+the “no clustering” case. This result suggests that accounting                         that the uncertainties of e˜fit and/or e˜env may be somewhat
+for missing baryons is important in MOND. Moreover, it                                 underestimated. Regardless of the precise error model, it is
+agrees with previous indications that the missing baryons are                          clear that the theoretically expected correlation between e˜fit and
+likely signiﬁcantly correlated with galaxies and groups (e.g.,                         e˜env values of individual galaxies cannot be directly inferred
+Nicastro et al. 2018; Das et al. 2019, 2020; Lim et al. 2020).                         given the current observational uncertainties. The existing data,
+   Finally, we check directly the correlation between e˜env and e˜fit                  however, are consistent with the existence of an intrinsic
+for the sample of 90 galaxies shown in Figures 7 and 8 using                           correlation between e˜fit and e˜env .
+
+
+                                                                                  8
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                            Chae et al.
+
+
+
+
+Figure 4. All-sky distributions of the environmental ﬁeld gNe,env from 2M++ galaxies and MCXC clusters in Mollweide projection and equatorial coordinates
+averaged across various distance ranges. The locations of SPARC galaxies with independent estimates of gNe from RC ﬁts are shown: red and blue points indicate
+e˜fit  0.053 and e˜fit < 0.053, respectively; the opacity of the point increases with ∣e˜fit - 0.053∣/(uncertainty in e˜fit ) as in Figure 2.
+
+
+
+
+Figure 5. Variation of eN,env with distance for the galaxies in the NSA and          Figure 6. Variation of eN,env with distance for the SPARC galaxies within the
+Karachentsev catalogs. Individual galaxies are color-coded by right ascension        NSA footprint. The “max clustering” model (blue) assumes that missing
+(R.A.). The black lines show the mean trend (solid) and standard deviation           baryons are effectively coincident with observed structures, while the “no
+(dashed) in bins of distance. This plot assumes the “max clustering” model for       clustering” model (orange) distributes them uniformly in space. See
+the missing baryons (see Figure 6).                                                  Section 3.2.1 for details.
+
+
+                   5. Discussion and Conclusion                                      (Figure 2). The ﬁtted values are consistent with zero in an
+  Using a simple, generic ﬁtting function (Equation 2), we                           underdense ring region at cylindrical radii 22 Mpc < R < 45 Mpc,
+investigate the EFE in the RCs of 143 SPARC galaxies, using                          while they are a factor of two higher than the average external
+a dimensionless parameter ẽ related to the external Newtonian                       ﬁeld at or near the CfA2 Great Wall and the Perseus−Pisces
+gravitational ﬁeld. We ﬁnd that ẽ is well correlated with the                       Supercluster (Figure 3). In this high-density region the EFE is
+observed large-scale structure of baryonic mass distribution                         statistically detected at ∼13σ. The correlation between e˜fit and
+
+                                                                                 9
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                                    Chae et al.
+
+
+
+
+Figure 7. The external Newtonian gravitational ﬁelds from RC ﬁts (dots with error bars), parameterized by ẽ , are compared with those from the large-scale distribution
+of baryonic matter (blue band) as a function of distance to 90 SPARC galaxies that probe the low-acceleration regime and are within the SDSS footprint. The size of
+each black dot is inversely proportional to its statistical uncertainty. The median value of e˜fit and the associated uncertainty are represented by the light-salmon band.
+The medians and associated bootstrap uncertainties in four distance bins are shown by red bars, with the values indicated at the top. The blue band is obtained
+considering the “no clustering” (dashed line) and “max clustering” (solid line) models for the missing baryons (see Section 3.2.1), interpolating between the e˜env values
+recorded at the location of each SPARC galaxy. The thin blue lines show the statistical 1σ uncertainty for each clustering model. The agreement of e˜env with the
+median values of e˜fit is remarkable and not expected a priori outside a MOND context.
+
+
+
+
+Figure 8. Statistical comparison of e˜fit and e˜env for the subsample of 90 SPARC galaxies shown in Figure 7. The “max clustering” and “no clustering” cases (see
+Section 3) are considered. The excellent statistical match with the “max clustering” model indicates that “missing” cosmic baryons are strongly correlated with
+observed structures.
+
+
+large-scale structure extends qualitatively across the whole sky                         baryonic mass distribution in the nearby universe (using the
+(Figure 4).                                                                              2M++, NSA, Karachentsev, and MCXC catalogs). We include
+   Next, we compare the RC-ﬁtted values of ẽ with fully                                 corrections for undetected galaxies below the magnitude limits
+independent estimates of the Newtonian ﬁelds from the                                    of the surveys, for cold and hot gas in galaxies, for the
+
+                                                                                   10
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                       Chae et al.
+
+                                                                                           is predicted by MOND modiﬁed gravity theories, supplement-
+                                                                                           ing the evidence for the EFE (and a fortiori a violation of the
+                                                                                           SEP) presented in Paper I. This correlation is nontrivial from
+                                                                                           the ΛCDM point of view. It is not naturally expected that the
+                                                                                           density of the cosmic web would affect the dynamics of the
+                                                                                           disk in the inner region of the DM halo, never mind in a
+                                                                                           manner mimicking the MOND EFE. We are not aware of any
+                                                                                           ΛCDM simulations predicting that RCs in stronger-ﬁeld
+                                                                                           regions would tend to decline while those in low-density
+                                                                                           regions do not. This adds to the “small-scale problems” with
+                                                                                           ΛCDM (Kroupa 2012; Bullock & Boylan-Kolchin 2017). In
+                                                                                           this context, we note that challenges to ΛCDM cosmology have
+                                                                                           also been emphasized recently on the scales of galaxy clusters
+                                                                                           and voids (Haslbauer et al. 2020; Asencio et al. 2021).
+                                                                                              The external Newtonian ﬁelds encapsulated in ẽ will provide
+                                                                                           a benchmark for more detailed numerical studies of the MOND
+                                                                                           EFE, taking full account of the relative orientation of the
+Figure 9. Observed value of Pearson’s linear correlation coefﬁcient r between              external ﬁeld and the three-dimensional morphology and
+e˜env and e˜fit for the sample shown in Figures 7 and 8 (red line) and the expected        kinematics of galactic disks. Various MOND theories may
+probability distribution from many Monte Carlo realizations assuming                       have different EFE predictions for RCs of disk galaxies under
+e˜fit = e˜env and scattering by the measured uncertainties of both quantities
+(histogram). For e˜env we use the average of the “max clustering” and “no                  the same gNe,env. Although our ﬁtted values of ẽ are model
+clustering” cases.                                                                         dependent, they are empirical in nature and may distinguish
+                                                                                           existing theories when accurate numerical results become
+                                                                                           available. Here we used a ﬁtting function that approximately
+intracluster medium, and for the possible presence of “missing                             agrees with existing AQUAL simulations (see Appendix A), so
+baryons” in the warm-hot intergalactic medium, with full                                   the agreement between gNe,ﬁt and gNe,env may indicate that
+propagation of uncertainties in a Monte Carlo framework. We                                AQUAL is close to the correct nonrelativistic theory.
+ﬁnd good agreement between e˜fit with e˜env values, in both their                             Besides distinguishing between MOND formulations, our
+distance dependence (Figure 7) and the average value of the                                results may be used to infer the properties of “missing baryons”
+Newtonian ﬁeld (Figure 8). In particular, e˜fit is well matched                            in a MOND context. Our preliminary result in this regard is that
+with e˜env when the missing baryons needed to bring the local                              baryons in the warm-hot intergalactic medium needed for
+baryon density into agreement with big bang nucleosynthesis                                Ωb ; 0.046 (Macquart et al. 2020) are likely strongly clustered
+(Ωbh2 = 0.022; Cooke et al. 2018) are strongly clustered with                              with galaxies and clusters.
+galaxies and galaxy clusters.                                                                 In summary, the agreement between our ﬁt results and the
+   The qualitative correlation between e˜fit and e˜env is not very                         observed baryonic large-scale structure matches well the
+sensitive to the functional form assumed for the EFE model                                 MOND prediction and reinforces the detection of the EFE in
+(Equation 2) because the relative values of inferred ﬁeld                                  Paper I, pointing to a breakdown of the SEP. These results
+strengths are similar for different models. However, the                                   support the modiﬁed gravity hypothesis and reveal the
+absolute value of e˜fit may vary, leading to systematically                                possibility of using the internal dynamics of galaxies to study
+different mean and median values. For example, we ﬁtted RCs                                the large-scale distribution of cosmic baryons.
+using an alternative function based on numerical simulations
+(Haghi et al. 2019) and found a systematic shift of ∼0.02 in                                  We thank Indranil Banik, Andrey Kravtsov, Pengfei Li,
+ẽ on average (Figure 10). Until the ﬁtted values of ẽ of                                 Mordehai Milgrom, Ravi Sheth, and Paolo Tozzi for useful
+Equation (2) are thoroughly tested through realistic numerical                             discussions. We also thank the anonymous referee for
+simulations of disk galaxies, systematic shifts of order ∼0.02                             insightful comments that helped us improve the presentation
+are possible. This could have implications for the abundance                               signiﬁcantly. K.-H.C. is supported by the National Research
+and clustering of cosmic baryons. Our current values of e˜fit are                          Foundation of Korea (NRF) grant funded by the Korea
+within the limits set by the “max clustering” and “no                                      government (MSIT) (No. NRF-2019R1F1A1062477). H.D. is
+clustering” models of missing baryons, although the “max                                   supported by St John’s College, Oxford, and acknowledges
+clustering” case is preferred (Figures 7 and 8).                                           ﬁnancial support from ERC grant No. 693024 and the Beecroft
+   It may be possible for gNe,env to exceed the prediction of the                          Trust. S.S.M. is supported in part by NASA ADAP
+“max clustering” model owing to the gravitating scalar ﬁelds                               80NSSC19k0570 and NSF PHY-1911909.
+present in some relativistic MOND theories, such as that of
+Skordis & Zlośnik (2021). Indeed, the EFE may manifest itself
+                                                                                                                Appendix A
+somewhat differently in this theory than in AQUAL and
+                                                                                               A Simple One-dimensional Formalism for the EFE
+QUMOND because the free function in the Lagrangian (which
+plays the role of the IF in AQUAL) has an oscillating piece                                   In the MOND context, it is hard to quantify generally the
+related to the time variation of the scalar ﬁeld, as well as a more                        effect of a constant external gravitational ﬁeld on a galaxy disk
+traditional MOND term. It will therefore be important to                                   because, for a test particle along a given orbit, the angle
+determine the exact behavior of the EFE in this and similar                                between the internal acceleration and the external gravitational
+theories.                                                                                  ﬁeld will vary continually, leading to a time-varying EFE.
+   The agreement between the external ﬁelds from RC ﬁts and                                Broadly speaking, we expect that the outermost orbits will
+large-scale structure of baryonic matter that we have discovered                           become slightly noncircular and possibly tilted with respect to
+
+                                                                                      11
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                        Chae et al.
+
+the inner galaxy plane. Asymmetric, lopsided, and/or warped                  A.2. Comparison with the Analytic Point-mass Weak-ﬁeld Limit
+H I disks are frequently observed in nearby galaxies (e.g.,                                  and Numerical Simulations
+Sancisi et al. 2008), but their relation to the EFE can only be
+                                                                                Our ﬁtting function (Equation (2)) is a heuristic ﬁrst-order
+studied with detailed numerical simulations. For example,
+                                                                             model of EFE that happens to be equivalent in AQUAL and
+Brada & Milgrom (2000) show that the asymmetric warp of the
+                                                                             QUMOND with the correspondence e˜ = e 1 + e . For
+Milky Way may be induced by the EFE from the Magellanic
+                                                                             general dynamical systems, for the same Newtonian external
+Clouds, while Banik et al. (2020) reproduce the dynamical
+                                                                             ﬁeld, these two Lagrangian theories predict different values of
+properties of the Local Group spiral galaxy M33 as the result of
+                                                                             the ratio g/gN, which can be calculated only through numerical
+the EFE from Andromeda. The main EFE, however, is a
+                                                                             methods. Here we compare Equation (2) with analytic solutions
+decrease in the circular velocity in the MOND regime.
+                                                                             of a point mass in the deep-MOND limit, as well as previously
+   In this work we are particularly interested in how the EFE
+                                                                             published numerical results.
+depends on the external Newtonian ﬁeld. Here we describe a
+                                                                                Far away from any ﬁnite mass distribution, the point-mass
+simple one-dimensional formalism to model the EFE-induced
+                                                                             approximation will be valid regardless of the mass distribution.
+outer decline of RCs, neglecting higher-order effects due to the
+                                                                             For the QUMOND EFE limit, we start from Equation (60) of
+full three-dimensional nature of the problem, such as the
+                                                                             Milgrom (2010), which gives the approximate analytic internal
+development of noncircular motions, warps, and asymmetries.
+                                                                             potential ψ for a point mass M under an external Newtonian
+Incidentally, this formalism turns out to be equivalent in
+                                                                             ﬁeld of strength gNe = eNa0. Taking the gradient of ψ and
+AQUAL and QUMOND with a heuristic MOND relation for
+                                                                             considering an angle θ between gNe and the rotation axis of a
+the constant external ﬁeld.
+                                                                             test particle on a quasi-circular orbit,
+                                                                                                                     the azimuthal average of
+                                                                             the radial acceleration g = ∣rˆ · y∣ is given by
+              A.1. The EFE in AQUAL and QUMOND
+                                                                                              GM                  n 0 ( y) ⎞
+                                                                                                                  ^                n 0 ( y) sin2 q ⎞
+                                                                                                                                   ^
+   If a system is freely falling under a constant MOND external               ⟨g⟩QUMOND =          n 0 ( y ) ⎛1 +            (1 -                  ⎟           ,
+                                                                                               r 2                   2 ⎠          2+^  n 0 ( y) 2 ⎠
+ﬁeld ge and we approximate the EFE by a one-dimensional                                                      ⎝                                         y=e N
+AQUAL equation (see Section 6.3 of Famaey & McGaugh 2012),                                                                                             (A4)
+the gravitational acceleration g of a test particle within the system
+can be determined by                                                         where n0 ( y) = 1 2 + 1 4 + 1 y and nˆ 0 ( y)ºd ln n0 ( y)
+                                                                             d ln y , which tends to − 1/2 at large r. Thus, at large r the two
+         g + ge ⎞          g + ge ⎞       g                                  extreme cases θ = 0° and θ = 90° show a difference of just 1/6
+   m⎛⎜           ⎟g + ⎡m ⎛ ⎜        - m ⎛ e ⎞ ⎤ ge = gN ,
+                                     ⎟       ⎜       ⎟           (A1)        of the value. In other words, the direction of the external ﬁeld
+           a0 ⎠       ⎢                 ⎝ a0 ⎠⎥
+    ⎝                 ⎣ ⎝ a0 ⎠                ⎦                              has a minor effect. Similarly, for the AQUAL limit, we start
+                                                                             from Equation (66) of Milgrom (2010) considering the MOND
+where gN is the internal Newtonian ﬁeld and μ(x) is the MOND
+                                                                             external ﬁeld ge = e a0 and obtain
+IF. If we assume the simple IF μ(x) = x/(1 + x), then the ratio
+g/gN is given by Equation (6) of Paper I as                                                GM             1           ⎛1 -   L 0 (x ) sin2 q ⎞
+                                                                                                                                                -1 2
+                                                                              ágñAQUAL =                             ⎜                         ⎟               ,
+                                                                                            r 2 m 0 (x ) 1 + L 0 (x ) ⎝    1 + L 0 (x ) 2 ⎠
+                                                                                                                                                        x=e
+                                         2
+                     1     ⎛ 1 - e A e ⎞⎟ + Be - e A e ,                                                                                               (A5)
+         ne ( y) =     +   ⎜                                     (A2)
+                     2     ⎝2      y⎠       y      y
+                                                                             where μ0(x) = x/(1 + x) and L 0 (x ) º d ln m0 (x ) d ln x .
+                                                                                As for numerical results on the ratio g/gN, we consider a
+where Ae = (1 + e/2)/(1 + e), which is redeﬁned here so that                 functional relation derived by Haghi et al. (2019) from
+its limit tends to 1, and Be = 1 + e. For typical values e  0.1             AQUAL-based numerical simulations of fully pressure-sup-
+(Paper I) we have Ae ≈ Be ≈ 1. It is then apparent that the EFE-             ported spherical systems. In a spherical shell of radius r of a
+dominating last term scales approximately linearly with e.                   pressure-supported system, the measured velocity dispersion is
+For e → 0 (i.e., truly isolated galaxies), one recovers                      a collective representation of various random orbits at different
+n0 ( y) = 1 2 + 1 4 + 1 y , which is the inverse function                    angles with respect to the external ﬁeld. In this sense the
+of the simple IF.                                                            velocity dispersion may capture a direction-averaged EFE.
+   If the external Newtonian ﬁeld of the above system is gNe                 Then, for the case of an isotropic velocity distribution, the
+and we use the QUMOND formalism, g is given by                               radial acceleration is given by g(r) = 3σ2/r, where σ is the one-
+                                                                             dimensional velocity dispersion. Thus, comparing σ with and
+                                                                             without an external ﬁeld, one can obtain an EFE-dependent
+        g + gNe ⎞          g + gNe ⎞      g                                  g(r)/gN(r). Haghi et al. (2019) used the so-called “standard” IF
+ g = n⎛ N ⎜       gN + ⎡n ⎛ N
+                       ⎟         ⎜   - n ⎛ Ne ⎞ ⎤ gNe ,
+                                                 ⎟       ⎜   ⎟
+
+
+      ⎝   a0    ⎠      ⎢
+                       ⎣ ⎝    a0   ⎠     ⎝ a0 ⎠⎥⎦                            (e.g., Famaey & McGaugh 2012) for their simulations, so we
+                                                    (A3)                     transform their result to that for the simple IF by multiplying
+                                                                             the EFE-dependent g(r)/gN(r) by the ratio of the simple IF to
+                                                                             the standard IF.
+where ν(y) = ν0(y). Then, the ratio g/gN is given by
+                                                                                In Figure 10 we compare our EFE model (Equation (A2), or
+Equation (2). Although it is not obvious algebraically, one
+                                                                             equivalently Equation (2)) with the numerical result by Haghi
+can show that Equation (2) is equivalent to Equation (A2) for                et al. (2019) and the weak-ﬁeld analytic expectations of
+positive (physical) external ﬁeld with the transformation                    QUMOND (Equation (A4)) and AQUAL (Equation (A5)). We
+e2/(1 + e) = eN. This means that although Equation (2) is                    note that QUMOND predicts 7% higher g in the deep-MOND
+derived directly from Equation (A3), it is also consistent with              limit. At log (gN m s-2) » -10.8 our model matches the
+Equation (A1).                                                               numerical result, but at higher (lower) accelerations our g is
+
+                                                                        12
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                          Chae et al.
+
+                                                                                           0.020 in terms of the AQUAL point-mass limit. A similar
+                                                                                           median difference of ∼0.02 in the ﬁtted value of ẽ is found
+                                                                                           from ﬁtting the observed RCs. This is smaller than the typical
+                                                                                           individual uncertainties of ∼0.04–0.05 in ẽ .
+
+                                                                                                                   Appendix B
+                                                                                               Fitted Values of the Parameters and the Newtonian
+                                                                                                              Environmental Fields
+                                                                                               Here we provide the ﬁtted values of ẽ and galactic
+                                                                                           parameters for all 162 galaxies considered in this work. We
+                                                                                           also describe how we select a statistical sample of 143 galaxies
+                                                                                           whose RCs reach low enough accelerations for the ﬁtted ẽ
+                                                                                           values to be meaningful. As illustrated in Figure 4 of Paper I,
+                                                                                           only RCs that reach low enough accelerations can probe the
+                                                                                           EFE from the large-scale distribution of cosmic mass. In other
+                                                                                           words, if we used only RCs in a high acceleration range, then
+                                                                                           the gN–g relation would have little sensitivity to ẽ (or e), and
+                                                                                           consequently the median of ﬁtted ẽ (or e) for such RCs will be
+                                                                                           biased toward zero. We therefore select the RCs that can probe
+                                                                                           a low-acceleration regime. We use the parameter x0 introduced
+                                                                                           in Paper I, which is obtained by projecting a point
+Figure 10. The one-dimensional EFE model from Equation (A2) (red dashed                    (log gbar , log gobs) (here gbar means gN) to the curve corresp-
+curve), or equivalently Equation (2) with e˜ = e 1 + e , is compared with the              onding to a ﬂat RC (the red solid curve in Figure 10). An RC
+numerical simulation result by Haghi et al. (2019) (blue dashed curve). These              having low enough values of x0 is expected to have sensitivity
+are then compared with the analytic point-mass weak-ﬁeld limit for different               to ẽ (or e), so we require an RC to have at least 3 data points
+values of e, considering an average angle of 60° between the external ﬁeld and             (log gbar , log gobs) satisfying x0 < x0,cut. Here we do this by
+the axis of a circular orbit. In the acceleration range probed by the SPARC
+RCs, the difference between our model and the numerical result is relatively               x0,3 < x0,cut, where x0,3 is the third-lowest value of x0. For the
+small in terms of e (or ẽ ). See the text for further details.                            threshold we choose x0,cut = − 10.6, so that selected RCs have
+                                                                                           at least three values of 10 x0 lower than 10−10.6 m s−2. Figure 11
+                                                                                           shows that, at a higher threshold than this value, the median of
+                                                                                           ẽ starts to decrease, indicating that the selected sample starts to
+                                                                                           be affected by about 20 RCs in a high acceleration range with
+                                                                                           little sensitivity to ẽ .
+                                                                                               Because x0 is always on a ﬂat RC by construction, when we
+                                                                                           select RCs by x0, there is no selection bias to a more declining
+                                                                                           (or rising) RC. This can be seen clearly in Figure 11: as the
+                                                                                           threshold x0,cut decreases from −10.6, the sample median of ẽ
+                                                                                           remains the same. However, if one selects RCs by requiring
+                                                                                           log gobs (R) to be lower than a certain threshold, then the
+                                                                                           selection is biased in favor of more declining RCs. This is
+                                                                                           because for a given gbar(R) lower values of gobs(R), and thus
+                                                                                           declining RCs, are more likely to be selected by chance owing
+                                                                                           to the unavoidable observational scatter in gobs(R). Selection
+                                                                                           based on log gbar (R) is biased in the opposite sense. Namely,
+Figure 11. Dependence of the sample median of ẽ on the sample selection cut.              less declining RCs are more likely to be selected by requiring a
+Each sample is selected by x0,3 < x0,cut, where x0,3 is the third-lowest value of          certain number of values of x to be lower than a certain
+x0 as deﬁned in Paper I (see the text for the details). The vertical dashed line           threshold. This is because for a given gobs(R) a more declining
+indicates our selection. The error bars indicate bootstrap uncertainties. As x0,cut        Newtonian RC gbar(R) is more likely to be selected by chance.
+increases, galaxies without enough low-acceleration RC points start to be
+included in the sample so that áẽñ is biased to a lower value.                            Our selection based on x0 is robust against possible bias.
+                                                                                               Figure 12 shows the distribution of the ﬁtted ẽ values for the
+higher (lower) than the numerical value. This means that                                   selected sample of 143 galaxies, as well as for the full sample.
+                                                                                                                                                   +0.012
+for a declining RC covering the low acceleration range                                     The median values for the samples are áe˜ñ = 0.044-      0.009 (full
+                                                                                                                        +0.008
+log (gN m s-2) < -10.8 our model will give a lower value of                                sample) and áe˜ñ = 0.053-0.012 (selected sample), the latter of
+                                                                                           which corresponds to 〈gNe〉 ; 0.0028a0. Here the uncertainty is
+ẽ than the numerical model. For log (gN m s-2) > -10.8 the
+                                                                                           estimated from the Monte Carlo distribution of the medians of
+opposite may occur occasionally. In the weak-ﬁeld limit, both                              many bootstrap resamples of the data (this method is simply
+our model and the numerical result give lower g than the point-                            referred to as “bootstrap” in this paper). This is a ∼4.4σ
+mass expectation. Our model function with e = 0.040 matches                                detection of positive ẽ . Also, from the histogram we have 97
+the AQUAL point-mass limit with e = 0.064, exhibiting a                                    cases of e˜ > 0 out of 143. The null hypothesis that ẽ is as
+difference of 0.024, whereas the numerical result exhibits a                               likely to be <0 as >0 is ruled out at 4.1σ conﬁdence based on
+smaller difference of 0.004. Thus, the difference between our                              binomial statistics. For the (contaminated) full sample the
+model and the numerical result for log (gN m s-2) < -10.8 is                               signiﬁcance of e˜ > 0 is 3.5σ by binomial statistics. These
+
+                                                                                      13
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                                  Chae et al.
+
+
+
+
+Figure 12. Distribution of the ﬁtted values of ẽ . The left panel shows 162 SPARC galaxies with reliable RCs (Q < 3; see Lelli et al. 2016), while the right panel shows
+our selected sample of 143 galaxies with RCs sensitive to the EFE, as indicated in Figure 11. The error bars on the histogram show Poissonian uncertainties Nj ,
+where Nj is the number of galaxies in each bin. The red curve indicates a Gaussian ﬁt whose rms width is ∼0.11. The uncertainty on the median or on the Gaussian
+mean is estimated through a bootstrap method.
+
+results reinforce the results by Paper I based on Equation (A2)                         An example (F563-V2) for this type is exhibited in Figure 13
+and a different sample selection.                                                       (top right panel). For eight galaxies with pdf quality “B” the
+   Table 2 lists the RC-ﬁtted values of the model parameters for                        pdf has a peak with a long tail in the positive direction of ẽ . An
+all 162 SPARC galaxies modeled through MCMC simulations.                                example (NGC 2976) for this type is exhibited in Figure 13
+Values of x0,3 (the third-lowest value of x0 as deﬁned above)                           (bottom left panel). Finally, for seven galaxies with pdf quality
+are given for the purpose of selecting galaxies with                                    “C,” the pdf is not well peaked but stays nearly ﬂat as ẽ
+x0,3 < − 10.6 for statistical analyses. The ﬁtted value and its                         increases. An example (F579-V1) for this type is exhibited in
+uncertainty are derived from the 50th percentile and the 15.9th                         Figure 13 (bottom right panel). For the galaxies with pdf
+and 84.1th percentiles of the posterior pdf, respectively.                              quality of “A,” “B,” or “C,” the lower bound is still within the
+   We assign four quality ﬂags based on the shape of the ẽ                             prior range. For those galaxies, the given value of ẽ in Table 2
+posterior: P, A, B, C. In most cases the pdf is well peaked and                         may be considered as a lower bound within the prior range.
+the 50th percentile agrees well with the best ﬁt. Those galaxies                           Table 3 lists the Newtonian environmental ﬁeld strengths of
+are assigned pdf quality “P.” An example (NGC 5055) is                                  109 SPARC galaxies residing in the SDSS footprint for the
+exhibited in Figure 13 (top left panel). For the remaining 24                           “max clustering” and “no clustering” cases as described in
+galaxies with quality ﬂags A, B, or C, the pdf of ẽ extends                            Section 3.2.
+beyond the prior range -0.5 < e˜ < +0.5 and is not well
+peaked in some cases. For nine galaxies with pdf quality “A,”                             Tables are also provided at http://home.sejong.ac.kr/~chae
+the pdf is well peaked within or a little outside the prior limits.                     and http://astroweb.cwru.edu/SPARC/.
+
+
+
+
+                                                                                  14
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                       Chae et al.
+
+                                                                      Table 2
+                                                              Fitted Model Parameters
+
+Galaxy              pdf Quality        x0,3              ẽ                  D (Mpc)       i (deg)        ϒgas         ϒdisk         ϒbulge
+                                                         +0.030                +0.22           +4.80        +0.12        +0.06
+CamB                    C            −11.629        0.459- 0.055           3.12- 0.21     60.74- 4.67   1.28- 0.11   0.34- 0.05       L
+                                                         +0.117                +4.82           +9.10        +0.13        +0.13
+D512-2                  P            −11.421        0.106- 0.081         15.94-   3.73    61.25- 9.10   1.36- 0.12   0.52- 0.11       L
+                                                         +0.026                +0.28           +7.48        +0.13        +0.10
+D564-8                  P            −11.987        0.064- 0.025           8.75- 0.27     61.38- 7.61   1.37- 0.12   0.41-0.08        L
+                                                          +0.017               +0.17           +2.36        +0.10        +0.05
+D631-7                  P            −11.656       -0.089-  0.019          7.48- 0.17     38.72- 2.27   1.12- 0.09   0.26- 0.04       L
+                                                         +0.110                +2.12           +4.68        +0.13        +0.13
+DDO 064                 P            −11.113        0.053- 0.079           6.83-1.50      63.19- 4.67   1.35-0.12    0.53-0.10        L
+                                                         +0.008                +0.17           +2.64        +0.12        +0.03
+DDO 154                 P            −11.686        0.008- 0.008           3.86- 0.16     61.88- 2.55   1.42- 0.11   0.20- 0.03       L
+                                                          +0.010               +0.40           +8.01        +0.13        +0.07
+DDO 161                 P            −11.549       -0.045-  0.010          3.36- 0.30     73.87- 7.98   1.37- 0.12   0.33- 0.06       L
+                                                          +0.053               +0.20           +3.72        +0.12        +0.11
+DDO 168                 P            −11.057       -0.212-  0.065          4.05- 0.19     35.60-3.58    1.24- 0.11   0.44- 0.09       L
+                                                         +0.020                +1.86           +6.65        +0.12        +0.14
+DDO 170                 P            −11.545        0.037- 0.017          11.81-  1.50    66.27- 6.42   1.28- 0.11   0.67-0.12        L
+                                                          +0.057                +4.54          +4.55        +0.13        +0.11
+ESO 079-G014            P            −10.556       -0.031-  0.058         28.02-  3.88    79.98- 4.63   1.38- 0.12   0.56- 0.09       L
+                                                          +0.043               +2.45           +2.91        +0.13        +0.10
+ESO 116-G012            P            −10.999       -0.066-  0.044         13.40-  2.01    74.69- 2.92   1.39- 0.12   0.46- 0.08       L
+                                                          +0.030               +0.45           +3.02        +0.13        +0.12
+ESO 444-G084            P            −11.107       -0.095-  0.035          4.68- 0.41     33.05-2.90    1.34- 0.12   0.47- 0.09       L
+                                                          +0.033                +8.04          +2.77        +0.14        +0.10
+ESO 563-G021            P            −10.569       -0.032-  0.035         66.25-  7.19    83.63- 2.82   1.45- 0.13   0.69- 0.09       L
+                                                         +0.066                +10.20          +4.00        +0.13        +0.12
+F563-1                  P            −11.698        0.112-0.052          53.07-  8.42     37.60- 3.86   1.35- 0.12   0.61-0.10        L
+                                                         +0.152                +11.89          +7.26        +0.13        +0.15
+F563-V2                 A            −11.145        0.179- 0.124         63.34-  10.21    49.74- 7.16   1.34- 0.12   0.64- 0.12       L
+                                                          +0.047               +10.61          +8.93        +0.13        +0.13
+F565-V2                 P            −11.433       -0.016-  0.050        51.95-  8.86     65.71- 9.00   1.36- 0.12   0.50- 0.10       L
+                                                          +0.100               +9.69           +4.65        +0.13        +0.15
+F568-1                  P            −11.014       -0.033-  0.100         89.63-  8.74    32.63- 4.54   1.34- 0.12   0.59- 0.12       L
+                                                         +0.104                 +8.27          +7.10        +0.13        +0.08
+F568-3                  P            −11.365        0.238- 0.081          84.40-  7.59    62.04- 6.94   1.42- 0.12   0.47- 0.07       L
+                                                         +0.066                 +8.23          +6.73        +0.12        +0.16
+F568-V1                 P            −11.227        0.098- 0.055          85.42-  7.47    64.08- 6.36   1.32- 0.11   0.81-0.13        L
+                                                          +0.052               +3.66           +4.27        +0.13        +0.04
+F571-8                  A            −11.087       -0.423-  0.047         28.31-  2.73    82.96- 5.09   1.38- 0.12   0.23- 0.04       L
+                                                         +0.134                 +7.94          +8.08        +0.13        +0.11
+F571-V1                 P            −11.480        0.206- 0.108          80.24-  7.25    44.18- 8.24   1.38-0.12    0.47- 0.09       L
+                                                         +0.048                 +9.48          +7.08        +0.12        +0.14
+F574-1                  P            −11.170        0.079- 0.042         100.40-   8.66   75.12- 7.12   1.32- 0.11   0.78- 0.12       L
+                                                         +0.054                 +8.38          +5.05        +0.12        +0.11
+F579-V1                 C            −11.130        0.425-0.089           87.49-  7.64    44.32- 4.59   1.32- 0.11   0.58- 0.09       L
+                                                         +0.055                 +8.42          +4.53        +0.11        +0.16
+F583-1                  P            −11.392        0.032- 0.051          35.78-  6.84    67.60- 4.46   1.24- 0.10   0.96- 0.15       L
+                                                         +0.079                +10.61          +8.40        +0.13        +0.12
+F583-4                  P            −11.393        0.081-0.062          52.51-  8.74     64.47- 8.26   1.37- 0.12   0.49- 0.10       L
+                                                         +0.016                +0.19           +4.56        +0.13        +0.03
+IC 2574                 P            −11.599        0.072- 0.014           4.01-0.18      81.40-4.83    1.66- 0.12   0.19- 0.02       L
+                                                         +0.053                +7.73           +0.47        +0.11        +0.09         +0.04
+IC 4202                 P            −10.370        0.169- 0.048          99.01-  7.19    89.33- 0.74   1.26- 0.11   0.90- 0.09    0.44-0.04
+                                                         +0.125                +1.68           +4.56        +0.13        +0.12
+KK 98-251               P            −11.418        0.269- 0.099           7.38- 1.52     62.87- 4.52   1.37- 0.12   0.47- 0.09       L
+                                                          +0.017               +0.35           +2.71        +0.13        +0.11
+NGC 0024                P            −10.977       -0.004-  0.016          7.47- 0.34     67.25- 2.70   1.34- 0.12   0.99- 0.10       L
+                                                         +0.021                +0.09           +3.15        +0.12        +0.04
+NGC 0055                P            −11.385        0.050-0.019           1.94-0.09       75.20- 3.11   1.33-0.11    0.21-0.03        L
+                                                          +0.039               +1.88           +0.75        +0.14        +0.09
+NGC 0100                P            −11.304       -0.106-  0.044          9.64- 1.56     88.80-0.91    1.39- 0.12   0.39- 0.07       L
+                                                         +0.056                +0.19           +2.82        +0.12        +0.12
+NGC 0247                P            −11.096        0.182-0.046            3.76-0.18      75.58- 2.82   1.29-0.11    1.03-0.11        L
+                                                         +0.031                +3.16           +4.10        +0.13        +0.07
+NGC 0289                P            −11.673        0.118- 0.026         19.90-   2.65    54.33- 4.00   1.43- 0.12   0.44- 0.06       L
+                                                          +0.026               +0.10           +5.34        +0.13        +0.08
+NGC 0300                P            −11.496       -0.009-  0.026          2.03-0.09      47.22- 4.57   1.34- 0.12   0.40- 0.06       L
+                                                         +0.024                +6.50           +1.01        +0.14        +0.07
+NGC 0801                P            −10.840        0.174- 0.023          68.41-  5.84    79.93-1.00    1.44- 0.13   0.60- 0.06       L
+                                                          +0.022               +0.46           +0.48        +0.13        +0.02         +0.06
+NGC 0891                P            −10.407       -0.118-  0.022          9.83-0.44      89.32- 0.73   1.34- 0.11   0.33- 0.02    0.52-0.06
+                                                          +0.008               +0.65           +4.53        +0.11        +0.11
+NGC 1003                P            −11.640       -0.056-  0.009          6.53- 0.58     70.19- 4.49   1.22- 0.10   0.77- 0.10       L
+                                                         +0.024                 +4.65          +2.89        +0.13        +0.09
+NGC 1090                P            −11.006        0.059- 0.023          31.86-  4.02    65.31- 2.87   1.36- 0.12   0.52- 0.08       L
+                                                          +0.005               +0.13           +2.27        +0.06        +0.02
+NGC 2403                P            −11.512       -0.019-  0.005          3.59- 0.13     72.06- 2.22   0.76- 0.05   0.39- 0.02       L
+                                                         +0.028                +0.47           +4.38        +0.14        +0.05         +0.17
+NGC 2683                P            −11.126        0.086-0.025            9.88- 0.45     81.02-4.53    1.41- 0.12   0.56- 0.05    0.69-0.14
+                                                          +0.013               +0.98           +4.46        +0.12        +0.10         +0.08
+NGC 2841                P            −11.008       -0.028-  0.013         14.02-  0.91    82.96- 5.40   1.31-0.11    0.91-0.09     0.96- 0.07
+                                                         +0.008                +0.97           +2.76        +0.11        +0.02
+NGC 2903                P            −11.325        0.040- 0.008          12.46-  0.88    69.16- 2.76   1.26- 0.10   0.18- 0.02       L
+                                                          +0.013               +0.20           +3.41        +0.13        +0.11
+NGC 2915                P            −11.655       -0.053-  0.014          4.12- 0.19     62.27- 3.37   1.35- 0.12   0.58- 0.09       L
+                                                         +0.051                 +8.10          +5.30        +0.14        +0.05         +0.09
+NGC 2955                P            −10.505        0.030-0.050           90.28-  7.34    59.69- 4.86   1.43- 0.13   0.32- 0.04    0.72-0.08
+                                                         +0.083                +0.18           +6.22        +0.13        +0.06
+NGC 2976                B            −10.253        0.380- 0.112           3.62-0.17      76.57- 6.12   1.44- 0.12   0.46- 0.06       L
+                                                         +0.029                 +8.60          +1.94        +0.14        +0.09
+NGC 2998                P            −10.813        0.103- 0.027          69.88-  7.57    58.67- 1.95   1.44- 0.13   0.54- 0.07       L
+                                                         +0.010                +0.07           +3.90        +0.14        +0.05
+NGC 3109                P            −11.535        0.012- 0.010          1.40- 0.06      76.85- 3.81   1.68- 0.13   0.24- 0.04       L
+                                                         +0.012                +1.17           +2.73        +0.13        +0.04
+NGC 3198                P            −11.532        0.055-0.011           15.27-  1.08    75.62- 2.71   1.36- 0.12   0.43- 0.04       L
+                                                          +0.061               +1.11           +4.35        +0.14        +0.11
+NGC 3521                P            −10.304       -0.116-  0.067          6.59-0.96      78.29- 4.36   1.42- 0.12   0.57- 0.09       L
+                                                          +0.031               +1.54           +1.97        +0.13        +0.07
+NGC 3726                P            −11.048       -0.002-  0.031         14.33-  1.39    52.19- 1.95   1.34- 0.12   0.44- 0.06       L
+                                                          +0.009               +0.16           +3.92        +0.13        +0.07
+NGC 3741                P            −11.943       -0.016-  0.009          3.10- 0.15     69.51-3.86    1.35- 0.12   0.34- 0.06       L
+                                                         +0.019                +1.75           +1.98        +0.14        +0.07
+NGC 3769                P            −11.675        0.021-0.018           17.35-  1.59    70.20- 1.97   1.41- 0.12   0.38- 0.06       L
+                                                         +0.157                +2.06           +0.99        +0.13        +0.08
+NGC 3877                A            −10.200        0.238- 0.155          17.45-1.85      76.04-1.00    1.39- 0.12   0.50- 0.07       L
+                                                          +0.048               +2.06           +1.91        +0.14        +0.07
+NGC 3893                P            −10.658       -0.032-  0.049         18.28-  1.86    49.70- 1.90   1.41- 0.12   0.45-0.06        L
+                                                         +0.057                +2.30           +1.97        +0.13        +0.10
+NGC 3917                P            −10.822        0.111-0.050          19.37-   2.05    79.33- 1.96   1.39- 0.12   0.61-0.08        L
+                                                          +0.216               +2.09           +1.98        +0.13        +0.07
+NGC 3949                P            −10.017       -0.024-  0.180        16.90-   1.85    54.98- 1.97   1.40- 0.12   0.43- 0.06       L
+                                                         +0.077                +2.20           +1.00        +0.14        +0.08
+NGC 3953                B            −10.070        0.390-0.115           18.83-  1.97    62.12- 0.99   1.41- 0.12   0.60- 0.07       L
+                                                          +0.075               +2.17           +1.00        +0.13        +0.09
+NGC 3972                P            −10.550       -0.096-  0.071         17.03-  1.92    77.01- 1.00   1.38- 0.12   0.46- 0.08       L
+
+
+                                                                        15
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                       Chae et al.
+
+                                                                      Table 2
+                                                                    (Continued)
+
+Galaxy              pdf Quality        x0,3              ẽ                  D (Mpc)       i (deg)        ϒgas         ϒdisk         ϒbulge
+                                                         +0.030                 +2.10          +1.92        +0.14        +0.09
+NGC 3992                P            −10.731        0.095- 0.028          24.45-  1.94    56.74- 1.92   1.42- 0.12   0.68- 0.08       L
+                                                          +0.051               +2.01           +0.75        +0.14        +0.07
+NGC 4010                P            −10.715       -0.057-  0.050         16.26-1.80      88.80- 0.91   1.41-0.13    0.36- 0.06       L
+                                                          +0.015               +1.35           +0.75        +0.13        +0.08         +0.20
+NGC 4013                P            −11.065       -0.047-  0.016         14.38-  1.24    88.80- 0.91   1.38- 0.12   0.48- 0.07    0.82- 0.16
+                                                         +0.114                +2.08           +2.82        +0.13        +0.08
+NGC 4051                B            −10.205        0.335- 0.150          17.29-  1.87    49.32- 2.80   1.39- 0.12   0.48- 0.07       L
+                                                         +0.108                +0.22           +4.79        +0.13        +0.10
+NGC 4068                A            −11.195        0.321- 0.109           4.37- 0.21     48.19- 4.97   1.39- 0.12   0.43- 0.08       L
+                                                          +0.114               +1.89           +2.01        +0.13        +0.06
+NGC 4085                P            −10.175       -0.170-  0.106         15.12-  1.67    81.87- 2.02   1.39- 0.12   0.33- 0.05       L
+                                                         +0.049                +1.68           +1.99        +0.13        +0.05
+NGC 4088                P            −10.621        0.041-0.047           14.82-  1.50    68.71-2.00    1.40- 0.12   0.35- 0.05       L
+                                                         +0.026                +2.13           +1.95        +0.14        +0.08
+NGC 4100                P            −10.925        0.087- 0.025          19.53-  1.92    73.69- 1.94   1.40- 0.12   0.57- 0.07       L
+                                                         +0.087                +2.11           +2.78        +0.13        +0.11         +0.17
+NGC 4138                P            −10.717        0.111-0.073           18.72-  1.90    54.34- 2.77   1.40- 0.12   0.56- 0.09    0.68- 0.14
+                                                          +0.031               +1.61           +2.98        +0.13        +0.06         +0.16
+NGC 4157                P            −10.880       -0.017-  0.031         15.20-  1.46    81.93- 3.02   1.39-0.12    0.42- 0.06    0.65-0.13
+                                                         +0.034                +2.03           +1.96        +0.13        +0.11
+NGC 4183                P            −11.314        0.108-0.030           18.19-  1.80    82.23-1.97    1.33- 0.11   0.69- 0.09       L
+                                                          +0.034               +0.14           +1.63        +0.13        +0.11
+NGC 4214                P            −11.329       -0.036-  0.036          2.82- 0.13     18.24- 1.52   1.35- 0.12   0.43-0.08        L
+                                                          +0.044               +1.53           +1.90        +0.14        +0.18         +0.03
+NGC 4217                P            −10.604       -0.148-  0.046         15.46-  1.40    85.96- 1.97   1.41- 0.12   0.86- 0.15    0.23- 0.03
+                                                         +0.038                +1.25           +0.99        +0.13        +0.09
+NGC 4559                P            −11.130        0.028- 0.036           7.42- 1.03     67.19- 0.99   1.38- 0.12   0.46- 0.07       L
+                                                          +0.243               +1.23           +1.98        +0.14        +0.08         +0.08
+NGC 5005                P            −9.819        -0.121-  0.191         16.16-  1.15    68.15- 1.96   1.42- 0.12   0.49- 0.08    0.54- 0.07
+                                                         +0.012                 +1.96          +0.99        +0.13        +0.06         +0.04
+NGC 5033                P            −11.306        0.098- 0.011          23.48-  1.82    66.26- 0.99   1.45- 0.12   0.43-0.05     0.28-0.04
+                                                         +0.004                +0.29           +2.38        +0.14        +0.02
+NGC 5055                P            −11.416        0.053- 0.004           9.82- 0.28     59.40- 2.19   1.50- 0.12   0.31- 0.02       L
+                                                         +0.042                +2.49           +2.01        +0.13        +0.23
+NGC 5371                P            −10.367        0.249- 0.043          16.44-  2.15    52.10- 1.99   1.36- 0.12   1.38- 0.20       L
+                                                          +0.032               +0.81           +1.95        +0.13        +0.07
+NGC 5585                P            −11.208       -0.083-  0.033          5.00-0.69      51.78- 1.95   1.38- 0.12   0.36- 0.06       L
+                                                         +0.013                +0.80           +1.55        +0.12        +0.04
+NGC 5907                P            −10.991        0.090- 0.013          16.08-  0.76    87.51- 1.88   1.31-0.11    0.65-0.04        L
+                                                         +0.032                 +8.94          +1.89        +0.13        +0.07         +0.26
+NGC 5985                P            −10.685        0.174- 0.030          72.59-  8.01    62.13- 1.90   1.34- 0.11   0.43- 0.06    1.86-0.23
+                                                          +0.024               +0.86           +1.95        +0.13        +0.21
+NGC 6015                P            −10.872       -0.093-  0.026          8.05- 0.78     60.87- 1.93   1.37- 0.12   1.68- 0.18       L
+                                                          +0.036                +9.46          +4.43        +0.14        +0.05         +0.09
+NGC 6195                P            −10.479       -0.012-  0.036        110.16-   8.67   59.77- 4.21   1.46- 0.13   0.29- 0.04    0.81- 0.08
+                                                         +0.006                +0.29           +1.86        +0.13        +0.03
+NGC 6503                P            −11.601        0.008- 0.006           6.79-0.28      75.79- 1.84   1.37- 0.12   0.41-0.03        L
+                                                          +0.020                +6.18          +5.50        +0.13        +0.33         +0.59
+NGC 6674                P            −10.969       -0.016-  0.023         37.38-  5.29    52.20-5.25    1.37- 0.12   1.08- 0.28    1.39-0.41
+                                                          +0.124               +0.18           +6.32        +0.13        +0.13
+NGC 6789                A            −10.592       -0.268-0.127            3.52-0.17      46.93- 5.60   1.35- 0.12   0.51- 0.10       L
+                                                         +0.025                +0.55           +1.82        +0.13        +0.07         +0.07
+NGC 6946                P            −10.854        0.045- 0.027           4.25- 0.49     41.92- 1.81   1.40- 0.12   0.49- 0.06    0.56- 0.06
+                                                          +0.018               +0.89           +1.99        +0.12        +0.04         +0.14
+NGC 7331                P            −10.758       -0.079-  0.020         12.26-  0.83    74.96- 1.98   1.34-0.11    0.42- 0.04    0.63-0.12
+                                                         +0.069                +0.18           +6.00        +0.14        +0.04
+NGC 7793                P            −10.944        0.233- 0.057           3.59- 0.17     69.18- 5.78   1.44- 0.13   0.33- 0.03       L
+                                                          +0.020               +0.63           +0.47        +0.14        +0.13         +0.05
+NGC 7814                P            −10.563       -0.110-  0.020         14.75-  0.61    89.33-0.73    1.40- 0.12   0.83- 0.12    0.58- 0.05
+                                                         +0.007                 +6.79          +5.71        +0.10        +0.21
+UGC 00128               P            −11.681        0.016- 0.007          49.32-  5.77    52.54- 4.88   1.12- 0.09   1.78- 0.19       L
+                                                         +0.048                +3.27           +4.39        +0.12        +0.13
+UGC 00191               P            −10.944        0.096- 0.038          16.10-  2.60    47.98- 4.24   1.28- 0.11   0.79- 0.11       L
+                                                         +0.032                 +6.22          +5.35        +0.13        +0.10
+UGC 00634               P            −11.179        0.028-0.029           29.84-  5.01    41.35- 4.85   1.39- 0.12   0.45-0.08        L
+                                                          +0.049               +0.85           +3.05        +0.12        +0.19
+UGC 00731               P            −11.203       -0.243-  0.056          4.39-0.71      54.98-3.04    1.22- 0.11   0.61- 0.14       L
+                                                          +0.024               +0.90           +5.04        +0.13        +0.10
+UGC 00891               P            −11.216       -0.113-  0.028          5.43-0.77      56.28- 4.91   1.34- 0.12   0.42- 0.08       L
+                                                         +0.069                 +9.02          +5.00        +0.12        +0.12
+UGC 01230               C            −11.686        0.404- 0.100          49.83-  7.50    38.61-4.63    1.32- 0.11   0.59- 0.10       L
+                                                         +0.019                +0.24           +0.47        +0.13        +0.09
+UGC 01281               P            −11.411        0.014- 0.017           5.32- 0.23     89.33- 0.73   1.42- 0.12   0.45- 0.08       L
+                                                         +0.112                +2.51           +5.01        +0.13        +0.11
+UGC 02023               C            −11.154        0.344-0.178            8.88- 1.93     23.95- 4.72   1.36-0.12    0.45- 0.09       L
+                                                         +0.081                +3.34           +2.74        +0.12        +0.16
+UGC 02259               P            −11.108        0.198- 0.060          15.96-  2.65    44.35- 2.72   1.30- 0.11   0.89- 0.13       L
+                                                         +0.011                 +9.10          +3.58        +0.15        +0.12         +0.10
+UGC 02487               P            −11.058        0.095- 0.011          73.74-  8.02    46.16- 3.44   1.49- 0.13   0.58- 0.10    0.59- 0.09
+                                                         +0.025                 +6.83          +3.63        +0.14        +0.06         +0.11
+UGC 02885               P            −10.968        0.009- 0.025          81.59-  6.33    66.66- 3.54   1.44- 0.13   0.44- 0.06    0.92- 0.10
+                                                         +0.074                 +6.44          +3.95        +0.13        +0.15         +0.05
+UGC 02916               P            −10.824        0.258- 0.060          58.40-  5.72    58.57- 3.81   1.39- 0.12   1.10-0.13     0.42- 0.04
+                                                          +0.006               +0.87           +3.06        +0.15        +0.03         +0.02
+UGC 02953               P            −11.147       -0.006-  0.006         13.51-0.76      64.55-3.02    1.51-0.13    0.57- 0.02    0.58- 0.02
+                                                         +0.018                 +4.52          +3.58        +0.12        +0.09         +0.14
+UGC 03205               P            −10.823        0.004- 0.019          42.35-  4.07    70.74- 3.55   1.33- 0.11   0.63- 0.08    1.30- 0.13
+                                                         +0.022                 +3.31          +4.33        +0.13        +0.10         +0.06
+UGC 03546               P            −10.772        0.020- 0.023          24.33-  2.87    60.83- 4.21   1.39- 0.12   0.58- 0.08    0.43- 0.05
+                                                          +0.012               +1.38           +3.58        +0.14        +0.06         +0.02
+UGC 03580               P            −11.295       -0.046-  0.012         15.17-  1.24    67.11- 3.55   1.51- 0.13   0.47- 0.05    0.15- 0.02
+                                                          +0.039               +0.97           +1.40        +0.13        +0.08
+UGC 04278               P            −10.918       -0.181-  0.047          5.85- 0.89     88.01-2.17    1.38- 0.12   0.37- 0.07       L
+                                                         +0.105                +2.46           +2.74        +0.12        +0.20
+UGC 04325               B            −10.700        0.340- 0.119          14.00-  2.13    44.10- 2.70   1.26- 0.11   1.09-0.17        L
+                                                         +0.051                +0.31           +2.95        +0.13        +0.11
+UGC 04483               P            −11.307        0.141- 0.043           3.36- 0.29     58.91- 2.94   1.37- 0.12   0.48- 0.09       L
+                                                         +0.090                +3.54           +2.90        +0.13        +0.10
+UGC 04499               P            −11.197        0.109- 0.069          13.25-  2.64    51.37- 2.89   1.38- 0.12   0.49- 0.08       L
+                                                         +0.106                +10.78          +8.95        +0.14        +0.09
+UGC 05005               P            −11.663        0.133-0.078          51.40-8.80       52.27- 8.81   1.42- 0.13   0.39- 0.07       L
+                                                         +0.008                 +2.22          +3.07        +0.13        +0.04         +0.03
+UGC 05253               P            −11.332        0.056- 0.008          20.87-  1.95    52.13- 2.99   1.40- 0.12   0.30- 0.03    0.39- 0.03
+                                                         +0.114                +2.72           +2.98        +0.13        +0.10
+UGC 05414               P            −11.015        0.071-0.090            8.84- 2.02     55.45- 2.96   1.40- 0.12   0.42- 0.08       L
+                                                         +0.031                 +3.76          +7.60        +0.11        +0.11
+UGC 05716               P            −11.585        0.087- 0.026          22.14-  3.07    65.53- 7.04   1.25- 0.10   0.86- 0.09       L
+                                                         +0.032                +1.59           +4.26        +0.14        +0.11
+UGC 05721               P            −11.391        0.046-0.029           10.08-1.36      67.73- 4.23   1.39- 0.12   0.51-0.09        L
+                                                         +0.080                +12.27          +7.93        +0.13        +0.13
+UGC 05750               P            −11.405        0.137- 0.059         62.33-  10.19    72.17- 7.99   1.37- 0.12   0.55- 0.11       L
+                                                         +0.085                +2.27           +6.73        +0.10        +0.33
+UGC 05764               A            −11.286        0.360- 0.082          15.34-  2.07    74.71- 6.66   1.11-0.09    2.67- 0.29       L
+                                                         +0.237                +2.09           +9.75        +0.12        +0.18
+UGC 05829               B            −11.254        0.115- 0.157           6.86- 1.70     41.85- 9.62   1.27- 0.11   0.69- 0.17       L
+
+
+                                                                        16
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                         Chae et al.
+
+                                                                         Table 2
+                                                                       (Continued)
+
+Galaxy                 pdf Quality            x0,3          ẽ                  D (Mpc)      i (deg)        ϒgas         ϒdisk         ϒbulge
+                                                            +0.077                +2.40          +4.88        +0.13        +0.15
+UGC 05918                   P              −11.569     0.040- 0.062           7.36- 1.78    48.64- 4.87   1.32- 0.11   0.58- 0.12       L
+                                                             +0.037               +2.32          +1.37        +0.15        +0.08
+UGC 05986                   P              −11.159    -0.017-  0.037         12.80-  1.96   88.05-2.12    1.49-0.13    0.37- 0.06       L
+                                                            +0.241                 +8.66         +8.98        +0.13        +0.11
+UGC 05999                   B              −11.309     0.093- 0.171          44.25-  7.24   24.99- 7.61   1.37- 0.12   0.48- 0.09       L
+                                                             +0.049               +2.51          +1.98        +0.13        +0.12
+UGC 06399                   P              −11.074    -0.004-  0.045         18.50-  2.20   75.22- 1.98   1.37- 0.12   0.54- 0.10       L
+                                                            +0.076                +3.79          +2.81        +0.12        +0.15
+UGC 06446                   P              −11.364     0.139- 0.059          17.29-  2.98   54.16- 2.77   1.28- 0.11   0.92- 0.13       L
+                                                             +0.037                +8.17         +3.13        +0.14        +0.11         +0.13
+UGC 06614                   P              −11.009    -0.070-  0.040         82.52-  7.45   30.92- 2.83   1.42- 0.13   0.47- 0.09    0.57- 0.11
+                                                            +0.075                +3.33          +3.87        +0.13        +0.11
+UGC 06628                   C              −11.250     0.397-0.129           11.46-  2.57   19.93-3.43    1.34- 0.12   0.48- 0.09       L
+                                                             +0.025               +1.82          +0.75        +0.12        +0.14
+UGC 06667                   P              −11.279    -0.125-  0.027         15.59-  1.66   88.80- 0.91   1.31-0.11    0.52- 0.11       L
+                                                             +0.012                +4.34         +2.73        +0.14        +0.05         +0.04
+UGC 06786                   P              −11.242    -0.029-  0.013         46.16-  4.00   68.02- 2.69   1.49- 0.13   0.36- 0.05    0.42- 0.04
+                                                             +0.038               +2.21          +3.04        +0.14        +0.07
+UGC 06818                   P              −11.254    -0.002-  0.035         15.66-  1.93   74.64- 3.04   1.42- 0.13   0.31- 0.06       L
+                                                             +0.046               +2.22          +1.96        +0.13        +0.09
+UGC 06917                   P              −10.966    -0.001-0.044           17.93-  1.96   56.49- 1.95   1.36- 0.12   0.55- 0.08       L
+                                                            +0.083                +2.35          +1.99        +0.13        +0.10
+UGC 06923                   P              −10.751     0.035- 0.071          17.20-  2.05   65.02- 2.00   1.38- 0.12   0.44- 0.08       L
+                                                            +0.120                +2.41          +4.06        +0.13        +0.11
+UGC 06930                   P              −11.169     0.232- 0.092          18.37-  2.14   38.86- 3.91   1.36- 0.12   0.58- 0.09       L
+                                                            +0.037                +2.31          +0.98        +0.13        +0.12
+UGC 06983                   P              −11.198     0.056- 0.035          19.80-  2.06   49.43- 0.99   1.33- 0.11   0.77- 0.10       L
+                                                            +0.063                +2.43          +2.98        +0.14        +0.09
+UGC 07089                   P              −11.240     0.094- 0.051          17.02-2.11     80.15-2.98    1.40- 0.12   0.40- 0.07       L
+                                                            +0.063                +3.16          +1.42        +0.12        +0.11
+UGC 07125                   P              −11.509     0.122- 0.045          13.44-  2.28   87.98- 2.21   1.27-0.11    0.69- 0.09       L
+                                                            +0.059                +0.34          +1.38        +0.13        +0.09
+UGC 07151                   P              −10.861     0.149- 0.049           6.96-0.32     88.03- 2.15   1.35- 0.12   0.71- 0.08       L
+                                                             +0.099               +0.17          +5.01        +0.13        +0.11
+UGC 07232                   P              −10.628    -0.033-  0.087          2.82- 0.16    59.23- 4.98   1.36- 0.12   0.46- 0.09       L
+                                                            +0.153                +3.23          +7.11        +0.13        +0.10
+UGC 07261                   B              −11.157     0.242-0.134           12.56-  2.60   42.29- 6.67   1.36- 0.12   0.49- 0.08       L
+                                                            +0.167                +2.37          +2.91        +0.13        +0.10
+UGC 07323                   P              −10.849     0.131-0.132            8.32- 1.96    48.51- 2.89   1.41- 0.12   0.43- 0.08       L
+                                                             +0.041               +2.53          +2.81        +0.13        +0.13
+UGC 07399                   P              −11.089    -0.026-  0.042         14.22-  2.14   57.54- 2.80   1.38- 0.12   0.61-0.11        L
+                                                            +0.052                +0.24          +2.78        +0.11        +0.13
+UGC 07524                   P              −11.216     0.154- 0.045           4.72- 0.22    49.72- 2.78   1.24- 0.10   0.90- 0.12       L
+                                                            +0.073                +0.25          +2.95        +0.13        +0.12
+UGC 07559                   P              −11.403     0.204- 0.055           4.98- 0.24    61.77- 2.97   1.37- 0.12   0.48- 0.10       L
+                                                            +0.056                +0.13          +2.94        +0.12        +0.09
+UGC 07577                   B              −11.735     0.420-0.082            2.56- 0.12    63.05- 2.92   1.33- 0.11   0.44- 0.08       L
+                                                             +0.035               +0.80          +2.94        +0.13        +0.10
+UGC 07603                   P              −11.259    -0.072-  0.038          4.66- 0.69    78.38- 2.93   1.39- 0.12   0.44- 0.08       L
+                                                            +0.160                +2.34          +7.61        +0.13        +0.13
+UGC 07608                   A              −11.489     0.185-0.128            8.47-1.94     42.61- 7.85   1.36- 0.12   0.51- 0.10       L
+                                                            +0.126                +2.02          +4.35        +0.13        +0.12
+UGC 07690                   P              −10.968     0.224- 0.098           8.96-1.65     45.36- 4.21   1.36- 0.12   0.53- 0.09       L
+                                                            +0.107                +0.23          +4.69        +0.13        +0.13
+UGC 07866                   P              −11.399     0.205-0.080            4.58- 0.22    47.67-4.75    1.35- 0.12   0.53- 0.11       L
+                                                            +0.015                +0.21          +1.34        +0.12        +0.09
+UGC 08286                   P              −11.135     0.021- 0.014           6.60- 0.20    88.10- 2.07   1.32- 0.11   1.14- 0.08       L
+                                                            +0.015                +0.47          +2.58        +0.13        +0.11
+UGC 08490                   P              −11.588     0.035- 0.015           5.20- 0.43    55.39- 2.52   1.37- 0.12   0.67- 0.09       L
+                                                            +0.027                +1.00          +1.40        +0.12        +0.13
+UGC 08550                   P              −11.388     0.002- 0.026           6.52- 0.86    88.00- 2.17   1.28- 0.11   0.72- 0.11       L
+                                                             +0.023                +4.53         +5.31        +0.13        +0.12         +0.08
+UGC 08699                   P              −10.863    -0.011-  0.024         37.40-  4.04   80.73- 5.93   1.38- 0.12   0.63- 0.10    0.68- 0.07
+                                                            +0.063                +0.36          +4.47        +0.13        +0.08
+UGC 08837                   P              −11.286     0.216- 0.049           7.25- 0.34    80.74- 4.70   1.43-0.12    0.40- 0.07       L
+                                                             +0.038                +6.79         +4.87        +0.14        +0.03
+UGC 09037                   P              −11.097    -0.014-  0.037         73.49-  6.18   63.78- 4.74   1.45- 0.13   0.22-0.03        L
+                                                            +0.007                +3.58          +4.59        +0.15        +0.09         +0.04
+UGC 09133                   P              −11.361     0.042-0.007           35.41-  3.04   64.78- 4.44   1.50- 0.13   0.83- 0.09    0.72- 0.04
+                                                            +0.098                +2.53          +6.37        +0.13        +0.12
+UGC 09992                   C              −11.354     0.361- 0.138           9.52- 1.97    35.87- 5.88   1.34- 0.12   0.50- 0.10       L
+                                                            +0.142                +3.93          +4.88        +0.12        +0.14
+UGC 10310                   A              −11.125     0.270- 0.136          16.38-  3.31   40.81-4.78    1.32- 0.11   0.66- 0.12       L
+                                                             +0.025                +8.17         +0.47        +0.14        +0.07
+UGC 11455                   P              −10.651    -0.035-  0.028         72.22-  7.36   89.33- 0.73   1.42- 0.12   0.46- 0.06       L
+                                                            +0.101                +4.20          +5.91        +0.13        +0.09
+UGC 11557                   C              −10.882     0.360- 0.168          18.22-  3.39   34.01- 5.55   1.40- 0.12   0.35-0.07        L
+                                                             +0.019               +3.03          +6.75        +0.11        +0.15
+UGC 11820                   P              −11.301    -0.015-  0.019         12.15-  2.30   44.21- 5.90   1.20- 0.10   0.98- 0.13       L
+                                                             +0.057               +1.32          +3.64        +0.14        +0.04         +0.06
+UGC 11914                   A              −9.760     -0.448-  0.037          9.50- 1.09    49.36- 3.52   1.42- 0.13   0.27- 0.04    0.81-0.07
+                                                            +0.050                 +10.55        +2.48        +0.14        +0.13
+UGC 12506                   P              −10.921     0.214- 0.044         117.01-  9.62   86.11-3.10    1.43- 0.13   1.04- 0.11       L
+                                                            +0.114                +2.93          +2.79        +0.11        +0.16
+UGC 12632                   P              −11.405     0.249- 0.085          13.17-2.49     49.21- 2.77   1.25- 0.11   1.05-0.14        L
+                                                            +0.077                +3.32          +4.98        +0.12        +0.12
+UGC 12732                   P              −11.443     0.124- 0.055          13.11- 2.52    48.12- 4.79   1.26- 0.11   0.86- 0.10       L
+                                                             +0.012               +0.21          +3.93        +0.12        +0.11
+UGCA 442                    P              −11.393    -0.051-  0.013          4.20- 0.20    51.12- 3.59   1.29- 0.11   0.45- 0.09       L
+                                                            +0.024                +0.05          +3.83        +0.12        +0.15
+UGCA 444                    P              −11.550     0.061-0.022            0.95- 0.05    78.76- 3.88   1.25-0.11    0.56- 0.12       L
+
+(This table is available in machine-readable form.)
+
+
+
+
+                                                                           17
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                                 Chae et al.
+
+
+
+
+Figure 13. Examples showing the posterior pdf’s of our model parameters for four types of pdf quality described in the text of the Appendix. For types A, B, and C, an
+extended prior range for e˜ º e N ∣e N∣ is used to illustrate the behavior of its pdf. Thus, the values of ẽ for these cases are different from those given in Table 2.
+
+
+
+
+                                                                                  18
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                         Chae et al.
+
+                               Table 3                                                                                Table 3
+            Newtonian Environmental Field Strength log (e N,env )                                                   (Continued)
+Galaxy                      Max Clustering                    No Clustering        Galaxy                       Max Clustering                  No Clustering
+D512-2                      −2.245 ± 0.261                   −3.155 ± 0.285        UGC 05716                    −2.378 ± 0.235                 −3.303 ± 0.252
+D564-8                      −2.283 ± 0.242                   −3.178 ± 0.271        UGC 05721                    −2.126 ± 0.304                 −3.030 ± 0.347
+DDO 064                     −2.257 ± 0.299                   −3.162 ± 0.317        UGC 05750                    −2.561 ± 0.163                 −3.468 ± 0.169
+DDO 154                     −2.166 ± 0.344                   −3.052 ± 0.383        UGC 05764                    −2.232 ± 0.261                 −3.149 ± 0.286
+DDO 168                     −2.194 ± 0.287                   −3.081 ± 0.319        UGC 05829                    −2.189 ± 0.324                 −3.091 ± 0.344
+DDO 170                     −1.915 ± 0.385                   −2.825 ± 0.407        UGC 05986                    −2.163 ± 0.348                 −3.087 ± 0.342
+F563-1                      −2.628 ± 0.127                   −3.530 ± 0.138        UGC 05999                    −2.601 ± 0.160                 −3.512 ± 0.184
+F563-V1                     −2.585 ± 0.139                   −3.483 ± 0.126        UGC 06399                    −2.412 ± 0.233                 −3.337 ± 0.263
+F563-V2                     −2.598 ± 0.110                   −3.492 ± 0.115        UGC 06446                    −2.394 ± 0.240                 −3.327 ± 0.265
+F565-V2                     −2.620 ± 0.124                   −3.533 ± 0.126        UGC 06614                    −2.011 ± 0.426                 −2.954 ± 0.433
+F567-2                      −2.505 ± 0.131                   −3.412 ± 0.129        UGC 06628                    −2.291 ± 0.324                 −3.217 ± 0.313
+F568-1                      −2.440 ± 0.134                   −3.355 ± 0.128        UGC 06667                    −2.322 ± 0.286                 −3.248 ± 0.290
+F568-3                      −2.459 ± 0.128                   −3.368 ± 0.129        UGC 06786                    −2.649 ± 0.165                 −3.587 ± 0.181
+F568-V1                     −2.380 ± 0.196                   −3.289 ± 0.211        UGC 06787                    −2.416 ± 0.337                 −3.353 ± 0.374
+F571-8                      −2.427 ± 0.240                   −3.366 ± 0.259        UGC 06818                    −2.289 ± 0.282                 −3.209 ± 0.299
+F571-V1                     −2.118 ± 0.340                   −3.045 ± 0.340        UGC 06917                    −2.364 ± 0.276                 −3.300 ± 0.288
+F574-1                      −2.217 ± 0.304                   −3.169 ± 0.336        UGC 06923                    −2.359 ± 0.252                 −3.294 ± 0.271
+F574-2                      −2.282 ± 0.417                   −3.209 ± 0.441        UGC 06930                    −2.377 ± 0.282                 −3.314 ± 0.277
+F579-V1                     −2.630 ± 0.207                   −3.542 ± 0.218        UGC 06973                    −2.286 ± 0.312                 −3.215 ± 0.315
+IC 4202                     −1.942 ± 0.438                   −2.858 ± 0.479        UGC 06983                    −2.414 ± 0.273                 −3.361 ± 0.271
+NGC 0100                    −2.667 ± 0.221                   −3.561 ± 0.268        UGC 07089                    −2.234 ± 0.326                 −3.160 ± 0.356
+NGC 2683                    −2.362 ± 0.252                   −3.207 ± 0.381        UGC 07125                    −2.117 ± 0.330                 −3.031 ± 0.348
+NGC 2841                    −2.395 ± 0.366                   −3.288 ± 0.483        UGC 07151                    −2.081 ± 0.282                 −2.965 ± 0.321
+NGC 2903                    −2.300 ± 0.243                   −3.208 ± 0.257        UGC 07232                    −2.202 ± 0.344                 −3.090 ± 0.360
+NGC 2955                    −2.520 ± 0.217                   −3.425 ± 0.344        UGC 07261                    −1.741 ± 0.478                 −2.650 ± 0.513
+NGC 2998                    −2.542 ± 0.222                   −3.451 ± 0.258        UGC 07323                    −2.164 ± 0.333                 −3.065 ± 0.349
+NGC 3198                    −2.335 ± 0.317                   −3.248 ± 0.376        UGC 07399                    −2.236 ± 0.317                 −3.165 ± 0.304
+NGC 3726                    −2.242 ± 0.340                   −3.159 ± 0.369        UGC 07524                    −2.210 ± 0.384                 −3.088 ± 0.445
+NGC 3741                    −2.307 ± 0.324                   −3.195 ± 0.347        UGC 07559                    −2.228 ± 0.381                 −3.107 ± 0.430
+NGC 3769                    −2.322 ± 0.279                   −3.252 ± 0.311        UGC 07577                    −2.301 ± 0.319                 −3.192 ± 0.341
+NGC 3877                    −2.331 ± 0.319                   −3.266 ± 0.309        UGC 07603                    −2.145 ± 0.392                 −3.030 ± 0.446
+NGC 3893                    −2.344 ± 0.304                   −3.272 ± 0.316        UGC 07608                    −2.172 ± 0.334                 −3.078 ± 0.366
+NGC 3917                    −2.396 ± 0.281                   −3.325 ± 0.318        UGC 07690                    −2.143 ± 0.332                 −3.043 ± 0.368
+NGC 3949                    −2.320 ± 0.324                   −3.256 ± 0.331        UGC 07866                    −2.299 ± 0.402                 −3.187 ± 0.427
+NGC 3953                    −2.382 ± 0.304                   −3.306 ± 0.323        UGC 08286                    −2.173 ± 0.307                 −3.071 ± 0.337
+NGC 3972                    −2.333 ± 0.321                   −3.268 ± 0.316        UGC 08490                    −2.270 ± 0.272                 −3.147 ± 0.343
+NGC 3992                    −2.540 ± 0.192                   −3.479 ± 0.209        UGC 08550                    −2.125 ± 0.321                 −3.014 ± 0.349
+NGC 4010                    −2.307 ± 0.342                   −3.242 ± 0.318        UGC 08699                    −2.579 ± 0.313                 −3.524 ± 0.265
+NGC 4013                    −2.215 ± 0.274                   −3.142 ± 0.290        UGC 08837                    −2.108 ± 0.260                 −3.004 ± 0.289
+NGC 4051                    −2.271 ± 0.288                   −3.196 ± 0.346        UGC 09037                    −2.719 ± 0.251                 −3.603 ± 0.282
+NGC 4068                    −2.272 ± 0.315                   −3.157 ± 0.356        UGC 09133                    −2.676 ± 0.212                 −3.603 ± 0.241
+NGC 4085                    −2.253 ± 0.353                   −3.196 ± 0.348        UGC 12506                    −2.567 ± 0.259                 −3.511 ± 0.272
+NGC 4088                    −2.235 ± 0.351                   −3.175 ± 0.353        UGC 12732                    −2.667 ± 0.243                 −3.577 ± 0.258
+NGC 4100                    −2.382 ± 0.337                   −3.322 ± 0.344        UGC A281                     −2.206 ± 0.303                 −3.097 ± 0.329
+NGC 4138                    −2.278 ± 0.336                   −3.218 ± 0.313
+NGC 4157                    −2.266 ± 0.341                   −3.207 ± 0.286        (This table is available in machine-readable form.)
+NGC 4183                    −2.280 ± 0.302                   −3.217 ± 0.324
+NGC 4214                    −2.263 ± 0.340                   −3.149 ± 0.365
+NGC 4217                    −2.285 ± 0.262                   −3.213 ± 0.278
+NGC 4389                    −2.316 ± 0.288                   −3.243 ± 0.306                                       ORCID iDs
+NGC 4559                    −2.036 ± 0.445                   −2.938 ± 0.474
+NGC 5005                    −2.132 ± 0.334                   −3.032 ± 0.404        Kyu-Hyun Chae https://orcid.org/0000-0002-6016-2736
+NGC 5033                    −2.381 ± 0.272                   −3.324 ± 0.277        Harry Desmond https://orcid.org/0000-0003-0685-9791
+NGC 5055                    −2.155 ± 0.314                   −3.064 ± 0.339        Federico Lelli https://orcid.org/0000-0002-9024-9883
+NGC 5371                    −2.268 ± 0.249                   −3.191 ± 0.263        Stacy S. McGaugh https://orcid.org/0000-0002-9762-0980
+NGC 5585                    −2.264 ± 0.269                   −3.149 ± 0.290        James M. Schombert https://orcid.org/0000-0003-2022-1911
+NGC 5907                    −2.395 ± 0.193                   −3.322 ± 0.203
+NGC 7814                    −2.670 ± 0.307                   −3.560 ± 0.408
+PGC 51017                   −2.261 ± 0.259                   −3.172 ± 0.270                                        References
+UGC 00191                   −2.713 ± 0.201                   −3.620 ± 0.233
+                                                                                   Angus, G. W., Famaey, B., & Buote, D. A. 2008, MNRAS, 387, 1470
+UGC 00634                   −2.714 ± 0.199                   −3.623 ± 0.249
+                                                                                   Asencio, E., Banik, I., & Kroupa, P. 2021, MNRAS, 500, 5249
+UGC 00891                   −2.590 ± 0.201                   −3.487 ± 0.217        Babyk, I. V., McNamara, B. R., Nulsen, P. E. J., et al. 2018, ApJ, 857, 32
+UGC 04499                   −2.470 ± 0.265                   −3.391 ± 0.280        Banik, I., Thies, I., Famaey, B., et al. 2020, ApJ, 905, 135
+UGC 05005                   −2.619 ± 0.141                   −3.522 ± 0.142        Bekenstein, J., & Milgrom, M. 1984, ApJ, 286, 7
+UGC 05414                   −2.277 ± 0.287                   −3.187 ± 0.307        Bernardi, M., Meert, A., Sheth, R. K., et al. 2013, MNRAS, 436, 697
+
+                                                                              19
+The Astrophysical Journal, 921:104 (20pp), 2021 November 10                                                                                                Chae et al.
+
+Brada, R., & Milgrom, M. 2000, ApJL, 531, 21L                                             Li, P., Lelli, F., McGaugh, S., Schombert, J., & Chae, K.-H. 2021, A&A,
+Bullock, J. S., & Boylan-Kolchin, M. 2017, ARA&A, 55, 343                                    646, L13
+Chae, K.-H., Bernardi, M., Domínguez Sánchez, H., & Sheth, R. K. 2020a,                   Li, C., & White, S. D. M. 2009, MNRAS, 398, 2177
+   ApJL, 903, L31                                                                         Lim, S. H., Mo, H. J., Wang, H., et al. 2020, ApJ, 889, 48
+Chae, K.-H., Bernardi, M., Sheth, R. K., & Gong, I.-T. 2019, ApJ, 877, 18                 Macquart, J.-P., Prochaska, J. X., McQuinn, M., et al. 2020, Natur, 581, 391
+Chae, K.-H., Lelli, F., Desmond, H., et al. 2020b, ApJ, 904, 51, (Paper I)                Mantz, A. B., Allen, S. W., Morris, R. G., et al. 2016, MNRAS, 463, 3582
+Chae, K.-H., Lelli, F., Desmond, H., et al. 2021, ApJ, 910, 81                            McGaugh, S. S. 2015, CaJPH, 93, 250
+Cooke, R. J., Pettini, M., & Steidel, C. C. 2018, ApJ, 855, 102                           McGaugh, S. S., Lelli, F., & Schombert, J. M. 2016, PhRvL, 117, 201101
+Das, S., Mathur, S., Gupta, A., et al. 2019, ApJ, 887, 257                                McGaugh, S. S., Lelli, F., & Schombert, J. M. 2020, RNAAS, 4, 45
+Das, S., Mathur, S., & Gupta, A. 2020, ApJ, 897, 63                                       McGaugh, S., & Milgrom, M. 2013a, ApJ, 766, 22
+Ettori, S., Ghirardini, V., Eckert, D., et al. 2019, A&A, 621, A39                        McGaugh, S., & Milgrom, M. 2013b, ApJ, 775, 139
+Famaey, B., & Binney, J. 2005, MNRAS, 363, 603                                            McGaugh, S. S., & Schombert, J. M. 2014, AJ, 148, 77
+Famaey, B., & McGaugh, S. S. 2012, LRR, 15, 10                                            Milgrom, M. 1983, ApJ, 270, 365
+Famaey, B., McGaugh, S., & Milgrom, M. 2018, MNRAS, 480, 473                              Milgrom, M. 2008, NewAR, 51, 906
+Geller, M. J., & Huchra, J. P. 1989, Sci, 246, 879                                        Milgrom, M. 2010, MNRAS, 403, 886
+Górski, K. M., Hivon, E., Banday, A. J., et al. 2005, ApJ, 622, 759                       Milgrom, M. 2014, SchpJ, 9, 31410
+Haghi, H., Bazkiaei, A. E., Zonoozi, A. H., & Kroupa, P. 2016, MNRAS,                     Moffett, A. J., Ingarﬁeld, S. A., Driver, S. P., et al. 2016, MNRAS,
+   458, 4172                                                                                 457, 1308
+Haghi, H., Kroupa, P., Banik, I., et al. 2019, MNRAS, 487, 2441                           Nicastro, F., Kaastra, J., Krongold, Y., et al. 2018, Natur, 558, 406
+Haslbauer, M., Banik, I., & Kroupa, P. 2020, MNRAS, 499, 2845                             Noordermeer, E., van der Hulst, J. M., Sancisi, R., Swaters, R. S., &
+Hees, A., Famaey, B., Angus, G. W., & Gentile, G. 2016, MNRAS, 455, 449                      van Albada, T. S. 2007, MNRAS, 376, 1513
+Henriques, B. M. B., White, S. D. M., Thomas, P. A., et al. 2015, MNRAS,                  Piffaretti, R., Arnaud, M., Pratt, G. W., et al. 2011, A&A, 534, A109
+   451, 2663                                                                              Sanders, R. H. 1999, ApJL, 512, L23
+Joeveer, M., & Einasto, J. 1978, in IAU Symp. 79, The Large Scale Structure of the        Sancisi, R., Fraternali, F., Oosterloo, T., & van der Hulst, T. 2008, A&ARv,
+   Universe, ed. M. S. Longair & J. Einasto (Dordrecht: Reidel Publishing), 241              15, 189
+Karachentsev, I. D., & Kaisina, E. I. 2019, AstBu, 74, 111                                Schombert, J., McGaugh, S., & Lelli, F. 2019, MNRAS, 483, 1496
+Karachentsev, I. D., Kaisina, E. I., & Makarov, D. I. 2018, MNRAS, 479, 4136              Shull, J. M., Smith, B. D., & Danforth, C. W. 2018, ApJ, 759, 23
+Kroupa, P. 2012, PASA, 29, 395                                                            Skordis, C., & Zlośnik, T. 2021, PhRvL, 127, 161302
+Lavaux, G., & Hudson, M. J. 2011, MNRAS, 416, 2840                                        Stiskalek, R., Desmond, H., Holvey, T., et al. 2021, MNRAS, 506, 3205
+Lelli, F., McGaugh, S. S., & Schombert, J. M. 2016, AJ, 152, 157                          Tully, R. B., Pomarède, D., Graziani, R., et al. 2019, ApJ, 880, 24
+Lelli, F., McGaugh, S. S., Schombert, J. M., & Pawlowski, M. S. 2017, ApJ,                Voges, W., Aschenbach, B., Boller, T., et al. 1999, A&A, 349, 389
+   836, 152                                                                               Will, C. M. 2014, LRR, 17, 4
+Li, P., Lelli, F., McGaugh, S., & Schombert, J. 2018, A&A, 615, 70                        Wu, X., & Kroupa, P. 2015, MNRAS, 446, 330
+Li, P., Lelli, F., McGaugh, S., & Schombert, J. 2020, ApJS, 247, 31                       Zhang, Y.-Y., Andernach, H., Caretta, C. A., et al. 2011, A&A, 526, A105
+
+
+
+
+                                                                                     20
+

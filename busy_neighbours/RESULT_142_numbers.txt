@@ -1,0 +1,10 @@
+101 galaxies with both a fitted external effect and a static environmental estimate
+fitted e~: median 0.056; 33 fits <= 0
+
+'max clustering' bound: median R by tertile quiet/middle/busy = 22.96 / 9.58 / 7.31
+   busy - quiet = -15.65 +/- 8.68 (-1.8 sigma); Spearman(e~, e_N,env) = +0.03
+   median e~ by tertile: 0.091 / 0.053 / 0.050;  median e_N,env: 0.0027 / 0.0050 / 0.0068
+
+'no clustering' bound: median R by tertile quiet/middle/busy = 220.62 / 68.88 / 55.35
+   busy - quiet = -165.27 +/- 73.67 (-2.2 sigma); Spearman(e~, e_N,env) = +0.03
+   median e~ by tertile: 0.094 / 0.041 / 0.050;  median e_N,env: 0.0003 / 0.0006 / 0.0009
