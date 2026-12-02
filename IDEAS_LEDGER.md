@@ -2670,3 +2670,10 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
 - The constant threshold is also disfavoured (Delta chi2 +28). Evolution, if any, is unresolved and depends on z~1 HI
   gas masses.
 - Retired: 'a0 ~ cH0/2pi' as a physical law.
+
+## Iteration 160 (temperature preference)
+- User: matter prefers a temperature range; regions may have differed in temperature first, with two-way feedback.
+  Feedback later is real (cooling and stellar heating thermostat).
+- 160a: Planck allows temperature-first seeds of at most ~3.5-3.9% (uncorrelated), and < 0.1% if linked to density.
+- 160b: no hot-vs-cold difference in the extra pull once hot gas is counted (Lelli+2017, Mistele+2024). Clusters are
+  recorded but mass-confounded.
