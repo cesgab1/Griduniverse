@@ -2564,3 +2564,8 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   B21). Hot gas needed around red galaxies ~6.8 x M* (headline; 4.3-15 range) > measured -> NOT explainable by hot gas
   alone. Expectations MISSED. Open ordinary-matter routes: heavier stars in ellipticals (IMF) + hot gas; clustering
   of red galaxies. Sharpest open test of 'extra pull set by acceleration only'.
+
+- ITERATION 147 (red_blue/, 'proceed'). Required 6.0-7.8 x M* for red; measured heavier stars 1.3-1.5x + red hot gas
+  1.8-2.5x = 3.1-4.0 -> INCONCLUSIVE by rule. Independent reanalysis (Mistele+2024): stricter isolation + ETG masses
+  x1.4 + hot gas -> no ETG/LTG difference to ~1e-14. Lesson: red/blue gap mostly neighbours + ordinary mass;
+  'acceleration only' not overturned.

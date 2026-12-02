@@ -1,0 +1,9 @@
+all radii (iteration 146): K_red/K_blue 1.77 -> red need 7.8 x catalogue M* of ordinary mass (blue hot gas 1.5)
+inner radii only, < 0.3 Mpc (B21: colour offset 0.19 dex): K_red/K_blue 1.55 -> red need 6.0 x catalogue M* of ordinary mass (blue hot gas 1.5)
+
+measured: heavier stars 1.3-1.5 x; quiescent/star-forming hot-gas luminosity 1.4-2.7 -> gas mass ratio 1.18-1.64 (sqrt L, assumed) -> red hot gas 1.8-2.5 x M*
+available ordinary mass for red galaxies: 3.1-4.0 x catalogue M*
+   all radii: required 7.8, available up to 4.0 -> INCONCLUSIVE
+   inner radii: required 6.0, available up to 4.0 -> INCONCLUSIVE
+
+independent reanalysis (Mistele, McGaugh, Lelli, Schombert & Li, arXiv 2310.15248): stricter isolation (4 vs 3 Mpc), early-type stellar masses x1.4, hot gas for early types (~x1.7 baryons) -> 'does not indicate a difference' down to ~1e-14 m/s^2
