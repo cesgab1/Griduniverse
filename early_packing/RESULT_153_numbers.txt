@@ -1,0 +1,9 @@
+FLAT version, G_eff = G(1 - eps):
+  BBN (t ~ 1-200 s):   G/G0 = 0.99 +0.06/-0.05 (2 sigma) -> eps in [-0.05, +0.06]  -> |eps| <~ 0.06
+  recombination:       |G/G0 - 1| < 0.0019 (2 sigma, model-dependent) -> |eps| < 0.0019
+  compare Sun (149): eps <~ 1e-3 (helioseismology)
+SCALED version, eps = rho/rho_Planck:
+  BBN, T = 1 MeV              : energy density 7.4e+25 J/m^3 -> eps = 2e-88
+  recombination, T = 0.26 eV  : energy density 1.1e-01 J/m^3 -> eps = 2e-115
+  eps reaches 1e-3 only at T ~ 9e+26 eV (Planck energy 1.2e28 eV) -- far before anything we observe
+VERDICT: flat version bounded (BBN |eps|<~6%, CMB <0.2%); scaled version invisible in all observable epochs.

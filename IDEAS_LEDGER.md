@@ -2623,3 +2623,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   (h ~ 1e-25 at 1 kpc, if 1% goes to waves), undetectable. Individual disturbances are negligible.
 - Test: the summed glow is capped by the sky backgrounds. Bounced mass <= ~1e-6 to 1e-5 (sub-mm) or ~1e-9 (gamma) of
   critical density. Bounces are a negligible part of the cosmic budget.
+
+## Iteration 153 (packing resistance in the early universe)
+- Flat eps: BBN |eps| <~ 6%; CMB < 0.19% (model-dependent).
+- Scaled eps = rho/rho_P: 2e-88 at BBN, 2e-115 at recombination; it matters only near the Planck temperature.
+- Status of the packing/bounce line (148-153): consistent with all data, but its natural form is untestable with
+  current observations.
