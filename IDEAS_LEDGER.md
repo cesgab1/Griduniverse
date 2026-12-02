@@ -2591,3 +2591,12 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   (k=1): p=1 microseconds-hours (EXCLUDED: Gaia BH3 33 Msun survived ~12-13 Gyr -> p >= 1.54); p=2: >= 1e26 yr for all
   known holes; p=3: >= 1e64 yr. At p=1.54 a 3 Msun hole bounces after ~0.3 Gyr -> old light holes would tighten the
   bound. Bouncing now (p=2): ~6e22 kg primordial holes only. Expectations HIT.
+
+- IDEA (Coalesce, Dec 1 2026: test spring-back with smaller bodies where the bounce is milder). Packing ladder with
+  measurable stiffness/bounce: white dwarfs (electron lock; Chandrasekhar ~1.4 Msun; heaviest ~1.35), neutron stars
+  (neutron lock + nuclear forces; heaviest pulsars ~2.1-2.35 Msun; NICER radii ~12-13 km), supernova core bounce
+  (SN 1987A neutrinos), neutron-star merger remnants (kHz ringing, not yet detected). These test 'max packing ->
+  spring back' at electron/nuclear levels and agree with standard physics; the grid level (if cells ~Planck) is ~78
+  orders denser than neutron-star cores, so they set only weak bounds on grid packing. Candidates for something new:
+  'mass-gap' objects (2.5-5 Msun, e.g. GW190814's 2.6 Msun companion, GW230529) and echoes from ultra-compact
+  objects (none, 123). Discussion only.
