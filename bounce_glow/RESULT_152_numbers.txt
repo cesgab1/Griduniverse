@@ -1,0 +1,13 @@
+CIB (FIRAS fit) integrated 100-1000 um: 15.5 nW m^-2 sr^-1; conservative cap: total UV-mm 120
+Fermi EGB >100 MeV energy intensity: 4.29e-06 GeV cm^-2 s^-1 sr^-1 = 6.87e-03 nW m^-2 sr^-1
+critical energy density rho_c c^2 = 7.67e-10 J/m^3;  Omega_b = 0.049
+  sub-mm (FIRAS 100-1000um)    bounce at z=0: Omega_bounced <= 8.4e-07  (/f)
+  sub-mm (FIRAS 100-1000um)    bounce at z=1: Omega_bounced <= 1.7e-06  (/f)
+  sub-mm (FIRAS 100-1000um)    bounce at z=3: Omega_bounced <= 3.4e-06  (/f)
+  sub-mm (cap 120, all bands)  bounce at z=0: Omega_bounced <= 6.6e-06  (/f)
+  sub-mm (cap 120, all bands)  bounce at z=1: Omega_bounced <= 1.3e-05  (/f)
+  sub-mm (cap 120, all bands)  bounce at z=3: Omega_bounced <= 2.6e-05  (/f)
+  gamma (Fermi EGB)            bounce at z=0: Omega_bounced <= 3.8e-10  (/f)
+  gamma (Fermi EGB)            bounce at z=1: Omega_bounced <= 7.5e-10  (/f)
+  gamma (Fermi EGB)            bounce at z=3: Omega_bounced <= 1.5e-09  (/f)
+VERDICT: even crediting bounces with the WHOLE measured background, the mass that has bounced since then is <= ~1e-5 (sub-mm) or ~1e-9 (gamma) of critical density -- a negligible part of cosmic mass (baryons 0.049).

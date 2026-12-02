@@ -2616,3 +2616,10 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
 - p = 2: holes of 6e22-6e23 kg bounce now; natural flash ~0.1-1 mm (sub-mm), up to ~1e47 erg.
 - FRBs are not bounces: wavelength is 1000x off, they repeat, and the magnetar link argues against.
 - Sub-mm one-off transients are unsurveyed: untested. Primordial holes themselves are unestablished.
+
+## Iteration 152 (summed bounce glow) + discussion
+- User: bounce should also make shock waves / resonance, and disturb light and gravity elsewhere.
+- Discussion: a spherical bounce makes no gravitational waves (Birkhoff). Asymmetric ones ring at ~1e11 Hz
+  (h ~ 1e-25 at 1 kpc, if 1% goes to waves), undetectable. Individual disturbances are negligible.
+- Test: the summed glow is capped by the sky backgrounds. Bounced mass <= ~1e-6 to 1e-5 (sub-mm) or ~1e-9 (gamma) of
+  critical density. Bounces are a negligible part of the cosmic budget.
