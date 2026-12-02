@@ -1,0 +1,13 @@
+
+isolated, standard baryons: g_bar 1.4e-15..3.9e-12; g_obs/g_bar at lowest point 307
+   deep (g_bar < 1e-13)        : slope 0.542 +/- 0.024 (8 pts, chi2 8.9); vs 0.5: +1.8 sigma; vs SPARC 0.515: +0.4 sigma
+   lowest half (< 1e-14)       : slope 0.699 +/- 0.075 (4 pts, chi2 0.8); vs 0.5: +2.7 sigma; vs SPARC 0.515: +1.8 sigma
+   upper half (1e-14..1e-13)   : slope 0.543 +/- 0.064 (4 pts, chi2 2.8); vs 0.5: +0.7 sigma; vs SPARC 0.515: +0.3 sigma
+
+isolated, + hot gas: g_bar 1.4e-15..3.9e-12; g_obs/g_bar at lowest point 50
+   deep (g_bar < 1e-13)        : slope 0.867 +/- 0.027 (8 pts, chi2 28.9); vs 0.5: +13.8 sigma; vs SPARC 0.515: +4.9 sigma
+   lowest half (< 1e-14)       : slope 1.283 +/- 0.127 (4 pts, chi2 1.5); vs 0.5: +6.2 sigma; vs SPARC 0.515: +5.4 sigma
+   upper half (1e-14..1e-13)   : slope 0.644 +/- 0.058 (4 pts, chi2 0.8); vs 0.5: +2.5 sigma; vs SPARC 0.515: +1.5 sigma
+
+isolated dwarfs: g_bar 3.2e-15..3.0e-12; g_obs/g_bar at lowest point 288
+   deep (g_bar < 1e-13)        : slope 0.439 +/- 0.102 (3 pts, chi2 8.7); vs 0.5: -0.6 sigma; vs SPARC 0.515: -0.6 sigma

@@ -2547,3 +2547,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   (chi2 161/60). Post-hoc inner cuts: finite L ~6-13 Mpc preferred at 2.1-3.7 sigma, L > 4-7 Mpc -- a flag only
   (cut-dependent, crude model). Lesson: any medium 'range' >= ~4-20 Mpc; possible slow outer decline to test with
   deprojected profiles (Mistele+2024).
+
+- ITERATION 144 (screening/, 'proceed'). KiDS lensing RAR deep slope: standard 0.542 +/- 0.024 (matches SPARC 0.515);
+  lowest half 0.70 +/- 0.08 (+2.7 sigma); with B21 hot gas 0.87 deep, 1.28 lowest half; dwarfs 0.44 +/- 0.10.
+  Screening not claimed (rule needs > 3 sigma in both). Expectation MISSED (steepening seen). Lesson: the farthest
+  extra pull hinges on uncounted ordinary hot gas around galaxies -- next: compare B21's hot-gas assumption with
+  measured circumgalactic gas (X-ray/SZ/FRB).
