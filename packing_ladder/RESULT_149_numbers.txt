@@ -1,0 +1,18 @@
+A) MASS GAP 2.5-5 Msun -- rule: bump OR non-zero tides OR echoes => 'third class supported'
+  population bump? GWTC-4: gap depth consistent with zero, peaks at ~1.5 and ~9 Msun, no pile-up inside -> NO
+  tides? GW190814 uninformative; GW230529 primary peaks at zero (BH-like) -> NO
+  echoes? GWTC-3: 15 events p=0.18-0.88; no search on gap events specifically -> NO (weak: not targeted)
+  VERDICT A: no evidence for a third class (gap sparsely populated, consistent with ordinary NS/BH)
+
+B) THE SUN -- extra outward support eps cools core by ~eps; B-8 flux ~T^24 -> flux ratio ~ 1 - 24 eps
+  GS98 (high-Z)  : meas/pred = 0.945 +/- 0.116 -> eps = +0.0023 +/- 0.0048; 2-sigma upper eps < 0.0119
+  AGSS09 (low-Z) : meas/pred = 1.147 +/- 0.141 -> eps = -0.0061 +/- 0.0059; 2-sigma upper eps < 0.0056
+  neutrino bound (worst composition): eps < 1.2e-2  (theory 12% error dominates)
+  helioseismology: sound speed rms ~0.1% (c^2 ~ T/mu -> eps ~ 2e-3); published fifth-force bound |Y| <~ 1e-3 (Saltas & Christensen-Dalsgaard 2022)
+  VERDICT B: a constant fractional support from space larger than ~1e-3 of gravity is excluded inside the Sun
+
+SCALING CAVEAT (post-hoc, look-elsewhere): if resistance grows with packing, rho/rho_Planck sets its size
+  Sun core          : rho/rho_Planck = 3e-92
+  white dwarf       : rho/rho_Planck = 2e-88
+  neutron star core : rho/rho_Planck = 2e-79
+  -> a packing-scaled resistance is ~1e-79 to 1e-92 of gravity in stars: invisible; stars test only the flat version

@@ -2600,3 +2600,10 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   orders denser than neutron-star cores, so they set only weak bounds on grid packing. Candidates for something new:
   'mass-gap' objects (2.5-5 Msun, e.g. GW190814's 2.6 Msun companion, GW230529) and echoes from ultra-compact
   objects (none, 123). Discussion only.
+
+## Iteration 149 (packing ladder: mass gap + the Sun)
+- Idea (user): max packing should show slightly in stars as resistance from space's fabric; smaller bodies should show a softer bounce.
+- A: mass-gap objects show no pile-up, no tides and no echoes: no evidence for a third class.
+- B: extra support in the Sun < 1.2e-2 (neutrinos), <~ 1e-3 (helioseismology).
+- Caveat: a packing-scaled resistance is 1e-79 to 1e-92 in stars, so only black-hole cores test it.
+- Status: no evidence; idea not excluded in its density-scaled form.
