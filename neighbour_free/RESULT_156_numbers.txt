@@ -1,0 +1,13 @@
+INNER rings (g_bar 1e-13 .. 2e-12; neighbours mostly outside):
+  inner bin 1: 5 pts, g_bar 1.3e-13-1.3e-12: all/iso = 0.716 +/- 0.089
+  inner bin 2: 5 pts, g_bar 1.3e-13-1.3e-12: all/iso = 0.884 +/- 0.087
+  inner bin 3: 5 pts, g_bar 1.3e-13-1.3e-12: all/iso = 0.988 +/- 0.088
+  inner bin 4: 5 pts, g_bar 1.3e-13-1.3e-12: all/iso = 0.977 +/- 0.066
+  inner COMBINED: 0.906 +/- 0.040 (-2.3 sigma); 2-sigma range 0.826-0.987
+OUTER rings (g_bar < 1e-13; neighbours inside):
+  outer bin 1: 8 pts, g_bar 1.4e-15-7.4e-14: all/iso = 1.275 +/- 0.128
+  outer bin 2: 8 pts, g_bar 1.4e-15-7.4e-14: all/iso = 1.078 +/- 0.079
+  outer bin 3: 8 pts, g_bar 1.4e-15-7.4e-14: all/iso = 1.302 +/- 0.081
+  outer bin 4: 8 pts, g_bar 1.4e-15-7.4e-14: all/iso = 1.308 +/- 0.074
+  outer COMBINED: 1.237 +/- 0.042 (+5.6 sigma); 2-sigma range 1.152-1.322
+outer - inner = +0.331 +/- 0.058 (+5.7 sigma)

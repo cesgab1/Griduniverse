@@ -2645,3 +2645,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   sigma. The medium shapes space-time like ordinary gravity.
 - Isolated vs all lenses: +1.9 sigma higher in crowds, confounded by neighbours' mass: inconclusive. The low-mass bin
   hints at dimming (-1.4 sigma), not claimed.
+
+## Iteration 156 (inner-ring lensing dimming)
+- With neighbour mass removed by geometry: crowded galaxies show -9% in light (-2.3 sigma), strongest in the
+  lightest galaxies. This is independent of 154 and points the same way.
+- It is degenerate with ordinary hot-gas stripping of satellites (same size, same mass trend).
+- Discriminator: isolated equal-mass pairs (strong outside pull, no host).
