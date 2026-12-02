@@ -2559,3 +2559,8 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   points, measured >= assumed -> hot gas explains the steepening (VIABLE). Inside 100 kpc measurements are 0.2-0.7x.
   Expectation MISSED. Lesson: no screening needed; extra-pull reach unbounded within data; large-radius pull
   estimates hinge on the hot-gas count (X-ray vs SZ disagree x3-6).
+
+- ITERATION 146 (red_blue/, 'proceed'). KiDS lensing by colour: K_red/K_blue = 1.77 +/- 0.12 (6.3 sigma, matches
+  B21). Hot gas needed around red galaxies ~6.8 x M* (headline; 4.3-15 range) > measured -> NOT explainable by hot gas
+  alone. Expectations MISSED. Open ordinary-matter routes: heavier stars in ellipticals (IMF) + hot gas; clustering
+  of red galaxies. Sharpest open test of 'extra pull set by acceleration only'.

@@ -1,0 +1,6 @@
+deep range g_bar < 1e-12: 24 points (blue + red); joint chi2 35.5
+K_red / K_blue = 1.768 +/- 0.122  (6.3 sigma from 1); chi2 at ratio 1: +86.2
+   if blue galaxies hold 0.7 x M* of uncounted hot gas: red need 4.3 x M* (3.6-5.1); extra over blue +3.6 x M*
+   if blue galaxies hold 1.5 x M* of uncounted hot gas: red need 6.8 x M* (5.8-7.9); extra over blue +5.3 x M*
+   if blue galaxies hold 4.2 x M* of uncounted hot gas: red need 15.3 x M* (13.1-17.6); extra over blue +11.1 x M*
+verdict (headline h_blue = 1.5): red need 6.8 x M* -> NOT explainable
