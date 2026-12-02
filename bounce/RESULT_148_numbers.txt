@@ -1,0 +1,9 @@
+lightest known (~3 Msun)  : delay p=1 4.7e-13 yr | p=2 1.3e+26 yr | p=3 3.5e+64 yr
+Gaia BH3 (33 Msun)        : delay p=1 5.2e-12 yr | p=2 1.6e+28 yr | p=3 4.7e+67 yr
+Sgr A* (4.3e6 Msun)       : delay p=1 6.7e-07 yr | p=2 2.6e+38 yr | p=3 1.0e+83 yr
+M87* (6.5e9 Msun)         : delay p=1 1.0e-03 yr | p=2 6.0e+44 yr | p=3 3.6e+92 yr
+
+Gaia BH3 survived >= 12 Gyr -> with k = 1, p >= 1.54; for p = 1 k would need >= 2e+21
+for p = 2, survival only needs k >= 8e-19
+at the slowest allowed scaling (p = 1.54), a 3 Msun hole would bounce after 0.30 Gyr
+p = 2: mass bouncing about now = 6.2e+22 kg (Moon 7.3e22 kg) -> only primordial holes, not stellar ones

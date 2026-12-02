@@ -2586,3 +2586,8 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   outside ~ M^2 in Planck units (factor unknown): ~1e25 yr for a Sun-mass hole; holes of ~6e22 kg (Moon mass) would
   bounce about now -> short bursts with distinctive distance dependence (Barrau et al.) IF such small primordial
   holes exist (not established). Tests: bursts, echoes (none, 123). Discussion only.
+
+- ITERATION 148 (bounce/, Coalesce: 'which black holes are close to max stacking?'). Closest = lightest. Bounce delay
+  (k=1): p=1 microseconds-hours (EXCLUDED: Gaia BH3 33 Msun survived ~12-13 Gyr -> p >= 1.54); p=2: >= 1e26 yr for all
+  known holes; p=3: >= 1e64 yr. At p=1.54 a 3 Msun hole bounces after ~0.3 Gyr -> old light holes would tighten the
+  bound. Bouncing now (p=2): ~6e22 kg primordial holes only. Expectations HIT.
