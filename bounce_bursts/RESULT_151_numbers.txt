@@ -1,0 +1,11 @@
+      k  M_now kg  R=2GM/c^2    nu_emit  E=Mc^2 erg
+  1e+00   6.2e+22    0.009cm     3264GHz     5.6e+46
+  2e-01   1.4e+23    0.021cm     1460GHz     1.2e+47
+  1e-02   6.2e+23    0.092cm      326GHz     5.6e+47
+  1e-04   6.2e+24    0.919cm       33GHz     5.6e+48
+  1e-06   6.2e+25    9.185cm        3GHz     5.6e+49
+  1e-08   6.2e+26   91.851cm        0GHz     5.6e+50
+FRB band 0.4-8 GHz -> wavelength 4-75 cm; energies 1e37-2e42 erg (CHIME Cat 2)
+to emit at 1.4 GHz needs M = 1.3e+26 kg -> k = 2e-07; then Mc^2 = 1e+50 erg -> radio fraction f ~ 8e-11 to match a typical FRB
+repetition: a bounce happens once; many FRB sources repeat (some thousands of times) and a Galactic FRB came from magnetar SGR 1935+2154 -> bounces cannot be FRBs in general
+VERDICT: FRBs are NOT bounce signals (wavelength off ~1000x at the model's k; fixing it needs k ~ 2e-7 and f ~ 1e-10, plus repetition contradicts). The natural bounce signal is far-infrared/sub-mm (~1 THz), one-off, ~1e47 erg x f: no survey of such transients exists -> untested, not excluded.

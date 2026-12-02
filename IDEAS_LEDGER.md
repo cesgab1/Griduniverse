@@ -2611,3 +2611,8 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
 ## Iteration 150 (light old black holes)
 - NGC 3201 BH (>= 4.53 Msun, >= 10.4 Gyr): bounce delay must scale at least as M^1.574 (was 1.541). p = 2 survives.
 - Stellar holes are exhausted as a test; next only primordial-hole bursts.
+
+## Iteration 151 (bounce bursts today)
+- p = 2: holes of 6e22-6e23 kg bounce now; natural flash ~0.1-1 mm (sub-mm), up to ~1e47 erg.
+- FRBs are not bounces: wavelength is 1000x off, they repeat, and the magnetar link argues against.
+- Sub-mm one-off transients are unsurveyed: untested. Primordial holes themselves are unestablished.
