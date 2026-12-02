@@ -2651,3 +2651,8 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   lightest galaxies. This is independent of 154 and points the same way.
 - It is degenerate with ordinary hot-gas stripping of satellites (same size, same mass trend).
 - Discriminator: isolated equal-mass pairs (strong outside pull, no host).
+
+## Iteration 157 (dimming vs host stripping)
+- Groups (Kourkchi & Tully 2017) for 77 SPARC galaxies: satellites are lowest (-0.056 dex vs alone, -1.5 sigma).
+- Regression on 50: the external-field term (-2.7 sigma) survives the satellite flag (-1.1 sigma), and the two are
+  uncorrelated. This leans toward medium dimming, but is not decisive.

@@ -1,0 +1,11 @@
+matched 77 galaxies
+  alone     : N 25, mean offset +0.002 +/- 0.026 dex
+  dominant  : N 34, mean offset -0.017 +/- 0.016 dex
+  satellite : N 18, mean offset -0.053 +/- 0.026 dex
+  satellite - alone: -0.056 +/- 0.036 (-1.5 sigma)
+  dominant - alone: -0.020 +/- 0.030 (-0.6 sigma)
+  satellite - dominant: -0.036 +/- 0.030 (-1.2 sigma)
+  dominant in groups >= 5: N 23, mean -0.026 +/- 0.019; minus alone -0.029 +/- 0.032
+regression on N = 50 (with Chae logeN): offset = -0.768 -0.322(+/-0.120)*logeN -0.033(+/-0.030)*[satellite]
+  external-field term -2.7 sigma; satellite term -1.1 sigma
+  satellites in regression sample: 13; corr(logeN, satellite flag) = +0.01
