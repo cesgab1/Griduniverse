@@ -2578,3 +2578,11 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   (de Sitter) -- tidal stress vanishes at the centre, matching the intuition; same kind of tension as the cosmic
   n = -1 case (iteration 136). Tests are hard (core hidden): echoes (none, 123), shadow size (tiny), evaporation
   end-states. Discussion only.
+
+- IDEA (Coalesce, Dec 1 2026): packed cells spring back once no more room -- violently or smoothly depending on how
+  many layers -- with no loss of data. Matches 'Planck star' / black-to-white-hole bounce (Rovelli & Vidotto 2014;
+  Haggard & Rovelli 2015): information preserved. Real precedent one level down: core bounce in core-collapse
+  supernovae (neutron 'lock' stiffens, rebounds, launches the shock; SN 1987A neutrinos). Bounce delay seen from
+  outside ~ M^2 in Planck units (factor unknown): ~1e25 yr for a Sun-mass hole; holes of ~6e22 kg (Moon mass) would
+  bounce about now -> short bursts with distinctive distance dependence (Barrau et al.) IF such small primordial
+  holes exist (not established). Tests: bursts, echoes (none, 123). Discussion only.
