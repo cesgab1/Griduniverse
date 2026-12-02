@@ -2528,3 +2528,11 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   environmental pull: Spearman +0.03; ratio falls with busyness (-1.8/-2.2 sigma) but that is a noise/ratio
   artefact. No foam-like excess. Expectation 'no rise' HIT, 'flat' MISSED. Lesson: per-galaxy fits too noisy; need
   region grouping + neighbours' velocity dispersions (group catalogue) to test motion vs pull.
+
+- IDEA (Coalesce, Dec 1 2026: 'opposite view: no medium -> constant acceleration, no pushing or pulling').
+  Notes: no forces -> constant VELOCITY (zero acceleration), Newton's first law. Einstein: free fall IS force-free
+  motion along straight paths in curved spacetime -- no push or pull felt (equivalence principle); geometry plays
+  the medium's role. Newton (letter to Bentley, 1693) called action at a distance without a medium an absurdity.
+  Cosmic 'no medium' = coasting (Milne) universe: tested, +52 on SN shape (134), fails BAO/CMB badly (93). Local
+  'no medium' = no gravity -> contradicted by falling objects; regions without extra pull not found within lensing
+  reach (~Mpc). Convergence: no separate stuff, but space itself has properties (geometry) -- matches iteration 139.
