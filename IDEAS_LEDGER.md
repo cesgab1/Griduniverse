@@ -2607,3 +2607,7 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
 - B: extra support in the Sun < 1.2e-2 (neutrinos), <~ 1e-3 (helioseismology).
 - Caveat: a packing-scaled resistance is 1e-79 to 1e-92 in stars, so only black-hole cores test it.
 - Status: no evidence; idea not excluded in its density-scaled form.
+
+## Iteration 150 (light old black holes)
+- NGC 3201 BH (>= 4.53 Msun, >= 10.4 Gyr): bounce delay must scale at least as M^1.574 (was 1.541). p = 2 survives.
+- Stellar holes are exhausted as a test; next only primordial-hole bursts.
