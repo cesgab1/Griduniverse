@@ -2541,3 +2541,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   attraction); spin magnets and exclusion add. Medium lessons worth keeping: in a crystal, electrons can ATTRACT
   (Cooper pairs; lattice distortion mediates) and in a plasma their repulsion is SCREENED beyond the Debye length
   -> a medium can weaken, cancel or even reverse a force. Analogy for a space-medium producing extra pull.
+
+- ITERATION 143 (screening/, 'proceed'; KiDS lensing attached by Coalesce). Pre-registered: no screening preferred;
+  L > 22 Mpc (17-34 for masses x0.5-x2); short screening (<= 2 Mpc) excluded by 130-1100 in chi2. Model crude
+  (chi2 161/60). Post-hoc inner cuts: finite L ~6-13 Mpc preferred at 2.1-3.7 sigma, L > 4-7 Mpc -- a flag only
+  (cut-dependent, crude model). Lesson: any medium 'range' >= ~4-20 Mpc; possible slow outer decline to test with
+  deprojected profiles (Mistele+2024).

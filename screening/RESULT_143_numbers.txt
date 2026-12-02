@@ -1,0 +1,11 @@
+no screening: chi2 = 161.2 for 60 points, 4 amplitudes; flat extra speeds (km/s) = [131.0, 173.0, 192.0, 211.0]
+best screening length L = 100.00 Mpc, chi2 = 161.6 (delta vs none +0.4)
+95% lower limit (one-sided, delta chi2 2.71 from best): L > 22.35 Mpc
+   L =  0.1 Mpc: delta chi2 vs no screening +1094.5
+   L =  0.3 Mpc: delta chi2 vs no screening +726.1
+   L =  0.5 Mpc: delta chi2 vs no screening +536.4
+   L =  1.0 Mpc: delta chi2 vs no screening +298.3
+   L =  2.0 Mpc: delta chi2 vs no screening +130.4
+   L =  5.0 Mpc: delta chi2 vs no screening +32.9
+baryon masses x0.5: best L 100.00 Mpc (delta +0.0), 95% lower limit L > 16.83 Mpc
+baryon masses x2.0: best L 100.00 Mpc (delta +1.1), 95% lower limit L > 33.51 Mpc

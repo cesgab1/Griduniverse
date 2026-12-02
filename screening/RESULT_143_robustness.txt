@@ -1,0 +1,4 @@
+R >= 0.1 Mpc (44 pts): no-screening chi2 83.3; best L 12.7 Mpc; 95% L > 6.9 Mpc
+R >= 0.2 Mpc (36 pts): no-screening chi2 69.1; best L 6.4 Mpc; 95% L > 4.4 Mpc
+R >= 0.1: best-vs-none delta chi2 = -4.41 (preference for a finite L at 2.1 sigma)
+R >= 0.2: best-vs-none delta chi2 = -13.46 (preference for a finite L at 3.7 sigma)
