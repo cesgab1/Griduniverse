@@ -2553,3 +2553,9 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   Screening not claimed (rule needs > 3 sigma in both). Expectation MISSED (steepening seen). Lesson: the farthest
   extra pull hinges on uncounted ordinary hot gas around galaxies -- next: compare B21's hot-gas assumption with
   measured circumgalactic gas (X-ray/SZ/FRB).
+
+- ITERATION 145 (hot_halo/, 'proceed'). B21 hot gas = M*, cut at ~100 kpc. Measured total hot halo gas (MW X-ray 0.7,
+  Planck SZ 1.5, ACT SZ 4.2, eROSITA ~2.2, FRB ~1.5 x M*; median 1.5) -> at the 1-3 Mpc radii of the weakest-pull
+  points, measured >= assumed -> hot gas explains the steepening (VIABLE). Inside 100 kpc measurements are 0.2-0.7x.
+  Expectation MISSED. Lesson: no screening needed; extra-pull reach unbounded within data; large-radius pull
+  estimates hinge on the hot-gas count (X-ray vs SZ disagree x3-6).
