@@ -1,0 +1,13 @@
+P2 direct threshold (MUSE-DARK bins), a in 1e-10 m/s^2:
+  z 0.503: measured 1.99 +/- 0.086; C predicts 1.50; K predicts 1.13
+  z 0.825: measured 2.20 +/- 0.105; C predicts 1.82; K predicts 1.13
+  z 1.047: measured 2.57 +/- 0.112; C predicts 2.08; K predicts 1.13
+  z 1.276: measured 2.71 +/- 0.136; C predicts 2.37; K predicts 1.13
+  with anchor systematic: chi2 C = 6.5, K = 47.6 (4 points)
+  anchor-free SHAPE test: a(1.276)/a(0.503) = 1.362 +/- 0.090; C 1.583 (-2.5 sigma); K 1.000 (+4.0 sigma)
+P1 baryonic Tully-Fisher zero point (dex in mass at fixed speed): C predicts -log10 E(z)
+  Jeanneau+2026 (MUSE-DARK II)   z~1: measured +0.00 +/- 0.06 (gas-prescription sys 0.20); C -0.25, K +0.00 -> C off +4.2 sigma (stat) / +1.2 (stat+sys); K off +0.0 / +0.0
+  ALPINE-CRISTAL-JWST            z~5: measured -0.57 +/- 0.20 (gas-prescription sys 0.00); C -0.92, K +0.00 -> C off +1.7 sigma (stat) / +1.7 (stat+sys); K off -2.8 / -2.8
+  Ubler+2017: HI omitted (gas = lower limits) -> R4: counts as neither. RC100: zero point unconstrained -> excluded.
+R2 combined (threshold bins + bTFR, stat only for bTFR): chi2 C 27.3, K 55.7, Delta(K-C) +28.4
+R2 combined (bTFR with gas sys):                         chi2 C 11.0, K 55.7, Delta(K-C) +44.7

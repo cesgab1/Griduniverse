@@ -2662,3 +2662,11 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
 - Offset vs own local field: rho = -0.11 (p = 0.36); regression -0.2 sigma. NOT confirmed.
 - 'Dimming near neighbours' is downgraded. The ~20% galaxy-to-galaxy spread (154) remains, cause open.
 - A future test needs an independent large-scale field (peculiar-velocity reconstruction).
+
+## Iteration 159 (falsification: threshold proportional to H(z))
+- User asked for extreme prejudice to avoid numerology. Zero-parameter law a = a_loc H(z)/H0.
+- FALSIFIED (strict): Jeanneau+2026 bTFR at z~1 is 0.00 +/- 0.06 vs predicted -0.25 (4.2 sigma). The MUSE-DARK RAR
+  rise is slower than H(z) (shape -2.5 sigma).
+- The constant threshold is also disfavoured (Delta chi2 +28). Evolution, if any, is unresolved and depends on z~1 HI
+  gas masses.
+- Retired: 'a0 ~ cH0/2pi' as a physical law.
