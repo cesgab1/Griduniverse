@@ -1,0 +1,8 @@
+N = 82
+  logeN_max vs D    : rho -0.43;  offset vs D    : rho -0.01
+  logeN_max vs lgb  : rho -0.19;  offset vs lgb  : rho -0.07
+  logeN_max vs Vmax : rho -0.41;  offset vs Vmax : rho +0.11
+  logeN_max vs fgas : rho +0.19;  offset vs fgas : rho +0.07
+partial rank correlation offset vs logeN_max | D, mean g_bar, Vmax, f_gas: rho = -0.317, p = 0.004
+bootstrap raw rho: -0.306, 95% [-0.507, -0.097]
+linear slope: -0.148 dex offset per dex of external field

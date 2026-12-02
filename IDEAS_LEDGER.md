@@ -2629,3 +2629,13 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
 - Scaled eps = rho/rho_P: 2e-88 at BBN, 2e-115 at recombination; it matters only near the Planck temperature.
 - Status of the packing/bounce line (148-153): consistent with all data, but its natural form is untestable with
   current observations.
+
+## Iteration 154 (patchy, magnetism-like medium)
+- User: is the medium like magnetism, strong in places, weak or dead in others?
+- Literal magnetism is out: it doesn't act on neutral stars, doesn't bend light, and its energy is ~1e9 x too low.
+- Patchiness: intrinsic galaxy-to-galaxy spread 0.086 dex (~22%), 9 sigma above zero. That is below the prereg
+  'supported' threshold, and confounded by unmodelled systematics.
+- Environment: offset vs Chae external field rho = -0.31 (p = 0.005), robust to controls. Weaker extra pull where
+  neighbours pull harder.
+- This reproduces Chae+2020's external field effect claim on the same data; it is not independent.
+- Next: an independent environment measure (e.g., a group catalogue or tidal-field map).

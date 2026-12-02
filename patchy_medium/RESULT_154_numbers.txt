@@ -1,0 +1,11 @@
+RAR fit a = 1.128e-10 m/s^2 (all points, iteration-135 conventions)
+galaxies used (Q<=2, >=5 points): 136
+observed spread of per-galaxy offsets: std 0.121 dex; median nuisance 0.122 dex (dist 0.060, inc 0.027, M/L 0.053, stat 0.009)
+ML: mean offset -0.006 dex; INTRINSIC SPREAD sigma_patch = 0.086 dex (2-sigma range 0.067-0.107); zero-spread rejected at 9.1 sigma
+    -> pull strength varies between galaxies by ~22% (2-sigma max 28%)
+    if all nuisance errors are 1.25x larger: sigma_patch = 0.075 dex
+    if all nuisance errors are 1.5x larger: sigma_patch = 0.064 dex
+environment (logeN_max): N = 82, Spearman rho = -0.309, p = 0.005
+environment (logeN_no): N = 82, Spearman rho = -0.281, p = 0.010
+  normalised offset vs logeN_max: rho = -0.296, p = 0.007
+diagnostic: well-measured galaxies (nuisance < 0.09 dex, N = 47) spread 0.121 vs rms nuisance 0.069; poorly measured spread 0.121 vs 0.160
