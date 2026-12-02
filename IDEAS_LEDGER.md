@@ -2536,3 +2536,8 @@ formation and chemistry via afterglow spectra; (4) burst rates -> how many are b
   Cosmic 'no medium' = coasting (Milne) universe: tested, +52 on SN shape (134), fails BAO/CMB badly (93). Local
   'no medium' = no gravity -> contradicted by falling objects; regions without extra pull not found within lensing
   reach (~Mpc). Convergence: no separate stuff, but space itself has properties (geometry) -- matches iteration 139.
+
+- NOTE (Coalesce, Dec 1 2026: two electrons side by side). Repel electrically (~4e42 x their gravitational
+  attraction); spin magnets and exclusion add. Medium lessons worth keeping: in a crystal, electrons can ATTRACT
+  (Cooper pairs; lattice distortion mediates) and in a plasma their repulsion is SCREENED beyond the Debye length
+  -> a medium can weaken, cancel or even reverse a force. Analogy for a space-medium producing extra pull.
